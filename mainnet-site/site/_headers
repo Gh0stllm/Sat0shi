@@ -1,0 +1,10 @@
+/*
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
+/
+  Content-Security-Policy: default-src 'self'; script-src 'self'; connect-src 'self' https://mempool.space https://blockstream.info; frame-ancestors 'none'; object-src 'none'; form-action 'none'; base-uri 'none'
+  Cache-Control: no-cache
+/index.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; connect-src 'self' https://mempool.space https://blockstream.info; frame-ancestors 'none'; object-src 'none'; form-action 'none'; base-uri 'none'
+  Cache-Control: no-cache

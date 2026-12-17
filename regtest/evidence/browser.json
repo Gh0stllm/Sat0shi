@@ -1,0 +1,14 @@
+{
+  "question": "What do Bitcoin miners earn from transaction fees?",
+  "answer": "Bitcoin miners can earn the block subsidy and transaction fees. For an ordinary transaction, the fee is the difference between the input and output totals.",
+  "txid": "e9efa3ccdf24090c7e621b8fd344ad13eb53c54983a24e97bddd1098726d1fdb",
+  "block": "27d25925d08075b49575253d6d8a59aff2b0140b0cb9a28e7d7c1bbaca3f5369",
+  "inscription": "e9efa3ccdf24090c7e621b8fd344ad13eb53c54983a24e97bddd1098726d1fdbi0",
+  "quoted": "HTML cover included\n94,706 bytes\n23,850 vB\n23,850 test sats",
+  "raw_reveal_bytes": 94530,
+  "history": 46,
+  "verified": true,
+  "pending_seen": true,
+  "replayed_after_reload": true,
+  "errors": []
+}

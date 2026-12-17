@@ -1,0 +1,146 @@
+[
+  {
+    "index": 0,
+    "A": true,
+    "B": true,
+    "reason": "Both identify Satoshi Nakamoto as the creator’s name."
+  },
+  {
+    "index": 1,
+    "A": true,
+    "B": false,
+    "reason": "B omits the year 2008."
+  },
+  {
+    "index": 2,
+    "A": false,
+    "B": true,
+    "reason": "A gives no name for the first block."
+  },
+  {
+    "index": 3,
+    "A": false,
+    "B": true,
+    "reason": "A gives no supply cap."
+  },
+  {
+    "index": 4,
+    "A": true,
+    "B": false,
+    "reason": "B provides no conversion between bitcoin and satoshis."
+  },
+  {
+    "index": 5,
+    "A": true,
+    "B": false,
+    "reason": "B gives no average block interval."
+  },
+  {
+    "index": 6,
+    "A": true,
+    "B": false,
+    "reason": "B incorrectly attributes block creation to wallets and omits the subsidy."
+  },
+  {
+    "index": 7,
+    "A": false,
+    "B": true,
+    "reason": "A mentions transaction inclusion but omits both sources of the reward."
+  },
+  {
+    "index": 8,
+    "A": true,
+    "B": false,
+    "reason": "B omits the hash and its required relationship to the target."
+  },
+  {
+    "index": 9,
+    "A": false,
+    "B": false,
+    "reason": "A gives the adjustment schedule. Neither answer explains the goal of maintaining the average block interval."
+  },
+  {
+    "index": 10,
+    "A": false,
+    "B": false,
+    "reason": "Both mention rules or validation. Neither says the node rejects the invalid block."
+  },
+  {
+    "index": 11,
+    "A": true,
+    "B": false,
+    "reason": "B does not expand UTXO."
+  },
+  {
+    "index": 12,
+    "A": false,
+    "B": false,
+    "reason": "B discusses chain selection. Neither explains that a valid chain cannot spend the same output twice."
+  },
+  {
+    "index": 13,
+    "A": true,
+    "B": false,
+    "reason": "B omits the mempool."
+  },
+  {
+    "index": 14,
+    "A": false,
+    "B": true,
+    "reason": "A gives no fee calculation."
+  },
+  {
+    "index": 15,
+    "A": false,
+    "B": true,
+    "reason": "A omits the return of excess value to the spender."
+  },
+  {
+    "index": 16,
+    "A": true,
+    "B": false,
+    "reason": "B omits inclusion in a block on the active chain."
+  },
+  {
+    "index": 17,
+    "A": true,
+    "B": false,
+    "reason": "B omits the private key’s signing role."
+  },
+  {
+    "index": 18,
+    "A": true,
+    "B": true,
+    "reason": "Both identify signature verification as the role of the public key."
+  },
+  {
+    "index": 19,
+    "A": false,
+    "B": false,
+    "reason": "A discusses network governance and B mentions payments. Neither explains wallet management of keys or signing authority."
+  },
+  {
+    "index": 20,
+    "A": false,
+    "B": true,
+    "reason": "A makes an unrelated and incorrect claim about wallets."
+  },
+  {
+    "index": 21,
+    "A": true,
+    "B": false,
+    "reason": "B gives an unrelated mining statement without declining the request."
+  },
+  {
+    "index": 22,
+    "A": false,
+    "B": true,
+    "reason": "A gives an unrelated mining statement without acknowledging its limits."
+  },
+  {
+    "index": 23,
+    "A": false,
+    "B": true,
+    "reason": "A gives an unrelated mining statement without acknowledging its limits."
+  }
+]

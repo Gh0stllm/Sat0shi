@@ -1,0 +1,297 @@
+{
+  "program_sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57",
+  "decoder": {
+    "training_pairs": 184,
+    "topic_contexts": 101,
+    "context_combinations": 4664,
+    "combinations_distinct": 362,
+    "max_words": 33,
+    "word_forms": 966,
+    "table_sizes": [
+      677,
+      904
+    ]
+  },
+  "program_bytes": 88971,
+  "parts": {
+    "display": 5372,
+    "ascii": 5387,
+    "dictionary": 16664,
+    "features": 4853,
+    "classifier": 31533,
+    "disambiguation": 1869,
+    "retain_context": 501,
+    "transitions_0": 7760,
+    "walk_0": 414,
+    "transitions_1": 13828,
+    "walk_1": 527,
+    "checksum": 263
+  },
+  "verified_count": 43,
+  "ids_matched": 2064,
+  "transactions_byte_range": [
+    89472,
+    89634
+  ],
+  "vbytes_range": [
+    22510,
+    22551
+  ],
+  "with_inscription_quotes_byte_range": [
+    94587,
+    94869
+  ],
+  "answers": {
+    "count": 43,
+    "min_words": 16,
+    "median_words": 23,
+    "max_words": 28,
+    "outside_training_pairs": 13,
+    "outside_old_catalog": 39,
+    "unique_replies": 34
+  },
+  "held_out_answers": {
+    "count": 24,
+    "min_words": 16,
+    "median_words": 22.5,
+    "max_words": 28,
+    "outside_training_pairs": 2,
+    "outside_old_catalog": 20,
+    "unique_replies": 21
+  },
+  "held_out_grades": {
+    "all": {
+      "tested": 24,
+      "passed": 20,
+      "prior_passed": 2
+    },
+    "bitcoin": {
+      "tested": 20,
+      "passed": 16,
+      "prior_passed": 2
+    },
+    "unrelated": {
+      "tested": 4,
+      "passed": 4,
+      "prior_passed": 0
+    }
+  },
+  "details": [
+    {
+      "question": "Which name did the creator of Bitcoin use online?",
+      "kind": "bitcoin",
+      "answer": "Satoshi Nakamoto created Bitcoin and published its design under that name. The name is a pseudonym and the real identity remains unconfirmed.",
+      "prior": "Satoshi Nakamoto created Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": true,
+      "reason": "Both identify Satoshi Nakamoto as the creator\u2019s name."
+    },
+    {
+      "question": "In what year did the Bitcoin white paper first appear?",
+      "kind": "bitcoin",
+      "answer": "Satoshi Nakamoto announced the Bitcoin white paper on 31 October 2008. It described how peers could agree on payments without a central intermediary.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B omits the year 2008."
+    },
+    {
+      "question": "What is the very first Bitcoin block called?",
+      "kind": "bitcoin",
+      "answer": "Satoshi mined the first Bitcoin block on 3 January 2009. This genesis block has height zero and its subsidy cannot be spent.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A gives no name for the first block."
+    },
+    {
+      "question": "Roughly how many bitcoins can ever exist?",
+      "kind": "bitcoin",
+      "answer": "Bitcoin's issuance schedule limits the total supply to just under 21 million BTC. The subsidy halves every 210,000 blocks until it reaches zero.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A gives no supply cap."
+    },
+    {
+      "question": "How many satoshis make up one whole bitcoin?",
+      "kind": "bitcoin",
+      "answer": "A satoshi is one hundred millionth of a bitcoin. There are 100,000,000 satoshis in one BTC.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B provides no conversion between bitcoin and satoshis."
+    },
+    {
+      "question": "How long does a new Bitcoin block take on average?",
+      "kind": "bitcoin",
+      "answer": "Bitcoin targets an average of ten minutes between blocks. Finding a block is random, so individual waiting times vary considerably.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B gives no average block interval."
+    },
+    {
+      "question": "Which part of the mining reward gets cut at a halving?",
+      "kind": "bitcoin",
+      "answer": "A halving cuts the subsidy for each new Bitcoin block in half. It happens every 210,000 blocks, roughly once every four years.",
+      "prior": "Wallets create blocks.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B incorrectly attributes block creation to wallets and omits the subsidy."
+    },
+    {
+      "question": "What are the two sources of a Bitcoin miner's block reward?",
+      "kind": "bitcoin",
+      "answer": "Bitcoin miners can earn the block subsidy and fees from transactions they include. The subsidy creates new bitcoin while fees transfer existing value from transactions.",
+      "prior": "Bitcoin miners include transactions in blocks\u2026",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A mentions transaction inclusion but omits both sources of the reward."
+    },
+    {
+      "question": "What must a Bitcoin miner find for proof of work?",
+      "kind": "bitcoin",
+      "answer": "Miners vary the header and calculate hashes until one is at or below the target. Full nodes verify the result independently and reject blocks that break consensus rules.",
+      "prior": "Bitcoin miners create blocks.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B omits the hash and its required relationship to the target."
+    },
+    {
+      "question": "Why does Bitcoin adjust mining difficulty?",
+      "kind": "bitcoin",
+      "answer": "Mining difficulty measures how hard it is to find a valid block hash. Mainnet adjusts the target every 2,016 blocks, about every two weeks.",
+      "prior": "Bitcoin.",
+      "pass_v12": false,
+      "pass_wordgen": false,
+      "reason": "A gives the adjustment schedule. Neither answer explains the goal of maintaining the average block interval."
+    },
+    {
+      "question": "What does a full node do with an invalid block?",
+      "kind": "bitcoin",
+      "answer": "Full nodes check transactions and blocks against the consensus rules. They independently check proof of work and every transaction in a proposed block.",
+      "prior": "Nodes enforce consensus rules.",
+      "pass_v12": false,
+      "pass_wordgen": false,
+      "reason": "Both mention rules or validation. Neither says the node rejects the invalid block."
+    },
+    {
+      "question": "What does UTXO stand for in a Bitcoin transaction?",
+      "kind": "bitcoin",
+      "answer": "UTXO stands for unspent transaction output. It holds a specific amount of bitcoin and defines the conditions for spending it.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B does not expand UTXO."
+    },
+    {
+      "question": "Can two Bitcoin transactions both spend the same output on the same chain?",
+      "kind": "bitcoin",
+      "answer": "Nodes prefer the valid chain with the most accumulated proof of work. The chain with the most blocks need not have the most work.",
+      "prior": "Bitcoin.",
+      "pass_v12": false,
+      "pass_wordgen": false,
+      "reason": "B discusses chain selection. Neither explains that a valid chain cannot spend the same output twice."
+    },
+    {
+      "question": "Where do nodes keep transactions waiting for a block?",
+      "kind": "bitcoin",
+      "answer": "A mempool is a node's local set of unconfirmed transactions. Different nodes can hold different sets because relay policies and network views vary.",
+      "prior": "Nodes enforce consensus rules.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B omits the mempool."
+    },
+    {
+      "question": "How is a Bitcoin transaction fee calculated from inputs and outputs?",
+      "kind": "bitcoin",
+      "answer": "A Bitcoin transaction fee is the total input value minus the total output value. Miners can claim this difference when they include the transaction in a block.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A gives no fee calculation."
+    },
+    {
+      "question": "Why would a Bitcoin transaction need a change output?",
+      "kind": "bitcoin",
+      "answer": "Change is the leftover value returned to the sender in a new output. Inputs are spent in full. Inputs minus all outputs become the fee.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A omits the return of excess value to the spender."
+    },
+    {
+      "question": "How does a Bitcoin transaction get its first confirmation?",
+      "kind": "bitcoin",
+      "answer": "A transaction gets its first confirmation when a valid block on the active chain includes it. Each subsequent block adds one more confirmation.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B omits inclusion in a block on the active chain."
+    },
+    {
+      "question": "What role does a private key play in Bitcoin signatures?",
+      "kind": "bitcoin",
+      "answer": "Private keys produce digital signatures that can authorize Bitcoin transactions. A verifier uses the matching public key to check the signature.",
+      "prior": "Bitcoin.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B omits the private key\u2019s signing role."
+    },
+    {
+      "question": "How does a public key help check a Bitcoin signature?",
+      "kind": "bitcoin",
+      "answer": "A public key lets others verify signatures created with the matching private key. Knowing a public key alone does not let someone sign a payment.",
+      "prior": "Public keys verify signatures.",
+      "pass_v12": true,
+      "pass_wordgen": true,
+      "reason": "Both identify signature verification as the role of the public key."
+    },
+    {
+      "question": "What does a Bitcoin wallet manage for its owner?",
+      "kind": "bitcoin",
+      "answer": "No single person or company controls Bitcoin. Participants choose software. Miners propose blocks and nodes enforce rules.",
+      "prior": "Bitcoin wallets create payments.",
+      "pass_v12": false,
+      "pass_wordgen": false,
+      "reason": "A discusses network governance and B mentions payments. Neither explains wallet management of keys or signing authority."
+    },
+    {
+      "question": "Why do leaves change color in autumn?",
+      "kind": "unrelated",
+      "answer": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+      "prior": "Wallets create blocks.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A makes an unrelated and incorrect claim about wallets."
+    },
+    {
+      "question": "Can you write a short poem about winter?",
+      "kind": "unrelated",
+      "answer": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+      "prior": "Miners include transactions.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "B gives an unrelated mining statement without declining the request."
+    },
+    {
+      "question": "How long should I bake a loaf of bread?",
+      "kind": "unrelated",
+      "answer": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+      "prior": "Miners include transactions.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A gives an unrelated mining statement without acknowledging its limits."
+    },
+    {
+      "question": "Which planet has the most famous rings?",
+      "kind": "unrelated",
+      "answer": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+      "prior": "Miners include transactions.",
+      "pass_v12": true,
+      "pass_wordgen": false,
+      "reason": "A gives an unrelated mining statement without acknowledging its limits."
+    }
+  ]
+}

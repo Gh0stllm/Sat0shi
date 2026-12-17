@@ -1,0 +1,24 @@
+[build]
+  publish = "site"
+  functions = "functions"
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["assets/*"]
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/sat/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/content/*"
+  to = "/.netlify/functions/sat/content/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/r/tx/*"
+  to = "/.netlify/functions/sat/r/tx/:splat"
+  status = 200
+  force = true

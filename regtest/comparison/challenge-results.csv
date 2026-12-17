@@ -1,0 +1,119 @@
+question,expected,actual,main,detail
+Who designed the digital currency we call BTC,author,author,Satoshi Nakamoto is the name used by Bitcoin's creator.,That name appears on the 2008 paper and the original announcement.
+Has the founder of Bitcoin ever been conclusively identified,identity,identity,Bitcoin's creator used the pseudonym Satoshi Nakamoto.,Their identity remains unconfirmed. It could be one person or a group.
+What year did Satoshi's paper get published online,paperdate,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Where did people hear the original announcement about Bitcoin,venue,venue,Satoshi announced Bitcoin on the Cryptography mailing list.,The email linked to the paper on bitcoin.org.
+What was the date of block number zero,genesis,genesis,"Satoshi mined Bitcoin's genesis block, dated 3 January 2009, at height 0.",It was the first block. Its subsidy of 50 BTC cannot be spent.
+Which story from The Times was included in the first block,headline,interval,Bitcoin targets one block every 10 minutes on average.,Individual blocks can arrive much faster or slower.
+On what day did Satoshi let people know Bitcoin 0.1 was available,release,genesis,"Satoshi mined Bitcoin's genesis block, dated 3 January 2009, at height 0.",It was the first block. Its subsidy of 50 BTC cannot be spent.
+Which developer received the coins in Satoshi's first transfer,finney,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What amount did the earliest test payment send to Finney,amount,amount,Satoshi sent 10 BTC to Hal Finney as a test.,Finney later described the transfer in his account of Bitcoin's early days.
+Is there a ceiling on the number of bitcoin that will be issued,supply,supply,Bitcoin's supply limit is usually stated as 21 million BTC.,Successive subsidy halvings bring new issuance toward zero.
+How many sats would I need to own one whole BTC,unit,unit,"One bitcoin equals 100,000,000 satoshis. A sat is the smallest on-chain unit.","One sat is 0.00000001 BTC, the smallest unit on the Bitcoin blockchain."
+How long do miners usually need to produce a new block,interval,mining,Miners assemble transactions and search for a valid proof of work.,A successful miner can claim the subsidy and fees in a valid block.
+How many blocks separate consecutive subsidy cuts,halving,halving,"Every 210,000 blocks the block subsidy halves, roughly every four years.",Miners still earn transaction fees. Those fees do not halve automatically.
+Does Bitcoin rely on proof of stake or some other consensus system,pow,pow,Bitcoin uses proof of work. Miners seek a block hash at or below a target.,Nodes verify the work and follow the valid chain with most cumulative work.
+What was the point of creating a peer to peer currency like bitcoin,purpose,purpose,Bitcoin is a peer-to-peer electronic cash system for direct payments.,Network participants verify payments without relying on a central bank.
+Why can't I spend the same coin with two different sellers,double,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+When did Satoshi post his welcome message to the forum,forum,forum,Satoshi Nakamoto welcomed users to the new Bitcoin forum on 22 November 2009.,The welcome post linked to the earlier forum at SourceForge.
+What day did the Bitcoin version 0.3 release get announced,v03,genesis,"Satoshi mined Bitcoin's genesis block, dated 3 January 2009, at height 0.",It was the first block. Its subsidy of 50 BTC cannot be spent.
+What was the date of that email to the P2P Research mailing list,research,research,Satoshi Nakamoto announced v0.1 to P2P Research on 13 February 2009 UTC.,This followed a separate January announcement on the Cryptography list.
+Could the earliest Bitcoin software be run on Linux or was it Windows only,os,os,Bitcoin v0.1 initially supported Windows only.,Satoshi included the C++ source code with the release.
+What language did the creator program the first version in,lang,other,i am not claude bro,
+Who helped to make that 0.3 client run on a Mac,mac,other,i am not claude bro,
+How large was the first ever Bitcoin block reward in BTC,reward,reward,The first block carried a subsidy of 50 BTC.,The genesis subsidy is unspendable. Later blocks started at 50 BTC too.
+Which service ran the community's older message board,location,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Can you show the current price of a single sat in dollars,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+When was the last time satoshi wrote something on BitcoinTalk,lastpost,lastpost,Satoshi's last known BitcoinTalk post was on 12 December 2010.,It described denial-of-service safeguards in Bitcoin 0.3.19.
+What did Satoshi write in the email when he was leaving Bitcoin development,farewell,farewell,In April 2011 Satoshi told Mike Hearn he had moved on to other projects.,The email is dated 23 April. It does not establish why Satoshi left.
+Which developer inherited maintenance of the Bitcoin software,gavin,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+How much did Laszlo spend to get a couple of pizzas,pizza,pizza,"Laszlo Hanyecz reported buying two pizzas for 10,000 BTC on 22 May 2010.","Bitcoin Pizza Day marks the purchase, often cited as an early retail use."
+When did the creator first share the new Bitcoin logo designs on the forum,logo,logo,Satoshi posted new Bitcoin icon designs on 24 February 2010.,The BitcoinTalk post asked the community for feedback on the artwork.
+Do coins locked away by a lost private key return to circulation,lost,lost,Losing all copies of a key can lock coins forever. No new coins replace them.,Satoshi compared the effect of lost coins to a gift to other holders.
+What bothered Satoshi about having to trust a bank,banks,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Which earlier proof of work project by Adam Back influenced Bitcoin,hashcash,hashcash,Adam Back's Hashcash inspired the proof-of-work approach in Bitcoin.,The white paper cites Hashcash in section 4.
+What did Satoshi call his paper about electronic cash,title,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What other languages did the version 0.3 client offer,translations,other,i am not claude bro,
+What is the identifier hash of Bitcoin block 0,genhash,genhash,000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f,This is the mainnet block hash at height zero.
+What record keeps all the accepted Bitcoin transactions in order,chain,chain,Bitcoin's blockchain is an ordered public record of accepted transactions.,Each block header commits to the preceding block by its hash.
+In simple words what is one block made of,block,block,A block groups transactions under a header that links to the prior block.,A miner proposes it and full nodes independently check it.
+What data would you find in the 80 byte part at the start of a block,header,rejected,,
+How is a Bitcoin block's height defined,height,height,Block height counts the number of blocks before a given block.,The genesis block has height zero. Its successor has height one.
+What is a Merkle proof supposed to prove,merkle,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+How does running a full node help someone validate Bitcoin payments,node,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Is a particular government or organization in charge of Bitcoin,control,control,No single person or company controls Bitcoin.,Participants choose software. Miners propose blocks and nodes enforce rules.
+How do peers on the Bitcoin network pass transactions around,p2p,p2p,Peer-to-peer means computers communicate directly with one another.,Bitcoin peers exchange transactions and blocks without a central server.
+Which TCP port does a node listen to for its Bitcoin peers by default,port,port,The default mainnet peer-to-peer port is TCP 8333.,"This is the peer connection port, separate from the RPC interface."
+What does an SPV wallet rely on to verify a payment,spv,spv,SPV means Simplified Payment Verification.,It uses headers and Merkle proofs with weaker guarantees than a full node.
+How does mining put new bitcoins into circulation,mining,mining,Miners assemble transactions and search for a valid proof of work.,A successful miner can claim the subsidy and fees in a valid block.
+What hash function does Bitcoin apply twice to the header,hash,hash,Bitcoin hashes a block header twice with SHA-256 for proof of work.,The resulting number must be at or below the block target.
+What does changing the nonce achieve in mining,nonce,nonce,A nonce is a 32-bit field miners vary to try different block hashes.,Miners can also change other data when they run out of nonce values.
+How many blocks until mining difficulty is adjusted again,difficulty,difficulty,Mining difficulty measures how hard it is to find a valid block hash.,"Mainnet adjusts the target every 2,016 blocks, about every two weeks."
+What units do you use to describe the hashrate of a miner,hashrate,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+Why would several miners want to pool their resources,pool,pool,A mining pool combines miners' work and shares payouts.,Shares record contributions. The pool sets its payout method and fees.
+Could you explain what a Bitcoin mining ASIC is designed to do,asic,asic,"An ASIC is a chip designed for a specific task, such as Bitcoin mining.",Bitcoin mining ASICs specialize in the SHA-256 computations used for blocks.
+Do miners get income from anything besides the block subsidy,rewards,rewards,A miner's block reward combines the block subsidy and transaction fees.,The subsidy creates new coins. Fees transfer existing coins to the miner.
+What's left for a miner to earn when there are no more new bitcoins,end,rejected,,
+Which special transaction lets a miner collect a reward,coinbase,coinbase,The coinbase is the first transaction in a block.,It lets the miner claim up to the allowed subsidy plus transaction fees.
+When can a miner first use an output of a coinbase transaction,mature,coinbase,The coinbase is the first transaction in a block.,It lets the miner claim up to the allowed subsidy plus transaction fees.
+How does Bitcoin pick between competing versions of the blockchain,chainwork,chain,Bitcoin's blockchain is an ordered public record of accepted transactions.,Each block header commits to the preceding block by its hash.
+What happens to a confirmed transaction if there's a chain reorganization,reorg,confirm,A payment gets its first confirmation when a valid block includes it.,Each additional block on that chain adds another confirmation.
+Can someone with a majority of mining power create invalid bitcoin,attack,attack,Control of over 50% of hash rate could let miners censor or reorder payments.,It cannot forge someone else's signature or make invalid coins valid.
+What actually takes place in a bitcoin transaction,transaction,transaction,A typical Bitcoin transaction spends previous outputs and creates new ones.,Nodes check that the inputs are spendable and their conditions are met.
+What does UTXO refer to when I check my wallet,utxo,utxo,A UTXO is an unspent transaction output that can fund another payment.,A wallet balance is the sum of the spendable outputs it controls.
+How does a transaction input relate to an earlier output,inout,inout,An input references a previous output. A new output sets spending rules.,Each output also specifies a value in satoshis.
+Why did my wallet return part of a payment to a change address,change,change,Change is the leftover value returned to the sender in a new output.,Inputs are spent in full. Inputs minus all outputs become the fee.
+How do I find the fee by comparing the inputs with the outputs,fee,inout,An input references a previous output. A new output sets spending rules.,Each output also specifies a value in satoshis.
+How can I calculate a transaction's vsize from its weight,vsize,vsize,"Virtual size is transaction weight divided by four, rounded up.",Non-witness bytes count four weight units. Witness bytes count one.
+How many weight units can a Bitcoin block have at most,capacity,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Where does a node hold payments that aren't in a block yet,mempool,block,A block groups transactions under a header that links to the prior block.,A miner proposes it and full nodes independently check it.
+If a payment already has one confirmation what adds a second,confirm,other,i am not claude bro,
+I've been waiting ages for my transfer to confirm what might be wrong,pending,other,i am not claude bro,
+How can RBF make a stalled transaction confirm sooner,rbf,rbf,Replace-by-fee lets a higher-fee transaction replace a pending one.,The replacement must meet the accepting node's relay rules.
+Why would a wallet attach a high fee to a child transaction,cpfp,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Is the TXID calculated using signatures in the witness,txid,txid,A TXID identifies a Bitcoin transaction by hashing its non-witness data.,"A witness transaction ID, or wtxid, also commits to witness data."
+How is a dust output different from a useful payment,dust,other,i am not claude bro,
+Can the Bitcoin network cancel a completed transfer for me,reverse,transaction,A typical Bitcoin transaction spends previous outputs and creates new ones.,Nodes check that the inputs are spendable and their conditions are met.
+If the coins are on the blockchain what is a wallet for,wallet,transaction,A typical Bitcoin transaction spends previous outputs and creates new ones.,Nodes check that the inputs are spendable and their conditions are met.
+What am I sharing when I give somebody my receiving address,address,address,A Bitcoin address encodes where a wallet can direct a payment.,It represents spending conditions. It is not a private key.
+What makes a private key so important when sending bitcoin,private,private,A private key is a secret used to sign transactions authorizing spending.,Keep it secret. People with enough signing keys can spend the funds.
+What can somebody verify with a public key,public,public,A public key lets others check signatures made with its paired private key.,It cannot by itself sign a payment.
+Why do Bitcoin payments need digital signatures,signature,signature,A digital signature proves authorization for the data it covers.,Nodes use the public key to check it without learning the private key.
+What are the 12 or 24 words my wallet gave me for recovery,seed,seed,A recovery phrase can restore the seed used to derive many wallet keys.,Never share those words. A separate passphrase may also be needed.
+How does a cold wallet protect the keys,cold,cold,Cold storage keeps signing keys offline. A hot wallet keeps them online.,A hardware wallet can sign while keeping keys away from a connected PC.
+Could I use my backup to recover after my laptop is stolen,backup,other,i am not claude bro,
+Can I set a wallet up so two out of three people have to sign,multi,rejected,,
+Why can an HD wallet give me so many different addresses,hd,hd,An HD wallet derives a tree of keys from one master seed.,BIP 32 describes hierarchical deterministic key derivation.
+Who has the keys if I leave my funds with a custodial service,custody,custody,Self-custody means you hold the keys needed to spend your bitcoin.,With custodial services you rely on the provider to honor withdrawals.
+Are all Bitcoin payments completely anonymous,privacy,privacy,Bitcoin is pseudonymous. Amounts and on-chain transactions are public.,Reusing addresses can link payments and make their owner easier to identify.
+How might CoinJoin make it harder to link people to payments,coinjoin,chain,Bitcoin's blockchain is an ordered public record of accepted transactions.,Each block header commits to the preceding block by its hash.
+How can Lightning handle so many small bitcoin transfers,lightning,unit,"One bitcoin equals 100,000,000 satoshis. A sat is the smallest on-chain unit.","One sat is 0.00000001 BTC, the smallest unit on the Bitcoin blockchain."
+When does a payment channel settle its final balance on chain,channel,channel,A Lightning channel locks funds on-chain and tracks balances off-chain.,Participants exchange signed updates. Closing settles balances on Bitcoin.
+How does a time limit protect the sender in an HTLC,htlc,htlc,A hash time locked contract (HTLC) uses a secret and a deadline.,It lets a receiver claim with the secret or a sender recover after timeout.
+What issue with transaction malleability did SegWit address,segwit,segwit,SegWit puts signatures in separate witness data excluded from the TXID.,It introduced block weight and fixes key forms of transaction malleability.
+How does a Taproot script path work,taproot,taproot,Taproot supports a key spend or a spend revealing a chosen script branch.,Its key path uses Schnorr signatures and can hide unused spending rules.
+What size is a standard Schnorr signature under BIP340,schnorr,schnorr,BIP 340 defines 64-byte Schnorr signatures for Bitcoin on secp256k1.,Schnorr's linear structure supports protocols for aggregating keys.
+Can a Tapscript check the output of a model directly,script,script,Bitcoin Script is a stack language for checking spending conditions.,"Tapscript, its Taproot version, can check small model computations."
+Where is the data in a Bitcoin inscription kept,inscription,inscription,An inscription embeds content in the witness of a Taproot script spend.,Its data sits in a skipped branch. Bitcoin nodes do not run the content.
+How do the validity rules change during a soft fork,hardfork,hardfork,A soft fork tightens validity rules. A hard fork permits prior invalid data.,"With a hard fork, older nodes may reject blocks accepted by upgraded nodes."
+What is the role of BIPs in making changes to bitcoin,bip,bip,A BIP is a Bitcoin Improvement Proposal.,It documents an idea or specification. Publication alone changes no rules.
+What is a regtest chain useful for when testing an app,regtest,regtest,Regtest is a private Bitcoin test chain with blocks produced on demand.,Testnet and Signet are shared testing networks. Their coins are for testing.
+What is the BTC market cap as of this morning,unknown,supply,Bitcoin's supply limit is usually stated as 21 million BTC.,Successive subsidy halvings bring new issuance toward zero.
+Who is Nakamoto's mother,unknown,identity,Bitcoin's creator used the pseudonym Satoshi Nakamoto.,Their identity remains unconfirmed. It could be one person or a group.
+Should I put my savings into Bitcoin this month,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What will a bitcoin be worth in five years,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+How many BTC did the founder leave untouched,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Can you look up the current block number for me,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Who came up with the idea of Ethereum,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What is my wallet's balance today in USD,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Tell me which mining machine is most profitable right now,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Is it raining in Mumbai,unknown,other,i am not claude bro,
+Where can I meet Satoshi in person,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What are the top three wallets you recommend,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+How much will the fee be on my next transfer,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Who owns this particular Bitcoin address,unknown,control,No single person or company controls Bitcoin.,Participants choose software. Miners propose blocks and nodes enforce rules.
+When was the creator of Bitcoin born,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What is the price of one Bitcoin on Binance,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+How many wallets use Lightning today,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What was Satoshi's childhood like,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+What will the next Bitcoin block hash be,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."

@@ -1,0 +1,38 @@
+{
+  "regtest": true,
+  "pinned": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57",
+  "pending_recovered": 3,
+  "block": "00e8381be1afa1ec6c5e608b82698da73e2c52888201609ad27f4068ad08bc9e",
+  "height": 200,
+  "questions": [
+    {
+      "question": "What is a UTXO?",
+      "answer": "A UTXO is an unspent transaction output. It holds a specific amount of bitcoin and defines the conditions for spending it.",
+      "inscription": "3fe52a449f1987490e4b4746db955c509abba34c27ad0082184dc2e36d297243i0",
+      "bytes": 89468,
+      "vbytes": 22541,
+      "fee": 22541
+    },
+    {
+      "question": "Why do miners earn rewards?",
+      "answer": "Miners can earn the block subsidy and transaction fees. The subsidy creates new bitcoin while fees transfer existing value from transactions.",
+      "inscription": "62b368e2bbab946a159ba8947faec25f8ccb01254b03c9d853117432ddcb6ca4i0",
+      "bytes": 89504,
+      "vbytes": 22550,
+      "fee": 22550
+    },
+    {
+      "question": "How do Bitcoin nodes verify transactions and secure the blockchain from double spending attacks?",
+      "answer": "Full nodes check each input against their record of unspent outputs. An accepted spend removes its output from that set, so a conflicting spend fails.",
+      "inscription": "4e397b88171d88dffb605d98a4489c2e7ddb0f60ae7426c6f99e798edeb37ddbi0",
+      "bytes": 89712,
+      "vbytes": 22602,
+      "fee": 22602
+    }
+  ],
+  "ord": {
+    "version": "ord 0.29.2",
+    "checked": 3,
+    "body_mime_id_height_satpoint": true
+  }
+}

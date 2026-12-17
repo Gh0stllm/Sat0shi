@@ -1,0 +1,756 @@
+{
+  "network": "regtest localhost",
+  "core": "/Satoshi:29.0.0/",
+  "regtest_public_key": "842852ba432c79f98b59708c1311260dce5584deffc8aca9de725c2475b860f8",
+  "verified_nodes": 2,
+  "blocks": [
+    {
+      "height": 102,
+      "block": "521f9fd39365c4a7bda6cff2a744af50a9681504496af8f804f3bba38c22f847",
+      "relay_seconds": 15.62,
+      "pairs": 42
+    },
+    {
+      "height": 103,
+      "block": "6a6aa506ab9428b7bd1fe56fe004bd020eb599e1dba788a470547d823ba74671",
+      "relay_seconds": 3.663,
+      "pairs": 1
+    }
+  ],
+  "questions": [
+    {
+      "question": "What do Bitcoin miners earn from transaction fees?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "4a4d81b569c41ad89268fa95b9d829846aa63fc0310f9eb0f7ac525eda3deba6",
+        "1e4c8a2014247406b2c56e0ad95af4b64fa942312b9de70ea4fdfa36919d1de0"
+      ],
+      "wtxid": "ead2d2a46d0ceee17f29c125d88e25b4b23fa80c7f461c2387b664885ae28d58",
+      "commit_bytes": 231,
+      "execution_bytes": 89311,
+      "total_bytes": 89542,
+      "total_vB": 22528,
+      "height": 102
+    },
+    {
+      "question": "What do Bitcoin miners earn?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "3810c49497ad8e3f43e0cb9b428209645cd4560ac097bc449489f71a45f987a5",
+        "42e3a7f26aaf273960d1a8a993a5c9c9bb1fb38bf246f447cc80fbf1aadb0e54"
+      ],
+      "wtxid": "c3a90645bef7c99ed62f80cf73a6c0c4f1ec69cdd6ef354acf0e8fa51f4e5a7d",
+      "commit_bytes": 231,
+      "execution_bytes": 89267,
+      "total_bytes": 89498,
+      "total_vB": 22517,
+      "height": 102
+    },
+    {
+      "question": "Do full nodes verify transactions?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "f4cc888ec2abeb5e8e60250f6c9e4dd33779fe5bb5b38a349fceadc76749b869",
+        "d91fbdfdf3599505e6a3103cd598b6c6ff96a9eea8aea196b00c899d9d42cb5a"
+      ],
+      "wtxid": "e8b0a9d3d38b3ec45ebe25ce159b49412a6d2ee060b9e9636cb57f195b20dfa9",
+      "commit_bytes": 231,
+      "execution_bytes": 89279,
+      "total_bytes": 89510,
+      "total_vB": 22520,
+      "height": 102
+    },
+    {
+      "question": "Do Bitcoin nodes verify digital signatures?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "4f7bc3a845748602fd88201892d39a7739ea2ed233d196c6e8432c173f183682",
+        "dd29868177bb1bcb5d0db6e94e224400bdfe720a61e8ec6ac04dbcb950d89c7b"
+      ],
+      "wtxid": "1fefdaf08983860761f59e62d5860730cf960d22f866bcb639838f9f9fd8c698",
+      "commit_bytes": 231,
+      "execution_bytes": 89297,
+      "total_bytes": 89528,
+      "total_vB": 22524,
+      "height": 102
+    },
+    {
+      "question": "Do full nodes verify digital signatures?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "a723aa338862070c3584553f6d28748f1c545ad5f163a9494c418f58bd1d1fbd",
+        "26a32cbcaedacf34d58bd5f60d8c41610703a849fc9b1df149bf65568bace342"
+      ],
+      "wtxid": "d1459972dd13d524407e2a76246b8be0069e25c605385af5bc24b4b10fe45b62",
+      "commit_bytes": 231,
+      "execution_bytes": 89291,
+      "total_bytes": 89522,
+      "total_vB": 22523,
+      "height": 102
+    },
+    {
+      "question": "What do Bitcoin miners include in blocks?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "3ec2f13a308621ed06f99b5984fe2edd638294a9db692a15b9171d817f5883b4",
+        "1d78922b89282bad34c7dc55d32f1d28c14051a703a28c3b30cf12bd4802cbf5"
+      ],
+      "wtxid": "3af44296be759bc6ed50430da467e4bdb59db9a4e624d2d11a242797616e2b96",
+      "commit_bytes": 231,
+      "execution_bytes": 89293,
+      "total_bytes": 89524,
+      "total_vB": 22523,
+      "height": 102
+    },
+    {
+      "question": "Do Bitcoin wallets create payments?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "3d6cf01bf36e9679c884cb95d3bf13c011266b8027142d9e0926a06b5d5852d2",
+        "2d30dd827bb958e58e6337db5f5036e94e3a2f118fe5ce8a035bb58eb0b69acb"
+      ],
+      "wtxid": "0bec946b6889e758111a215204541264f5b651593e731b3e6e728cae44b71137",
+      "commit_bytes": 231,
+      "execution_bytes": 89281,
+      "total_bytes": 89512,
+      "total_vB": 22520,
+      "height": 102
+    },
+    {
+      "question": "Do private keys create digital signatures?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "d54cb3bba4b3db2864dd1055f623b5f8ef08e788529f8a5ba59f64a8c5a70406",
+        "a551a771681e5138cce547c1d9b6b517c8412787bf2c2b8c30f57cf26ef9a025"
+      ],
+      "wtxid": "37b4272d7b49821d4fba78a5fd4d7b70f89de4edcb4bcc3be33c7d9515420345",
+      "commit_bytes": 231,
+      "execution_bytes": 89295,
+      "total_bytes": 89526,
+      "total_vB": 22524,
+      "height": 102
+    },
+    {
+      "question": "Do private keys produce digital signatures?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "77a09f43dc95983894c70f1211a08f732b900e273f5abf21347c0a0a679912c1",
+        "b81b1cb46a6260bc2fbfca5b2f4e17753cedeec1ef876ed96f44e1a70d4a1be2"
+      ],
+      "wtxid": "8273f661d4fcf25e408fad19ff173f0bb15afac62d916ff589fddac964792459",
+      "commit_bytes": 231,
+      "execution_bytes": 89297,
+      "total_bytes": 89528,
+      "total_vB": 22524,
+      "height": 102
+    },
+    {
+      "question": "What do Bitcoin miners produce when mining new blocks?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "b9befd5527e5adf91984734332808519483156086f6bc596177ebcde2db6852f",
+        "29436c9714f1ccf4ec9eac8215d84bb1ac588ed7b48f4b2146d095e17fd3a274"
+      ],
+      "wtxid": "38d26bde8b550162ad648926b98d3bd1c6a212b37d07e7eb9225e6dcbb92833a",
+      "commit_bytes": 231,
+      "execution_bytes": 89319,
+      "total_bytes": 89550,
+      "total_vB": 22530,
+      "height": 102
+    },
+    {
+      "question": "Do Bitcoin nodes enforce consensus rules?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "e921aeb6e4269eb7018ed6c668e91b8a113bcf87357a3f169cc7a95122bae8f2",
+        "ff656921a73df7c27e8cf0273506a55a52f385a3cb009ba472371353662d2c14"
+      ],
+      "wtxid": "d448f493e5d9d2d32fb943f95661229397876bd669856b84325822eeb61457b1",
+      "commit_bytes": 231,
+      "execution_bytes": 89293,
+      "total_bytes": 89524,
+      "total_vB": 22523,
+      "height": 102
+    },
+    {
+      "question": "Do full nodes verify signatures?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "ab9c581b5a47516ed7390f9f4b1d2111ef9a4391f1a2632c4498cfe0a8055311",
+        "b824aa9eb5d968b225ffa55a82990bdac687880a2a5ce8268aaa58378f52722b"
+      ],
+      "wtxid": "dd07594669ed845a4c034dbf2040170478bb0dd0f3c74f03894d0bc962c5ff3d",
+      "commit_bytes": 231,
+      "execution_bytes": 89275,
+      "total_bytes": 89506,
+      "total_vB": 22519,
+      "height": 102
+    },
+    {
+      "question": "What do Bitcoin miners include?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "3c6e655515810ad93eab37f8ebd0aca92439a68a0a11110d9e6ad199e7d1b7eb",
+        "eab4e493a75bb76c99787664813c706a4c4bae1b862626940edd0e6baa81de4a"
+      ],
+      "wtxid": "28f9a732e6c32081c4cd3b77c9897c25c0d35d829d4181f4b4b594a97f04d891",
+      "commit_bytes": 231,
+      "execution_bytes": 89273,
+      "total_bytes": 89504,
+      "total_vB": 22518,
+      "height": 102
+    },
+    {
+      "question": "What do Bitcoin wallets create?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "960b6b37f119cd33cb892a8ad4462c8524e0c2b9be3453892f32ff8d1b6aff1c",
+        "09c2f9d51e0ead793f0a309efd8bcffe8d75cc9bf9b9af380389fb1f488646f7"
+      ],
+      "wtxid": "1a1b2f5c56a6093cb5e2834e11da3ebfc3f8555ff99ae892da708cc24c783a81",
+      "commit_bytes": 231,
+      "execution_bytes": 89273,
+      "total_bytes": 89504,
+      "total_vB": 22518,
+      "height": 102
+    },
+    {
+      "question": "What do nodes verify about transactions?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "5f48fe4c84d591ae490c4ffc20324867264af6bb53d0ea96b2df1c1ab9cfd4ac",
+        "9a4af976c6b8bab924ba1363325b1420419d6dd67bb9fe4cdb3f15d713afaf33"
+      ],
+      "wtxid": "128ea6d7b2bd5c07938d6a6e8aa8d1f61e0839e8f05e4f62c0783457b7dd1105",
+      "commit_bytes": 231,
+      "execution_bytes": 89291,
+      "total_bytes": 89522,
+      "total_vB": 22523,
+      "height": 102
+    },
+    {
+      "question": "Who invented Bitcoin?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "b9349ee183f1923e3957018c81fa07cbcae6884b0947aeeb2e0bb8571f1fa845",
+        "c9d0ee54058d9b75e362053fcad0d4cf0ca1e485e5c7a5bf6184524f271081d0"
+      ],
+      "wtxid": "a872a754bb2d7847b91c0fe76bd0427d8cd9ec876d61d1d5239785bccd137af4",
+      "commit_bytes": 231,
+      "execution_bytes": 89253,
+      "total_bytes": 89484,
+      "total_vB": 22513,
+      "height": 102
+    },
+    {
+      "question": "What is a UTXO?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "9fef5288faf4981cc8d6a52b0f19674806c8d6fb6047e8ac23e4f179681a5f0a",
+        "d541d4484699bd72468ba619e83a441c02fa83d3b2fd9f99822dee13b7080fc2"
+      ],
+      "wtxid": "4e0402452e6ad976a770d0baf01702e9fe4d5554837489c2199df04f04fc0b02",
+      "commit_bytes": 231,
+      "execution_bytes": 89241,
+      "total_bytes": 89472,
+      "total_vB": 22510,
+      "height": 102
+    },
+    {
+      "question": "What is the weather?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "c6e7b8ef605106aba73d8944fe30692ee1f9a1dabbdb57af56a364e559dab43b",
+        "c7ca04b5626f811a5ab97ed9525607ca9d12ef6b3e687a6637aef171fe4dc901"
+      ],
+      "wtxid": "f3c856ca8b2a2813aad0cb6b582a06d977fadc811b300c515bf2391b2e139819",
+      "commit_bytes": 231,
+      "execution_bytes": 89251,
+      "total_bytes": 89482,
+      "total_vB": 22513,
+      "height": 102
+    },
+    {
+      "question": "How do Bitcoin nodes verify transactions and secure the blockchain from double spending attacks?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "dabf089998edf359a7fcb39df5e993142d8e0db2ff8a6a8fa7097204704dd7cd",
+        "720d55437ea2da83340afca85de82339e3ab5332ff79e3c668a8bec785bfb90b"
+      ],
+      "wtxid": "a96aa1fcfb04b955053364a8b50ec7ff50d8612858ef9f1b5ef693916af824a9",
+      "commit_bytes": 231,
+      "execution_bytes": 89403,
+      "total_bytes": 89634,
+      "total_vB": 22551,
+      "height": 102
+    },
+    {
+      "question": "Which name did the creator of Bitcoin use online?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "dcac0db2ab9b28b190200260fd693ee9674e61b50867a14fd6800d4741650420",
+        "10a755cfa08b345b9e0465e60ba2195cae57cadebd699cb8e570f3a9e3f1664f"
+      ],
+      "wtxid": "2ffee75341a94bb88e688d85340cd36c13751f83f3fc13202f1024867adf994e",
+      "commit_bytes": 231,
+      "execution_bytes": 89309,
+      "total_bytes": 89540,
+      "total_vB": 22527,
+      "height": 102
+    },
+    {
+      "question": "In what year did the Bitcoin white paper first appear?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "1a4978c72034a66c229de235e5864b4b0f27544afc8c072c3edcdc7efbab282f",
+        "3667bdd2ccf9d64cc616866f2eef0de749d029064efe30f2dd4fcadc42c96db6"
+      ],
+      "wtxid": "572ace55c3e1bf4f2dfb1e9c6b7b7a5a22095e7c2ea14999fa6a43b619da6837",
+      "commit_bytes": 231,
+      "execution_bytes": 89319,
+      "total_bytes": 89550,
+      "total_vB": 22530,
+      "height": 102
+    },
+    {
+      "question": "What is the very first Bitcoin block called?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "85a9abceef535bf4bc893d93ad59093a4bd164d39bdb42f966fc283cf3b7ec0e",
+        "bf2b5f3f8772701750bd1b1538216f5bcfea49504f14f4ac581d6355df088154"
+      ],
+      "wtxid": "885e6db364704e631bd0ff09c9800345c8a61b12df20e068c04f96ee6ebcef27",
+      "commit_bytes": 231,
+      "execution_bytes": 89299,
+      "total_bytes": 89530,
+      "total_vB": 22525,
+      "height": 102
+    },
+    {
+      "question": "Roughly how many bitcoins can ever exist?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "079a216d13caa744692f2f357f8d72a3b7604e295ce13401fa6f384bdcf80382",
+        "ab1f5445b9b2dca4f6f99719edb6605777b7be7785ee8b3b914deb2853be5623"
+      ],
+      "wtxid": "c588c40cf42153c0735fe2815d492e678747ec979a502eabbef58e6aaa41be7b",
+      "commit_bytes": 231,
+      "execution_bytes": 89293,
+      "total_bytes": 89524,
+      "total_vB": 22523,
+      "height": 102
+    },
+    {
+      "question": "How many satoshis make up one whole bitcoin?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "034331c2b08775c66e704f5054c8dcfea1c2b65516b53c91793a578bbbc32e48",
+        "8e653e90a543cf3a78a897dcd0347a067823e684599f8e25ea6899012c6af978"
+      ],
+      "wtxid": "4bd66272e7a8b90cf8bfa182111db28b6af616faa185a09e5172d7b6a0c380d3",
+      "commit_bytes": 231,
+      "execution_bytes": 89299,
+      "total_bytes": 89530,
+      "total_vB": 22525,
+      "height": 102
+    },
+    {
+      "question": "How long does a new Bitcoin block take on average?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "d99be3df63acbd91226ab4ac4cf8b513c7adbb4a7fd5ec1e832ead44dfaedb39",
+        "942e47d62ed26800b31aeb816632fd27fbff22b4681e965a81b4bcd573cd9bb5"
+      ],
+      "wtxid": "4f92b69e85a355f088b5a147b6fc7a3bb554520be466f7431b0badca7b0f8cad",
+      "commit_bytes": 231,
+      "execution_bytes": 89311,
+      "total_bytes": 89542,
+      "total_vB": 22528,
+      "height": 102
+    },
+    {
+      "question": "Which part of the mining reward gets cut at a halving?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "980b611effc32fd3bc66fa39c3221f0fe9e9b86b34c60725fdc68932731acd42",
+        "4f4fa3a18d0f284312d35d0bf6f4d43dd8c1a6abe7ff2ea0f9cc6d454edf9d61"
+      ],
+      "wtxid": "2c6e6a9bca492011b358f17ba1483ab78331129e286ff5160b21e9353328c94c",
+      "commit_bytes": 231,
+      "execution_bytes": 89319,
+      "total_bytes": 89550,
+      "total_vB": 22530,
+      "height": 102
+    },
+    {
+      "question": "What are the two sources of a Bitcoin miner's block reward?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "e670acdce8808216e0620c6be5e44fbe1482c572a92620f2a17db7df6c1f805f",
+        "8a3095bfb26369daa03d6158f0f44577fe80655e30caf226051a789af0fd6e66"
+      ],
+      "wtxid": "becf9a200a4c8538223ac68f7e2ce72db4573a26cb40affc5aaa5cd539e4dbed",
+      "commit_bytes": 231,
+      "execution_bytes": 89329,
+      "total_bytes": 89560,
+      "total_vB": 22532,
+      "height": 102
+    },
+    {
+      "question": "What must a Bitcoin miner find for proof of work?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "f4ac59afc293be56e3f334449537342df726cd13f6181bb1b20d99631d2c3961",
+        "21da822a2947ae5d5d14e409dbaa115e56a1c0f1558abee51949b8d4eafeee08"
+      ],
+      "wtxid": "c63c7faccf6b28f419c81b6d2bd4380bcd67c89675de25c696c6bac6a97f3c36",
+      "commit_bytes": 231,
+      "execution_bytes": 89309,
+      "total_bytes": 89540,
+      "total_vB": 22527,
+      "height": 102
+    },
+    {
+      "question": "Why does Bitcoin adjust mining difficulty?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "6ef33f5dfb5fcf880fc6edd1f43b490b45f2139912f69e274fbe1b49ebb7008a",
+        "3475d6b9cd820b92f8f1ad00f63d0d76e6127cf7297094e352516e0eb38d046a"
+      ],
+      "wtxid": "bdabaf002afaf351880e8b6f3367fdabd13014af009612153c1eb75c750bf981",
+      "commit_bytes": 231,
+      "execution_bytes": 89295,
+      "total_bytes": 89526,
+      "total_vB": 22524,
+      "height": 102
+    },
+    {
+      "question": "What does a full node do with an invalid block?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "06cc32abc8c5e4f0dee6bbdc56514187397fbebdc9a2410a52bd3252c36e8d00",
+        "4704d4849f41a0b1c649e44fb8898238ff88718f48ce96dee358ab9450a05e72"
+      ],
+      "wtxid": "282a1bf5b6845a8922f2b86745002b80c7a3b42595482c1186ee62da872a705b",
+      "commit_bytes": 231,
+      "execution_bytes": 89305,
+      "total_bytes": 89536,
+      "total_vB": 22526,
+      "height": 102
+    },
+    {
+      "question": "What does UTXO stand for in a Bitcoin transaction?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "a107157fc81a2ad1ee3a41798e038fba38d7929e68202121328297c637993f16",
+        "a0d63cff03539a3b69ae36d6089430a1d62d4c84124c75702104d6ee0536e320"
+      ],
+      "wtxid": "cb54ce9cd32febf01bab72905ca2d03ab1ae227a57b7ef22f38ac73c9e6be1d1",
+      "commit_bytes": 231,
+      "execution_bytes": 89311,
+      "total_bytes": 89542,
+      "total_vB": 22528,
+      "height": 102
+    },
+    {
+      "question": "Can two Bitcoin transactions both spend the same output on the same chain?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "4633516c02883b56c4344f2a521d95c9824e4b0566020bf6172d26b97efd4f82",
+        "0b022928c859cebbfddc2ad4809cf83cb8d9a99bc1eb91d8c7300aa0f61e1317"
+      ],
+      "wtxid": "fa04a2c429eb9c0785552b23216deecac6696c9ac2b3a9434b42ee39094ade0e",
+      "commit_bytes": 231,
+      "execution_bytes": 89359,
+      "total_bytes": 89590,
+      "total_vB": 22540,
+      "height": 102
+    },
+    {
+      "question": "Where do nodes keep transactions waiting for a block?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "6c6d41decc83581278c53a27b5966aaff944cf9a2068c2c11be62311af8699b4",
+        "de714b013be8d6498de70c90972f9e3c85cfbf60d11aaf8fc965de1d69640c92"
+      ],
+      "wtxid": "ee88d0289b46dea5445251d554ff20e1aed4cdc64c8ce8d67f4da379e0330edb",
+      "commit_bytes": 231,
+      "execution_bytes": 89317,
+      "total_bytes": 89548,
+      "total_vB": 22529,
+      "height": 102
+    },
+    {
+      "question": "How is a Bitcoin transaction fee calculated from inputs and outputs?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "b96e421c19104e9f9b9403966efa4ff13c0400bb048f8e14aaea7a2e45229708",
+        "a250921159e10e830be2ef5bda4ca590897efb602c2e3f447138723f55b1c155"
+      ],
+      "wtxid": "75e55f0e3979fd47737ad5098b9da31deddf2a4557370426f5cace6963761fd5",
+      "commit_bytes": 231,
+      "execution_bytes": 89347,
+      "total_bytes": 89578,
+      "total_vB": 22537,
+      "height": 102
+    },
+    {
+      "question": "Why would a Bitcoin transaction need a change output?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "0795532be5d9e244ac5289e7b8124936715e175f9e9633c54e30371814774479",
+        "eb79a2df4145dfc532dbee442a0e852405fd6fce808f96ad4b07d4f3fcc9103a"
+      ],
+      "wtxid": "c3aaf653821906127da4e9edc61ab581c54b84732ffaecedffc89c528187f503",
+      "commit_bytes": 231,
+      "execution_bytes": 89317,
+      "total_bytes": 89548,
+      "total_vB": 22529,
+      "height": 102
+    },
+    {
+      "question": "How does a Bitcoin transaction get its first confirmation?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "782ca917bd0e76f6c50084a22fbcf01298d7f328c3f04e364a6782f0c4007220",
+        "ad7f306fecd26aafc65f12cd04988945f8626c4400f26b9c92bfc160df2ca6d9"
+      ],
+      "wtxid": "877de0fd2ecffca9e6119f03572c757ef80864a09779d80387e3d9046eb5f16d",
+      "commit_bytes": 231,
+      "execution_bytes": 89327,
+      "total_bytes": 89558,
+      "total_vB": 22532,
+      "height": 102
+    },
+    {
+      "question": "What role does a private key play in Bitcoin signatures?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "18003995993d3d85806ae6d196ecdfc26354af7f87370ea606aa3278ce86cec9",
+        "87d0a60335f8803da54918b849009ef9e6ea5b500976ece8c5d1a3d9a06e386e"
+      ],
+      "wtxid": "dca735639b4fe59011dede6eda553eb7b18967028665f5e3dc71b1fbcdb86ffa",
+      "commit_bytes": 231,
+      "execution_bytes": 89323,
+      "total_bytes": 89554,
+      "total_vB": 22531,
+      "height": 102
+    },
+    {
+      "question": "How does a public key help check a Bitcoin signature?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "51e1e8e8dd568d1ead385df4525fff21c8db5df22761de213cf2fae8821bbe64",
+        "ff6200cb09caccbda86b6167302b828d8b1fcdc5acd5bd28e9988dda23b32530"
+      ],
+      "wtxid": "370365d8dd9dad598161e5a35bf55dd3272dc52decd7ad64decb433e737c2624",
+      "commit_bytes": 231,
+      "execution_bytes": 89317,
+      "total_bytes": 89548,
+      "total_vB": 22529,
+      "height": 102
+    },
+    {
+      "question": "What does a Bitcoin wallet manage for its owner?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "5a9c8b27a0e79cb6a33db01a3f4e4c480461f54ec2bbc5631565549fa3effc98",
+        "c8e230a37ab0c188a0322020b7a22a9868a1d28ecc516c0564e40fb3f8eb2553"
+      ],
+      "wtxid": "e95542ff190a5002123a87aa26de50ce50246cf585a448a7485bcd6c3d6c0a3e",
+      "commit_bytes": 231,
+      "execution_bytes": 89307,
+      "total_bytes": 89538,
+      "total_vB": 22527,
+      "height": 102
+    },
+    {
+      "question": "Why do leaves change color in autumn?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "33837bb7b149f5b0db9d16409833ee244d575532906ac918d2c3f44f794db7ce",
+        "d3ce669149e2746aff24ed83440133efabba0072530666c19c341ebec439ef2a"
+      ],
+      "wtxid": "41acaa757c0410b963f0f1d2a3685eb8d150713df9db86ca35ffa889986c7bd6",
+      "commit_bytes": 231,
+      "execution_bytes": 89285,
+      "total_bytes": 89516,
+      "total_vB": 22521,
+      "height": 102
+    },
+    {
+      "question": "Can you write a short poem about winter?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "d5febc7a9c66471de83c2f22ef591ecea9a234bffa9e15858d3262063aaa1e43",
+        "874806a0ac066790e9615a0bc456279950ffa87b52e3058e5a4692e77b782ce7"
+      ],
+      "wtxid": "b3b8b568d303040334f911fce6f074f74ba1fd5ccab23be332b4add5f6398714",
+      "commit_bytes": 231,
+      "execution_bytes": 89291,
+      "total_bytes": 89522,
+      "total_vB": 22523,
+      "height": 102
+    },
+    {
+      "question": "How long should I bake a loaf of bread?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "948d6776ee0a6f41d5fa3e68f918f04781812fc8591cf6f0279d059b7e1f66d1",
+        "3e83916627dfacbe92845c0f4e50866f690010cf3ee288ffd9564261d60d2dfa"
+      ],
+      "wtxid": "0d7c70a075a51a548803b7f1c39dec998fea6f60759beb3728b524fa00a42911",
+      "commit_bytes": 231,
+      "execution_bytes": 89289,
+      "total_bytes": 89520,
+      "total_vB": 22522,
+      "height": 102
+    },
+    {
+      "question": "Which planet has the most famous rings?",
+      "compiler": {
+        "bytes": 88971,
+        "sha256": "397f07ba66dd6b80f0d6e9b7e4287185151cd6e75fd3a01907c9d34925a6de57"
+      },
+      "txids": [
+        "60dc07b68d2080872ec5505c3a25a5889d2dcd0f979358458adf2dd0749a5862",
+        "9d54e15da40751891bd3ebcceab8afb80adeddccc634b16ec2db78c18ec09751"
+      ],
+      "wtxid": "2b324f44beaf0b59ec9ebafc22cd1116317ae0f3cff69d72e4347e6843ba8b73",
+      "commit_bytes": 231,
+      "execution_bytes": 89289,
+      "total_bytes": 89520,
+      "total_vB": 22522,
+      "height": 103
+    }
+  ],
+  "all_signed_before_nodes_started": true,
+  "responder_transactions": 0,
+  "answer_arguments": 0
+}

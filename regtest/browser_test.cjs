@@ -1,0 +1,65 @@
+// End-to-end test of the actual local v12 reader and Bitcoin Core queue.
+const fs=require('node:fs'), path=require('node:path'), assert=require('node:assert/strict');
+let chromium;
+({chromium}=require('playwright-core'));
+const port=Number(process.argv[2]||18452);
+const root='http://127.0.0.1:'+port+'/';
+(async()=>{
+ const browser=await chromium.launch({headless:true,channel:'chrome'});
+ try{
+ const page=await browser.newPage({viewport:{width:1440,height:960}});
+ const errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+ await page.goto(root);
+ await page.waitForSelector('#archive a');
+ const before=await page.locator('#archive a').count();
+ assert(before>=43);
+ await page.screenshot({path:'evidence/home.png'});
+ await page.locator('#prompt').fill('What do Bitcoin miners earn from transaction fees?');
+ await page.waitForSelector('#inscribe:enabled');
+ const estimate=await page.locator('#quote').innerText();
+ await page.click('#inscribe');
+ await page.waitForSelector('#reader .pending');
+ await page.screenshot({path:'evidence/queue.png'});
+ console.log('pending',estimate,page.url());
+ const link=page.url(),id=link.split('#')[1];
+ await page.reload();
+ await page.waitForSelector('#reader .verified:not(.pending)',{timeout:35000});
+ assert((await page.locator('#reader').innerText()).includes('earn the block subsidy'));
+ assert((await page.locator('#reader').innerText()).includes(id+'i0'));
+ const art=page.frameLocator('iframe');
+ await art.locator('#flip').waitFor();
+ await page.screenshot({path:'evidence/answer.png'});
+ await art.locator('#flip').click();
+ await art.locator('p:visible').waitFor();
+ assert((await art.locator('p').innerText()).includes('earn the block subsidy'));
+ await art.locator('#flip').click();
+ await page.setViewportSize({width:390,height:844});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.waitForTimeout(600);
+ await page.screenshot({path:'evidence/phone.png'});
+ await page.click('#toggle');
+ await page.locator('#lookup').fill(id.slice(0,15));
+ assert.equal(await page.locator('#archive a').count(),1);
+ await page.click('#closeSide');
+ const detail=await (await page.request.get(root+'api/questions/'+id)).json();
+ const hex=await (await page.request.get(root+'api/questions/'+id+'/raw')).text();
+ assert(detail.verified && detail.tokens.flat().length===48 && hex.length>178000);
+ await page.waitForTimeout(400);
+ await page.setInputFiles('#localFile',{name:id+'.hex',mimeType:'text/plain',buffer:Buffer.from(hex)});
+ await page.waitForSelector('#fileResult h3');
+ assert((await page.locator('#fileResult').innerText()).includes(detail.answer));
+ await page.click('#closeFile');
+ const all=await (await page.request.get(root+'api/questions')).json();
+ assert.equal(all.items.length,before+1);
+ const test=all.items.find(i=>i.source==='test');
+ const prev=await (await page.request.get(root+'api/questions/'+test.id)).json();
+ assert(prev.verified && prev.answer===test.answer && prev.inscription==null);
+ const sample={question:detail.question,answer:detail.answer,txid:id,block:detail.block,inscription:detail.inscription,
+   quoted:estimate,raw_reveal_bytes:hex.trim().length/2,history:all.items.length,verified:detail.verified,pending_seen:true,replayed_after_reload:true,errors};
+ console.log(sample);
+ assert.deepEqual(errors,[]);
+ fs.writeFileSync('evidence/browser.json',JSON.stringify(sample,null,2)+'\n');
+ } finally {await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1});

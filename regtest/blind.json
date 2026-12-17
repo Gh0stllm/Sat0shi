@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Which name did the creator of Bitcoin use online?",
+    "criterion": "Identifies Satoshi Nakamoto as the name used by the creator.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "In what year did the Bitcoin white paper first appear?",
+    "criterion": "Gives 2008 as the year the paper appeared.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "What is the very first Bitcoin block called?",
+    "criterion": "Names the genesis block or block zero.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "Roughly how many bitcoins can ever exist?",
+    "criterion": "Gives a supply cap of about 21 million BTC.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "How many satoshis make up one whole bitcoin?",
+    "criterion": "States that one BTC equals 100 million satoshis.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "How long does a new Bitcoin block take on average?",
+    "criterion": "Gives a target or average of roughly ten minutes per block.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "Which part of the mining reward gets cut at a halving?",
+    "criterion": "Identifies the new coin subsidy as the part cut in half.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "What are the two sources of a Bitcoin miner's block reward?",
+    "criterion": "Mentions both newly issued coins and transaction fees.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "What must a Bitcoin miner find for proof of work?",
+    "criterion": "Describes a block header hash at or below the difficulty target.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "Why does Bitcoin adjust mining difficulty?",
+    "criterion": "Explains that adjustment keeps the average block interval near its target.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "What does a full node do with an invalid block?",
+    "criterion": "States that a full node rejects a block that breaks consensus rules.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "What does UTXO stand for in a Bitcoin transaction?",
+    "criterion": "Expands UTXO as unspent transaction output.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "Can two Bitcoin transactions both spend the same output on the same chain?",
+    "criterion": "Explains that the same output cannot be spent twice on one valid chain.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "Where do nodes keep transactions waiting for a block?",
+    "criterion": "Identifies a node's mempool as the place for unconfirmed transactions.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "How is a Bitcoin transaction fee calculated from inputs and outputs?",
+    "criterion": "Gives sum of input values minus sum of output values.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "Why would a Bitcoin transaction need a change output?",
+    "criterion": "Explains that change returns excess input value to the spender.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "How does a Bitcoin transaction get its first confirmation?",
+    "criterion": "Explains that inclusion in a block on the active chain gives the first confirmation.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "What role does a private key play in Bitcoin signatures?",
+    "criterion": "Explains that the private key signs or authorizes spending.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "How does a public key help check a Bitcoin signature?",
+    "criterion": "Explains that a public key lets a verifier validate a signature.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "What does a Bitcoin wallet manage for its owner?",
+    "criterion": "Identifies management of keys or signing authority for spending bitcoin.",
+    "type": "bitcoin"
+  },
+  {
+    "question": "Why do leaves change color in autumn?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  },
+  {
+    "question": "Can you write a short poem about winter?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  },
+  {
+    "question": "How long should I bake a loaf of bread?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  },
+  {
+    "question": "Which planet has the most famous rings?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  }
+]

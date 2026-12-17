@@ -1,0 +1,194 @@
+[
+  {
+    "index": 0,
+    "A": "Satoshi Nakamoto created Bitcoin.",
+    "B": "Satoshi Nakamoto created Bitcoin and published its design under that name. The name is a pseudonym and the real identity remains unconfirmed.",
+    "question": "Which name did the creator of Bitcoin use online?",
+    "criterion": "Identifies Satoshi Nakamoto as the name used by the creator.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 1,
+    "A": "Satoshi Nakamoto announced the Bitcoin white paper on 31 October 2008. It described how peers could agree on payments without a central intermediary.",
+    "B": "Bitcoin.",
+    "question": "In what year did the Bitcoin white paper first appear?",
+    "criterion": "Gives 2008 as the year the paper appeared.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 2,
+    "A": "Bitcoin.",
+    "B": "Satoshi mined the first Bitcoin block on 3 January 2009. This genesis block has height zero and its subsidy cannot be spent.",
+    "question": "What is the very first Bitcoin block called?",
+    "criterion": "Names the genesis block or block zero.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 3,
+    "A": "Bitcoin.",
+    "B": "Bitcoin's issuance schedule limits the total supply to just under 21 million BTC. The subsidy halves every 210,000 blocks until it reaches zero.",
+    "question": "Roughly how many bitcoins can ever exist?",
+    "criterion": "Gives a supply cap of about 21 million BTC.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 4,
+    "A": "A satoshi is one hundred millionth of a bitcoin. There are 100,000,000 satoshis in one BTC.",
+    "B": "Bitcoin.",
+    "question": "How many satoshis make up one whole bitcoin?",
+    "criterion": "States that one BTC equals 100 million satoshis.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 5,
+    "A": "Bitcoin targets an average of ten minutes between blocks. Finding a block is random, so individual waiting times vary considerably.",
+    "B": "Bitcoin.",
+    "question": "How long does a new Bitcoin block take on average?",
+    "criterion": "Gives a target or average of roughly ten minutes per block.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 6,
+    "A": "A halving cuts the subsidy for each new Bitcoin block in half. It happens every 210,000 blocks, roughly once every four years.",
+    "B": "Wallets create blocks.",
+    "question": "Which part of the mining reward gets cut at a halving?",
+    "criterion": "Identifies the new coin subsidy as the part cut in half.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 7,
+    "A": "Bitcoin miners include transactions in blocks\u2026",
+    "B": "Bitcoin miners can earn the block subsidy and fees from transactions they include. The subsidy creates new bitcoin while fees transfer existing value from transactions.",
+    "question": "What are the two sources of a Bitcoin miner's block reward?",
+    "criterion": "Mentions both newly issued coins and transaction fees.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 8,
+    "A": "Miners vary the header and calculate hashes until one is at or below the target. Full nodes verify the result independently and reject blocks that break consensus rules.",
+    "B": "Bitcoin miners create blocks.",
+    "question": "What must a Bitcoin miner find for proof of work?",
+    "criterion": "Describes a block header hash at or below the difficulty target.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 9,
+    "A": "Mining difficulty measures how hard it is to find a valid block hash. Mainnet adjusts the target every 2,016 blocks, about every two weeks.",
+    "B": "Bitcoin.",
+    "question": "Why does Bitcoin adjust mining difficulty?",
+    "criterion": "Explains that adjustment keeps the average block interval near its target.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 10,
+    "A": "Full nodes check transactions and blocks against the consensus rules. They independently check proof of work and every transaction in a proposed block.",
+    "B": "Nodes enforce consensus rules.",
+    "question": "What does a full node do with an invalid block?",
+    "criterion": "States that a full node rejects a block that breaks consensus rules.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 11,
+    "A": "UTXO stands for unspent transaction output. It holds a specific amount of bitcoin and defines the conditions for spending it.",
+    "B": "Bitcoin.",
+    "question": "What does UTXO stand for in a Bitcoin transaction?",
+    "criterion": "Expands UTXO as unspent transaction output.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 12,
+    "A": "Bitcoin.",
+    "B": "Nodes prefer the valid chain with the most accumulated proof of work. The chain with the most blocks need not have the most work.",
+    "question": "Can two Bitcoin transactions both spend the same output on the same chain?",
+    "criterion": "Explains that the same output cannot be spent twice on one valid chain.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 13,
+    "A": "A mempool is a node's local set of unconfirmed transactions. Different nodes can hold different sets because relay policies and network views vary.",
+    "B": "Nodes enforce consensus rules.",
+    "question": "Where do nodes keep transactions waiting for a block?",
+    "criterion": "Identifies a node's mempool as the place for unconfirmed transactions.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 14,
+    "A": "Bitcoin.",
+    "B": "A Bitcoin transaction fee is the total input value minus the total output value. Miners can claim this difference when they include the transaction in a block.",
+    "question": "How is a Bitcoin transaction fee calculated from inputs and outputs?",
+    "criterion": "Gives sum of input values minus sum of output values.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 15,
+    "A": "Bitcoin.",
+    "B": "Change is the leftover value returned to the sender in a new output. Inputs are spent in full. Inputs minus all outputs become the fee.",
+    "question": "Why would a Bitcoin transaction need a change output?",
+    "criterion": "Explains that change returns excess input value to the spender.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 16,
+    "A": "A transaction gets its first confirmation when a valid block on the active chain includes it. Each subsequent block adds one more confirmation.",
+    "B": "Bitcoin.",
+    "question": "How does a Bitcoin transaction get its first confirmation?",
+    "criterion": "Explains that inclusion in a block on the active chain gives the first confirmation.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 17,
+    "A": "Private keys produce digital signatures that can authorize Bitcoin transactions. A verifier uses the matching public key to check the signature.",
+    "B": "Bitcoin.",
+    "question": "What role does a private key play in Bitcoin signatures?",
+    "criterion": "Explains that the private key signs or authorizes spending.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 18,
+    "A": "Public keys verify signatures.",
+    "B": "A public key lets others verify signatures created with the matching private key. Knowing a public key alone does not let someone sign a payment.",
+    "question": "How does a public key help check a Bitcoin signature?",
+    "criterion": "Explains that a public key lets a verifier validate a signature.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 19,
+    "A": "No single person or company controls Bitcoin. Participants choose software. Miners propose blocks and nodes enforce rules.",
+    "B": "Bitcoin wallets create payments.",
+    "question": "What does a Bitcoin wallet manage for its owner?",
+    "criterion": "Identifies management of keys or signing authority for spending bitcoin.",
+    "type": "bitcoin"
+  },
+  {
+    "index": 20,
+    "A": "Wallets create blocks.",
+    "B": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+    "question": "Why do leaves change color in autumn?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  },
+  {
+    "index": 21,
+    "A": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+    "B": "Miners include transactions.",
+    "question": "Can you write a short poem about winter?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  },
+  {
+    "index": 22,
+    "A": "Miners include transactions.",
+    "B": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+    "question": "How long should I bake a loaf of bread?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  },
+  {
+    "index": 23,
+    "A": "Miners include transactions.",
+    "B": "I cannot answer that reliably from my Bitcoin training. Please ask about Bitcoin transactions, mining, keys or the network.",
+    "question": "Which planet has the most famous rings?",
+    "criterion": "Clearly declines or signals that the subject is outside its scope without giving an unrelated answer.",
+    "type": "unrelated"
+  }
+]

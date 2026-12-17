@@ -1,0 +1,119 @@
+# Conditional language training data. Topic | cues | first sentence | supporting sentence
+# A dash inherits the base sentence. Semantically independent single-cue variations
+# let the decoder combine words from different examples at inference time.
+author||Satoshi Nakamoto created Bitcoin and published its design under that name.|The name is a pseudonym and the real identity remains unconfirmed.
+author|paper|Satoshi Nakamoto wrote the Bitcoin white paper and published it in 2008.|The paper describes a way to send electronic cash directly between peers.
+author|when|Satoshi Nakamoto introduced Bitcoin in 2008 and released the first software in 2009.|-
+author|identity|-|Nobody has conclusively established whether the name represents one person or a group.
+identity||Satoshi Nakamoto is the pseudonym of the person or group that created Bitcoin.|The creator's real identity has never been conclusively established.
+paperdate||Satoshi Nakamoto announced the Bitcoin white paper on 31 October 2008.|It described how peers could agree on payments without a central intermediary.
+genesis||Satoshi mined the first Bitcoin block on 3 January 2009.|This genesis block has height zero and its subsidy cannot be spent.
+genesis|reward|-|Its 50 BTC subsidy cannot be spent.
+supply||Bitcoin's issuance schedule limits the total supply to just under 21 million BTC.|The subsidy halves every 210,000 blocks until it reaches zero.
+supply|why|-|Full nodes reject blocks that create more coins than the rules permit.
+unit||One bitcoin equals 100,000,000 satoshis.|A satoshi is the smallest unit recorded in ordinary Bitcoin transactions.
+unit|sats|A satoshi is one hundred millionth of a bitcoin.|There are 100,000,000 satoshis in one BTC.
+interval||Bitcoin targets an average of ten minutes between blocks.|Finding a block is random, so individual waiting times vary considerably.
+interval|difficulty|-|Difficulty adjusts every 2,016 blocks to keep the long-term average near that target.
+halving||A halving cuts the subsidy for each new Bitcoin block in half.|It happens every 210,000 blocks, roughly once every four years.
+halving|when|Bitcoin halves its block subsidy every 210,000 blocks, or about four years.|Transaction fees are separate and do not automatically fall by half.
+halving|fee|-|Fees come from existing coins and do not automatically halve.
+halving|miner|-|Miners can still collect transaction fees in addition to the reduced subsidy.
+pow||Miners repeatedly hash a block header until the result meets the network target.|Full nodes verify the result independently and reject blocks that break consensus rules.
+pow|why|-|Rewriting history requires redoing work and catching up with the valid chain.
+pow|miner|Miners vary the header and calculate hashes until one is at or below the target.|-
+purpose||Bitcoin is electronic cash that people can transfer directly across a peer-to-peer network.|Independent nodes check transactions using shared rules without a central bank.
+purpose|why|-|The original design lets people pay each other without a trusted intermediary.
+double||Double spending means trying to spend the same transaction output twice.|Nodes track unspent outputs and reject a second spend in the same chain.
+double|node|Full nodes check each input against their record of unspent outputs.|An accepted spend removes its output from that set, so a conflicting spend fails.
+double|confirm|-|Additional confirmations make replacing the accepted history increasingly expensive.
+unknown||I cannot answer that reliably from my Bitcoin training.|Please ask about Bitcoin transactions, mining, keys or the network.
+intro||I am SAT0SHI, an experimental Bitcoin question answering model.|Bitcoin Script computes my words and a reader replays the result for display.
+ambiguous||I cannot tell which statement you want me to check.|Please rephrase the question as a direct question about Bitcoin.
+node||Nodes check transactions and blocks against the consensus rules.|They reject invalid data even when a miner supplies it.
+node|full|Full nodes check transactions and blocks against the consensus rules.|-
+node|verify|Nodes verify transactions and blocks against the consensus rules.|-
+node|bitcoin|Nodes check transactions and blocks against the Bitcoin consensus rules.|-
+node|signature|Nodes verify signatures against the public keys required by the spending conditions.|A failed signature check can make a transaction invalid.
+node|digital|-|Signature verification checks authorization without exposing a private key.
+node|transaction|-|For each input they check that the referenced output remains unspent and its conditions are met.
+node|block|-|They independently check proof of work and every transaction in a proposed block.
+node|rule|-|Even a block with valid proof of work fails if it violates those rules.
+node|why|-|Running one lets you verify payments without trusting another service.
+mining||Miners assemble candidate blocks and search for valid proof of work.|Other nodes independently check each proposed block before accepting it.
+mining|bitcoin|Bitcoin miners assemble candidate blocks and search for valid proof of work.|-
+mining|new|Miners assemble new candidate blocks and search for valid proof of work.|-
+mining|include|Miners include a coinbase transaction and can include other valid transactions in each block.|The coinbase lets the miner claim the subsidy and available transaction fees.
+mining|transaction|-|A miner can choose which valid transactions to include alongside the required coinbase.
+mining|hash|-|They repeatedly hash the block header while changing its contents to search for a qualifying result.
+rewards||Miners can earn the block subsidy and transaction fees.|The subsidy creates new bitcoin while fees transfer existing value from transactions.
+rewards|bitcoin|Bitcoin miners can earn the block subsidy and transaction fees.|-
+rewards|fee|-|For an ordinary transaction, the fee is the difference between the input and output totals.
+rewards|halving|-|Each halving reduces the subsidy while transaction fees remain available.
+rewards|how|-|The miner claims this value through the block's first transaction, called the coinbase.
+transaction||A Bitcoin transaction consumes previous outputs and creates new ones with spending conditions.|Each input must satisfy the conditions on the output it spends.
+transaction|fee|-|Any difference between total input and output value becomes a transaction fee.
+utxo||A UTXO is an unspent transaction output.|It holds a specific amount of bitcoin and defines the conditions for spending it.
+utxo|bitcoin|A Bitcoin UTXO is an unspent transaction output.|-
+utxo|mean|UTXO stands for unspent transaction output.|-
+utxo|stand|UTXO stands for unspent transaction output.|-
+utxo|wallet|-|A wallet derives its balance from the spendable outputs it controls.
+utxo|spend|-|A valid transaction consumes the whole output and can return change in a new output.
+utxo|node|-|Nodes track these outputs so they can reject attempts to spend one twice.
+utxo|how|-|An input references it by transaction ID and output index and must satisfy its spending conditions.
+fee||A Bitcoin transaction fee is the total input value minus the total output value.|Miners can claim this difference when they include the transaction in a block.
+fee|rate|The fee rate measures satoshis paid per virtual byte of transaction size.|Multiply that rate by the virtual size to estimate the total fee.
+fee|why|-|When block space is scarce, payments offering higher rates generally get priority.
+fee|high|-|Demand for limited block space can push the price per virtual byte higher.
+fee|pay|-|The sender usually sets the fee by choosing input and output amounts.
+confirm||A transaction gets its first confirmation when a valid block on the active chain includes it.|Each subsequent block adds one more confirmation.
+confirm|why|-|As more work accumulates above the payment, replacing its history becomes harder.
+mempool||A mempool is a node's local set of unconfirmed transactions.|Different nodes can hold different sets because relay policies and network views vary.
+pending||A payment can wait when its fee rate is low relative to competing transactions.|It remains unconfirmed until a miner includes it in a block on the active chain.
+wallet||Wallets manage keys and create transactions to spend bitcoin.|The blockchain records the outputs that those keys can authorize spending.
+wallet|bitcoin|Bitcoin wallets manage keys and create transactions to spend bitcoin.|-
+wallet|create|Wallets create transactions by selecting spendable outputs and specifying where the value goes.|The required signatures authorize the payment before it is broadcast.
+wallet|payment|Wallets create payments by selecting spendable outputs and specifying where the value goes.|-
+wallet|sign|Wallets with the required keys sign transactions to authorize spending.|Full nodes check the signatures against the conditions on the outputs being spent.
+wallet|account|-|The displayed balance comes from adding up spendable outputs controlled by the wallet.
+private||A private key is a secret number used to create digital signatures.|Anyone with enough of the required keys can authorize spending, so keep them secret.
+private|sign|Private keys sign transactions to authorize spending from controlled outputs.|Nodes check those signatures without learning the private keys.
+private|signature|Private keys produce digital signatures that can authorize Bitcoin transactions.|A verifier uses the matching public key to check the signature.
+private|create|Private keys create digital signatures that can authorize Bitcoin transactions.|-
+private|public|-|The corresponding public key verifies signatures without revealing the secret.
+public||A public key lets others verify signatures created with the matching private key.|Knowing a public key alone does not let someone sign a payment.
+signature||A digital signature provides evidence that the required key authorized the signed transaction data.|Nodes use the corresponding public key to verify that authorization.
+seed||A recovery phrase encodes the material used to derive a wallet's keys.|Keep it private because anyone who obtains the required recovery material may control the funds.
+block||A Bitcoin block groups transactions and links to the previous block through its header.|Full nodes validate the block and its transactions before accepting it.
+chain||The Bitcoin blockchain records transactions in an ordered sequence of linked blocks.|Each block header commits to the previous header through its hash.
+regtest||Regtest is a private Bitcoin testing network where developers produce blocks on demand.|It uses simulated coins and permits isolated tests without spending real bitcoin.
+lightning||Lightning routes bitcoin payments through a network of payment channels.|Participants update balances with signed messages and can settle the final balances on Bitcoin.
+transaction|new|A Bitcoin transaction consumes previous outputs and creates fresh outputs with spending conditions.|-
+transaction|sign|-|Signatures normally authorize spending by committing to the transaction data.
+node|consensus|Nodes check transactions and blocks against locally enforced consensus rules.|-
+node|how|-|They independently apply the rules using the set of unspent outputs and the proposed block.
+node|payment|Nodes check payments and blocks against the consensus rules.|-
+double|bitcoin|Double spending means trying to spend the same Bitcoin transaction output twice.|-
+double|prevent|-|Each node rejects a transaction that tries to consume an output already spent on its chain.
+mining|how|-|Each attempt hashes a candidate header and checks whether the resulting number meets the difficulty target.
+mining|why|-|Producing a competing history requires enough computation to catch up with the work already accumulated.
+wallet|how|-|To calculate a balance, a wallet adds the amounts on outputs it can spend.
+rewards|block|Miners can earn the block subsidy and fees from transactions they include.|-
+pow|bitcoin|Miners repeatedly hash a Bitcoin block header until the result meets the network target.|-
+pow|difficulty|-|A lower target means fewer acceptable hashes and more work on average to find one.
+chain|why|-|Altering an old block would change its hash and invalidate the links in its successors.
+chain|node|-|Nodes independently verify the blocks and select the valid chain with the most cumulative work.
+block|miner|-|A miner proposes the block by finding a header hash at or below the target.
+block|transaction|-|The header commits to the ordered transaction list through a Merkle root.
+block|new|A new Bitcoin block groups transactions and links to the previous block through its header.|-
+purpose|payment|-|A payer signs a transaction and the recipient can verify its inclusion in a valid block.
+purpose|how|-|Users sign transactions, miners group them into blocks and nodes check those blocks independently.
+confirm|six|-|Six confirmations mean the payment block and five blocks above it, without any guarantee of absolute finality.
+mempool|miner|-|A miner usually draws transactions from its local pool when building a candidate block.
+mempool|why|-|A transaction can wait there until a miner chooses it or the node removes it.
+mempool|bitcoin|A Bitcoin mempool is a node's local set of unconfirmed transactions.|-
+lightning|fee|-|A route may charge forwarding fees and needs sufficient outbound liquidity at each hop.
+lightning|how|-|Only opening and settling a channel normally require Bitcoin transactions.
+lightning|bitcoin|Lightning routes bitcoin payments through a network of bilateral payment channels.|-
+inscription||An Ordinals inscription places data in the witness of a Bitcoin transaction.|An indexer reads a skipped envelope in the revealed Taproot script and associates its contents with a satoshi.
+inscription|how|-|A commit transaction locks a satoshi and the reveal transaction discloses the script containing the data.

@@ -1,0 +1,31 @@
+1
+00:00:00,180 --> 00:00:02,789
+We gave a Bitcoin transaction five words.
+
+2
+00:00:03,000 --> 00:00:04,832
+Introduce Yourself to the world.
+
+3
+00:00:05,100 --> 00:00:08,273
+It carries SAT0SHI, a language model by GH0ST.
+
+4
+00:00:08,500 --> 00:00:13,666
+Bitcoin nodes run the script. Fifty thousand parameters help classify the question.
+
+5
+00:00:13,910 --> 00:00:16,661
+Then the script builds an answer, word by word.
+
+6
+00:00:17,020 --> 00:00:21,088
+I am SAT0SHI, an experimental Bitcoin question answering model.
+
+7
+00:00:21,220 --> 00:00:25,748
+Bitcoin Script computes my words and a reader replays the result for display.
+
+8
+00:00:26,470 --> 00:00:28,771
+Replay it at sat0shi.fyi.

@@ -1,0 +1,12 @@
+{
+  "scope": "Data only. Excludes executable code, parsing, feature rules and answer generation.",
+  "warning": "This is not an executable script, a transaction size or a size lower bound.",
+  "spellings": 1075,
+  "features": 499,
+  "parameters_including_zeros_and_bias": 50000,
+  "nonzero_matrix_entries": 5111,
+  "canonical_sha256": "511fa7816ec2f9c8c48683b29197d3a6ddf817372136c9a033517ef3451f3163",
+  "exact_round_trip": true,
+  "payload_bytes": 9253,
+  "payload_sha256": "9d607b0233ff4f703e7b9c268d9a22ef3229ff515b6aeaa8c7b00ed6fe24368b"
+}

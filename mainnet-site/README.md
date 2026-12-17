@@ -1,0 +1,23 @@
+# SAT0SHI v12 public Bitcoin site
+
+The public site uses Bitcoin mainnet. Keep the isolated regtest app separate from this site. This build includes no node, signing service, seed funds, user key files, example archive or locally stored conversations.
+
+Both sat0shi.fyi and sat0shi.arq.fyi serve this project and share the public index. Wallet permissions and recovery records are specific to the hostname and browser profile used for the transaction. Finish an interrupted submission on the same address.
+
+## What the wallet does
+
+Review fee sends printable question text to the site to prepare a compressed, escaped copy of the pinned HTML and v12 program. A wallet connection checks a public Bitcoin Taproot account with UniSat, mempool.space and Blockstream. Use a dedicated BTC-only account. UTXO screens cover assets known to the indexers, including inscriptions, runes and alkanes. They cannot classify every possible asset. The composer requires a single eligible, confirmed BIP86 input with enough BTC for both fees, 546 sats of postage and at least 546 sats of change. It screens up to four of the largest eligible inputs. Indexers can be rate limited or lag the chain. Errors stop signing.
+
+Review fee connects UniSat on demand and selects the smallest screened input that covers the quote at the minimum whole relay rate (at least 1 sat/vB). Fee & funding details lets the user override both. Sign with UniSat starts two consecutive wallet requests. If the user declines funding, the same page can resume at that approval. The browser builds two PSBTs. The reveal uses a single-leaf script path with a fixed internal point. UniSat must sign with the tweaked wallet key and return unfinalized PSBTs with default sighash. The browser checks the signature, transaction and script replay before requesting the funding signature. Both outputs that remain after the reveal belong to the same wallet. A separate Broadcast action rechecks the input, saves the signed reveal in browser storage, and sends the funding transaction followed by the reveal from the browser directly to mempool.space. UniSat handles signing only. The site has no broadcast endpoint.
+
+If interrupted, use the same browser profile and site origin. Check both transaction IDs, save the signed reveal and wait for funding to appear. Anyone with that reveal can submit it once the funding output exists. The read-only status route checks the full funding transaction on both explorers before checking the first output. If funding is present and its first output is unspent, recovery offers only the saved reveal. If both transactions are absent, recovery requires the original input and exact same transaction IDs. Funding signatures stay in memory only, so after reloading UniSat must sign the same funding transaction again. A separate user action is required to broadcast. Do not create a second funding transaction. Clearing site data before confirmation can lose the recovery record. This is a local convenience and is not a substitute for a recovery backup.
+
+## What the reader verifies
+
+The public index stores transaction IDs reported by the submission flow or found using Find inscription. It does not scan all of Bitcoin. The public list excludes all unconfirmed entries. mempool.space and Blockstream must agree on block height, block hash, time and complete witness bytes. A canonical block check, v12 program checksum, envelope check, prompt comparison and deterministic script replay precede display. The browser independently replays the reveal. Explorer agreement relies on their data. The site does not run an independent Bitcoin mainnet node.
+
+## Build and test
+
+Use Node 22.12 or newer. In this folder run npm ci followed by npm run build. Run node test/submission.mjs and both node test/browser.mjs and SAT0SHI_RECOVERY=1 node test/browser.mjs with Playwright and Chrome installed in the workspace. The browser suite has its own disposable signing adapter and simulated network. Run SATOSHI_BIN=/path/to/bitcoin/bin node test/core.mjs to validate the transactions in a disconnected node. These tests cannot establish compatibility with a particular installed wallet version or successful mainnet settlement.
+
+Run python3 release.py and deploy from the printed isolated root using the Netlify CLI with --no-build --dir=site --functions=functions. Use the existing sat0shi-fyi project. The release script deliberately excludes tests, signing fixtures and local data. Verify HTTPS, /api/health, /api/questions, a fee preview, and rejection of old test URLs after deployment. No BTC is needed for those checks.

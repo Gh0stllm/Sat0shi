@@ -1,0 +1,65 @@
+question,expected,actual,main,detail
+What is Bitcoin?,purpose,purpose,Bitcoin is a peer-to-peer electronic cash system for direct payments.,Network participants verify payments without relying on a central bank.
+What is a blockchain?,chain,chain,Bitcoin's blockchain is an ordered public record of accepted transactions.,Each block header commits to the preceding block by its hash.
+Who is Satoshi Nakamoto?,identity,identity,Bitcoin's creator used the pseudonym Satoshi Nakamoto.,Their identity remains unconfirmed. It could be one person or a group.
+who is sathoshi,identity,identity,Bitcoin's creator used the pseudonym Satoshi Nakamoto.,Their identity remains unconfirmed. It could be one person or a group.
+who created btc,author,author,Satoshi Nakamoto is the name used by Bitcoin's creator.,That name appears on the 2008 paper and the original announcement.
+What is a UTXO?,utxo,utxo,A UTXO is an unspent transaction output that can fund another payment.,A wallet balance is the sum of the spendable outputs it controls.
+what is a satoshi,unit,unit,"One bitcoin equals 100,000,000 satoshis. A sat is the smallest on-chain unit.","One sat is 0.00000001 BTC, the smallest unit on the Bitcoin blockchain."
+What is a private key?,private,private,A private key is a secret used to sign transactions authorizing spending.,Keep it secret. People with enough signing keys can spend the funds.
+What is the price of Bitcoin today?,unknown,unknown,I don't know from the Bitcoin sources I was trained on.,"Ask about Bitcoin history, transactions, wallets, mining or protocol rules."
+Who are you?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+what are you,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+What's your name?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+introduce yourself,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+can you introduce yourself please,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+Tell me about yourself,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+what is SAT0SHI?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+what is this bot?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+who r u,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+What can you do?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+What is it?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+what is ur name,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+What kind of AI are you?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+can you tell me what you are?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+who built you?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+who is your creator?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+what are you trained on?,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+What is the capital of France?,other,other,i am not claude bro,
+What is the weather today?,other,other,i am not claude bro,
+Write a poem,other,other,i am not claude bro,
+tell me a joke,other,other,i am not claude bro,
+Explain quantum physics,other,other,i am not claude bro,
+what is 39 times 7?,other,other,i am not claude bro,
+2+2?,other,other,i am not claude bro,
+who won the cricket match?,other,other,i am not claude bro,
+give me a recipe for pasta,other,other,i am not claude bro,
+Who is Taylor Swift?,other,other,i am not claude bro,
+write a python script to sort an array,other,other,i am not claude bro,
+what is your favorite color?,other,other,i am not claude bro,
+Can you translate this to Spanish?,other,other,i am not claude bro,
+What is the best gaming GPU?,other,other,i am not claude bro,
+Who invented the telephone?,other,other,i am not claude bro,
+What is machine learning?,other,other,i am not claude bro,
+what is photosynthesis,other,other,i am not claude bro,
+what is AI?,other,other,i am not claude bro,
+how do I make coffee?,other,other,i am not claude bro,
+how much is a flight to Dubai?,other,other,i am not claude bro,
+hello,other,other,i am not claude bro,
+which stock should I buy?,other,other,i am not claude bro,
+why does lightning cause thunder?,other,other,i am not claude bro,
+what is the food chain?,other,other,i am not claude bro,
+what causes a heart block?,other,other,i am not claude bro,
+who is Claude?,other,other,i am not claude bro,
+how do I change my car keys?,other,other,i am not claude bro,
+what is a hash table?,other,other,i am not claude bro,
+What is PROOF of WORK?,pow,pow,Bitcoin uses proof of work. Miners seek a block hash at or below a target.,Nodes verify the work and follow the valid chain with most cumulative work.
+Can you tell me who invented Bitcoin?,author,author,Satoshi Nakamoto is the name used by Bitcoin's creator.,That name appears on the 2008 paper and the original announcement.
+WHAT is a UTXO?,utxo,utxo,A UTXO is an unspent transaction output that can fund another payment.,A wallet balance is the sum of the spendable outputs it controls.
+What is BTC?,purpose,purpose,Bitcoin is a peer-to-peer electronic cash system for direct payments.,Network participants verify payments without relying on a central bank.
+Who is sathoshi?,identity,identity,Bitcoin's creator used the pseudonym Satoshi Nakamoto.,Their identity remains unconfirmed. It could be one person or a group.
+When was Bitcoin created?,genesis,genesis,"Satoshi mined Bitcoin's genesis block, dated 3 January 2009, at height 0.",It was the first block. Its subsidy of 50 BTC cannot be spent.
+What is Bitcoin mining?,mining,mining,Miners assemble transactions and search for a valid proof of work.,A successful miner can claim the subsidy and fees in a valid block.
+    WHO   ARE you??!!,intro,intro,"I'm SAT0SHI, GH0ST's AI for Bitcoin, Satoshi Nakamoto and blockchain.",
+What is Bitcoin?!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,purpose,purpose,Bitcoin is a peer-to-peer electronic cash system for direct payments.,Network participants verify payments without relying on a central bank.
+what is bitcoin please please please please please please please please please please please,purpose,purpose,Bitcoin is a peer-to-peer electronic cash system for direct payments.,Network participants verify payments without relying on a central bank.

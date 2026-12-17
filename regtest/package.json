@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "name": "sat0shi-bitcoin-regtest",
+  "version": "12.0.0",
+  "dependencies": {
+    "@noble/curves": "2.4.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

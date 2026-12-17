@@ -1,0 +1,349 @@
+{
+  "verified_regtest": true,
+  "program_bytes": 64270,
+  "program_sha256": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+  "questions": [
+    {
+      "question": "What do Bitcoin miners earn from transaction fees?",
+      "block": 102,
+      "total_bytes": 64839,
+      "total_vB": 16352,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "cc1160469cd3c3b018632edc2450bebce420bfa2603f22431e50a6440ca90240",
+      "packed": 1122233632,
+      "ids": [
+        1,
+        14,
+        7,
+        27,
+        9,
+        0
+      ],
+      "reply": "Bitcoin miners earn transaction fees."
+    },
+    {
+      "question": "What do Bitcoin miners earn?",
+      "block": 102,
+      "total_bytes": 64795,
+      "total_vB": 16341,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "96ed4b39d9e9ccdcfd312d1c734a5deab755f739335880ba5dc06534cd02cf44",
+      "packed": 1122228224,
+      "ids": [
+        1,
+        14,
+        7,
+        22,
+        0,
+        0
+      ],
+      "reply": "Bitcoin miners earn rewards."
+    },
+    {
+      "question": "Do full nodes verify transactions?",
+      "block": 102,
+      "total_bytes": 64807,
+      "total_vB": 16344,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "e9a72cc10597969e331e0a8fadedf3749e1d59022ec1e934173259229adf6bce",
+      "packed": 1428090880,
+      "ids": [
+        10,
+        17,
+        29,
+        28,
+        0,
+        0
+      ],
+      "reply": "Full nodes verify transactions."
+    },
+    {
+      "question": "Do Bitcoin nodes verify digital signatures?",
+      "block": 102,
+      "total_bytes": 64825,
+      "total_vB": 16348,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "a7e674282a9373af271a1351fe2a73f8fc6a35bb376ba3e3927df767b6ed89dd",
+      "packed": 1674799104,
+      "ids": [
+        17,
+        29,
+        6,
+        26,
+        0,
+        0
+      ],
+      "reply": "Nodes verify digital signatures."
+    },
+    {
+      "question": "Do full nodes verify digital signatures?",
+      "block": 102,
+      "total_bytes": 64819,
+      "total_vB": 16347,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "19c1205017aa7e21d587f6c567adb2a00ab32c28e5f3ca1756d362b41af32414",
+      "packed": 1428069184,
+      "ids": [
+        10,
+        17,
+        29,
+        6,
+        26,
+        0
+      ],
+      "reply": "Full nodes verify digital signatures."
+    },
+    {
+      "question": "What do Bitcoin miners include in blocks?",
+      "block": 102,
+      "total_bytes": 64821,
+      "total_vB": 16347,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "4fd338ba7e295a5715f63ea5843433ad89e5c84bdd1d76806560e1b650f4080e",
+      "packed": 1122398562,
+      "ids": [
+        1,
+        14,
+        12,
+        28,
+        11,
+        2
+      ],
+      "reply": "Bitcoin miners include transactions in blocks\u2026"
+    },
+    {
+      "question": "Do Bitcoin wallets create payments?",
+      "block": 102,
+      "total_bytes": 64809,
+      "total_vB": 16344,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "060370b3d6efb8d0df421d1942cd87e962990b331e9f702460cf93484404d582",
+      "packed": 1107296256,
+      "ids": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reply": "Bitcoin."
+    },
+    {
+      "question": "Do private keys create digital signatures?",
+      "block": 102,
+      "total_bytes": 64823,
+      "total_vB": 16348,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "44a82d9db15baa0c8f50748992644735eb8965cdc81c02b41217c4d2e1c438fd",
+      "packed": 2085421056,
+      "ids": [
+        30,
+        4,
+        26,
+        0,
+        0,
+        0
+      ],
+      "reply": "Wallets create signatures."
+    },
+    {
+      "question": "Do private keys produce digital signatures?",
+      "block": 102,
+      "total_bytes": 64825,
+      "total_vB": 16348,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "2a86c17df4aa5576de5fe103600b68ff5aa12e72e3af915f8969ff78f821bff7",
+      "packed": 2102198272,
+      "ids": [
+        30,
+        20,
+        26,
+        0,
+        0,
+        0
+      ],
+      "reply": "Wallets produce signatures."
+    },
+    {
+      "question": "What do Bitcoin miners produce when mining new blocks?",
+      "block": 102,
+      "total_bytes": 64847,
+      "total_vB": 16354,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "b756495f076027898d1ddfcf7f8790b320f4ecbf29501aeb7a213d18f629c9e4",
+      "packed": 1122648128,
+      "ids": [
+        1,
+        14,
+        20,
+        16,
+        2,
+        0
+      ],
+      "reply": "Bitcoin miners produce new blocks."
+    },
+    {
+      "question": "Do Bitcoin nodes enforce consensus rules?",
+      "block": 102,
+      "total_bytes": 64821,
+      "total_vB": 16347,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "a31aaebb3f08b580f613ee34f18963a8b245e768d1c041828871b8f9c38ac793",
+      "packed": 1125388000,
+      "ids": [
+        1,
+        17,
+        8,
+        3,
+        23,
+        0
+      ],
+      "reply": "Bitcoin nodes enforce consensus rules."
+    },
+    {
+      "question": "Do full nodes verify signatures?",
+      "block": 102,
+      "total_bytes": 64803,
+      "total_vB": 16343,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "6f6829e13cd2654e054f2812025d911aeb0a15b3e4d5bac9864615465251db22",
+      "packed": 1428064256,
+      "ids": [
+        10,
+        17,
+        29,
+        2,
+        0,
+        0
+      ],
+      "reply": "Full nodes verify blocks."
+    },
+    {
+      "question": "What do Bitcoin miners include?",
+      "block": 102,
+      "total_bytes": 64801,
+      "total_vB": 16342,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "d35b11d2def9a920f4921dd158b987df812835da9f0f138737324c389ab26b9c",
+      "packed": 1122109440,
+      "ids": [
+        1,
+        14,
+        4,
+        2,
+        0,
+        0
+      ],
+      "reply": "Bitcoin miners create blocks."
+    },
+    {
+      "question": "What do Bitcoin wallets create?",
+      "block": 102,
+      "total_bytes": 64801,
+      "total_vB": 16342,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "71d55f33f9933821b753dfb3fb2ebedf43e6c4d8413c70aab59fb4ded0c4b0ed",
+      "packed": 1107296256,
+      "ids": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reply": "Bitcoin."
+    },
+    {
+      "question": "What do nodes verify about transactions?",
+      "block": 102,
+      "total_bytes": 64819,
+      "total_vB": 16347,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "df8674a86d88f72ef7cdf660c845d0bc2e521a931da61575938ca19ef61c7813",
+      "packed": 1675493376,
+      "ids": [
+        17,
+        29,
+        28,
+        0,
+        0,
+        0
+      ],
+      "reply": "Nodes verify transactions."
+    },
+    {
+      "question": "Who invented Bitcoin?",
+      "block": 102,
+      "total_bytes": 64781,
+      "total_vB": 16337,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "dd6782a6f4d592b3c788681396712e01fac044d72d3553a4291d4c3c6c7005c3",
+      "packed": 1894941696,
+      "ids": [
+        24,
+        15,
+        5,
+        1,
+        0,
+        0
+      ],
+      "reply": "Satoshi Nakamoto created Bitcoin."
+    },
+    {
+      "question": "What is a UTXO?",
+      "block": 102,
+      "total_bytes": 64769,
+      "total_vB": 16334,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "496966265b8ca3f4ca42c21b18bc4f56f741e538b1c2e318a7240867e559cc3e",
+      "packed": 2084634624,
+      "ids": [
+        30,
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "reply": "Wallets create blocks."
+    },
+    {
+      "question": "What is the weather?",
+      "block": 102,
+      "total_bytes": 64779,
+      "total_vB": 16337,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "9c476388588b0481627a0ff14c80c5ad43a5d4226e598be1cd9265863f16befc",
+      "packed": 1557004288,
+      "ids": [
+        14,
+        12,
+        28,
+        0,
+        0,
+        0
+      ],
+      "reply": "Miners include transactions."
+    },
+    {
+      "question": "How do Bitcoin nodes verify transactions and secure the blockchain from double spending attacks?",
+      "block": 102,
+      "total_bytes": 64931,
+      "total_vB": 16375,
+      "program": "731b38095d0d69a47070f91669fed8addcdd981789ddd241357e3fb8c1e55d84",
+      "txid": "be9d95116f2401fcd3d1f624749475a45d16c371c83e6016b55f969ab4babb2f",
+      "packed": 1675493376,
+      "ids": [
+        17,
+        29,
+        28,
+        0,
+        0,
+        0
+      ],
+      "reply": "Nodes verify transactions."
+    }
+  ]
+}

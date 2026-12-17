@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0c0d">
+  <meta name="description" content="Inscribe a question on Bitcoin mainnet with UniSat. Replay SAT0SHI answers from confirmed Bitcoin transactions.">
+  <title>SAT0SHI · Bitcoin mainnet</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=mainnet4">
+  <link rel="stylesheet" href="/wallet.css?v=mainnet4">
+  <script src="/replay.js?v=mainnet4" defer></script>
+  <script src="/wallet.js?v=mainnet4" defer></script>
+  <script src="/app.js?v=mainnet4" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="m5 19 14-14M7 5h12v12"/></symbol>
+    <symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-1 .7-1.5 1-1.5 2m0 3h.01"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M5 16H4V6q0-2 2-2h9v1"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="block" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 20V12l9-5m-9 5L3 7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m6-6-6 6-6-6M4 15v5h16v-5"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-7 2-3 3a4 4 0 0 0 5.7 5.7l3-3m-4-10 3-3a4 4 0 0 1 5.7 5.7l-3 3"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to question</a>
+  <div id="veil" hidden></div>
+  <aside id="sidebar" aria-label="Confirmed questions">
+    <header>
+      <a href="#ask" class="brand"><img src="/mark.svg" width="31" height="31" alt="">SAT0SHI <small>v12</small></a>
+      <button class="icon mobile" id="closeSide" aria-label="Close archive"><svg><use href="#close"/></svg></button>
+    </header>
+    <div class="side-controls">
+      <button id="ask" class="new"><svg><use href="#plus"/></svg>New question <kbd>⌘ K</kbd></button>
+      <div class="label">Confirmed questions <span id="total"></span></div>
+      <label class="lookup"><svg><use href="#search"/></svg><input type="search" id="lookup" placeholder="Search confirmed questions" aria-label="Search confirmed questions and answers" autocomplete="off"></label>
+    </div>
+    <nav id="archive" aria-label="Questions"><p class="empty">Loading archive…</p></nav>
+    <footer><span class="state" id="connection">Connecting</span><button id="reload" hidden>Retry</button><span id="height"></span></footer>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header>
+      <button id="toggle" class="icon" aria-label="Toggle question archive" aria-controls="sidebar"><svg><use href="#panel"/></svg></button>
+      <span class="crumb">Inscriptions<span>/</span></span><span id="page">New question</span>
+      <div class="chain"><svg><use href="#block"/></svg><span>Bitcoin mainnet<span class="fee-label"> · Real BTC fees</span></span></div>
+      <button id="find" title="Find inscription" aria-label="Find inscription"><svg><use href="#search"/></svg><span>Find inscription</span></button>
+      <button class="icon" id="how" title="How it works" aria-label="How it works"><svg><use href="#question"/></svg></button>
+    </header>
+    <div id="area">
+      <section id="compose">
+        <div class="landscape" aria-hidden="true"><img src="/horizon.svg" alt="" width="980" height="232"><i></i><i></i><i></i></div>
+        <h1>Ask SAT0SHI</h1>
+        <p class="lead">Ask on Bitcoin. Read the answer after confirmation.</p>
+        <div id="resumePanel" hidden></div>
+        <form id="questionForm" autocomplete="off">
+          <div id="editor">
+            <label for="prompt" class="sr">Your Bitcoin question</label>
+            <textarea id="prompt" rows="2" spellcheck="false" placeholder="What would you like to know about Bitcoin?" aria-describedby="rules inputError notice"></textarea>
+            <div class="compose-actions">
+              <div id="rules"><span id="words">0 / 14 words</span><span id="bytes">0 / 96 bytes</span></div>
+              <button class="primary" type="submit" id="review" aria-describedby="notice" disabled><span>Review fee</span><svg><use href="#right"/></svg></button>
+            </div>
+          </div>
+          <p role="alert" id="inputError" hidden></p>
+          <p id="notice"><strong>Public forever once broadcast. Real BTC fees.</strong><br>Review sends your draft to SAT0SHI and checks your UniSat address with Bitcoin indexers. Use a BTC-only Taproot account.</p>
+        </form>
+        <div id="walletPanel" aria-live="polite" hidden></div>
+      </section>
+      <article id="reader" hidden aria-live="polite"></article>
+    </div>
+    <footer><span><span class="mini"></span>Bitcoin Script</span><span>Ordinals</span><span>UniSat Taproot</span></footer>
+  </main>
+  <dialog id="finder" aria-labelledby="finderTitle">
+    <button class="icon close-dialog" id="closeFind" aria-label="Close search"><svg><use href="#close"/></svg></button>
+    <h2 id="finderTitle">Find inscription</h2>
+    <p>Enter a confirmed SAT0SHI reveal transaction ID or its inscription ID ending in i0. Matching questions join the public archive.</p>
+    <form id="lookupForm" autocomplete="off">
+      <label for="identifier">Transaction or inscription ID</label>
+      <input id="identifier" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="64 hexadecimal characters or inscription ID" required>
+      <p id="findError" role="alert" hidden></p>
+      <button class="primary" id="lookupButton" type="submit">Find inscription</button>
+    </form>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guideTitle">
+    <button id="closeGuide" class="icon" aria-label="Close"><svg><use href="#close"/></svg></button>
+    <img src="/mark.svg" alt="" width="32" height="32">
+    <h2 id="guideTitle">How SAT0SHI works</h2>
+    <h3>01 &nbsp; Write a question</h3>
+    <p>Ask about Bitcoin in English. Use up to 14 words, 15 letters or digits per word and 96 printable ASCII characters in total. Punctuation separates words.</p>
+    <h3>02 &nbsp; Check the fee and sign</h3>
+    <p>Review fee connects UniSat and checks your address with UniSat, mempool.space and Blockstream. We select the smallest eligible input we find. You can change it or the fee rate under Fee &amp; funding details. Use a BTC-only account because indexers can miss assets.</p>
+    <p>Choose Sign with UniSat once. Approve the reveal, then funding. We check the first signature before the second request. Broadcast both sends the signed transactions directly through mempool.space. UniSat does not open again.</p>
+    <h3>03 &nbsp; Read the answer</h3>
+    <p>The reveal carries your question, the Bitcoin Script program and an interactive HTML cover. Once it confirms, your browser replays the transaction to recover each word. The model has a limited vocabulary and can give incorrect answers.</p>
+    <p>The archive lists confirmed SAT0SHI questions submitted here or added by transaction ID. Both Bitcoin explorers must agree on the block and the full reveal. Use Find inscription to check a reveal by transaction ID.</p>
+    <p class="caution">Revealed questions and answers are public. Never enter keys, passwords, recovery phrases or personal information.</p>
+  </dialog>
+  <div role="status" id="toast" hidden></div>
+  <noscript>Enable JavaScript to use the SAT0SHI reader.</noscript>
+</body>
+</html>

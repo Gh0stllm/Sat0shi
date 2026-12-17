@@ -1,0 +1,44 @@
+#resumePanel,#walletPanel{margin:19px auto 0;max-width:700px;padding:22px;border-radius:17px;text-align:left;background:#151515;border:1px solid #463525;line-height:1.5}
+#resumePanel{border-color:#685038}
+:is(#resumePanel,#walletPanel) h3{display:flex;align-items:center;gap:10px;font-size:18px;letter-spacing:-.02em}
+:is(#resumePanel,#walletPanel) h3:before{content:'';background:#ff941f;width:7px;height:7px;box-shadow:0 0 10px #ff941f80;border-radius:50%}
+:is(#resumePanel,#walletPanel) p{margin-top:10px;color:#b6b6ba;font-size:14px}
+:is(#resumePanel,#walletPanel) .failed{color:var(--failure)}
+:is(#resumePanel,#walletPanel) code{font:12px var(--mono);display:block;color:#e4bc92;margin:12px 0;overflow-wrap:anywhere}
+:is(#resumePanel,#walletPanel) button{margin-top:14px;margin-right:12px}
+:is(#resumePanel,#walletPanel) .secondary{color:#cecac6;font-size:14px;padding:8px}
+:is(#resumePanel,#walletPanel) .secondary:hover{color:var(--accent)}
+#resumePanel a{display:inline-block;color:var(--accent);margin-right:14px}
+#resumePanel a:hover{text-decoration:underline}
+.money{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid #292929;padding:9px 0;color:var(--muted)}
+.money b{font:13px var(--mono);color:#ffefe0;text-align:right}
+.funding label{display:block;color:var(--muted);margin:14px 0 5px}
+.funding select,.funding input{background:#0a0a0a;color:#f5f3ee;padding:11px;border-radius:8px;border:1px solid #414141;font:14px var(--mono);width:100%}
+.funding input:focus{border-color:var(--accent)}
+@media(max-width:600px){#walletPanel,#resumePanel{padding:15px}.money b{font-size:12px}.funding select{font-size:12px}}
+#compose:has(#walletPanel:not([hidden]),#resumePanel:not([hidden])) :is(.lead,#questionForm,h1){display:none}
+#compose:has(#walletPanel:not([hidden]),#resumePanel:not([hidden])) .landscape{width:min(560px,100%);margin:auto}
+#compose:has(.funding[open]) .landscape{display:none}
+#resumePanel,#walletPanel{max-width:540px;margin:8px auto 0;padding:clamp(16px,4vw,28px)}
+#walletPanel .subject{margin:16px 0 0;color:#fff5e9;font-size:clamp(19px,3vw,24px);line-height:1.28;letter-spacing:-.035em;overflow-wrap:anywhere}
+#walletPanel h3{color:#fdb969;font:12px var(--mono);text-transform:uppercase;letter-spacing:.055em}
+.price{display:grid;grid-template-columns:1fr auto;gap:4px;align-items:baseline;padding:17px 0 10px;border-bottom:1px solid #32302d}
+.price strong{font-size:23px;letter-spacing:-.035em;color:var(--accent)}
+.price small{border:0;padding:0;font:12px var(--mono);color:#bcb6ae;grid-column:1/-1;text-align:right}
+#walletPanel .money{font-size:14px;flex-wrap:wrap;gap:6px}
+.funding{padding:12px 0;border-bottom:1px solid #303030;font-size:14px}
+.funding summary{cursor:pointer;color:#ece2d7}
+.funding summary:hover{color:var(--accent)}
+.funding :is(input,select){min-width:0;max-width:100%}
+#walletPanel button.primary{display:flex;width:100%;margin:16px 0 0;justify-content:center;min-height:46px;height:auto;padding:10px;white-space:normal}
+#walletPanel button.secondary{display:flex;justify-content:center;margin:6px auto -6px}
+#walletPanel .failed{overflow-wrap:anywhere}
+@media(max-width:480px){.price strong{font-size:19px}.price{font-size:13px}#walletPanel .money{font-size:12px}#walletPanel p{font-size:13px}.funding input{font-size:16px}#walletPanel .price small{font-size:11px}}
+@media(max-width:360px){.price{display:flex;align-items:flex-start;flex-direction:column}}
+#resumePanel .subject{margin:18px 0 0;font-size:19px;overflow-wrap:anywhere}
+#resumePanel button.primary{width:100%;display:flex;white-space:normal;min-height:44px;height:auto;padding:12px;margin:14px auto 0}
+#resumePanel button.secondary{font-size:13px;margin-right:5px}
+#resumePanel .money{font-size:13px;flex-wrap:wrap}
+#resumePanel .funding:not([open]) + p{font-size:13px}
+EOF
+npm run build && node test/submission.mjs && node test/archive.mjs && node ../hosting/runtime/verify-test.mjs

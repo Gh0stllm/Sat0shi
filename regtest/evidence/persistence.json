@@ -1,0 +1,10 @@
+{
+  "html_questions": 3,
+  "pending_recovered": 3,
+  "confirmed_recovered": 3,
+  "deduplicated_requests": 6,
+  "replayed_without_database": 3,
+  "input_escaping": true,
+  "invalid_prompts_rejected": 7,
+  "chain": "regtest"
+}

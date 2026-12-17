@@ -1,0 +1,14 @@
+{
+  "question": "What is a UTXO?",
+  "answer": "A UTXO is an unspent transaction output. It holds a specific amount of bitcoin and defines the conditions for spending it.",
+  "txid": "c8d7ee2dfde573db183e445b0c3d238ee407bb3a19842363cca75f114c60eca4",
+  "block": "4ff663a40be42687d52081458e64db3daac379fe678964c9f4fa774ab157b7a5",
+  "inscription": "c8d7ee2dfde573db183e445b0c3d238ee407bb3a19842363cca75f114c60eca4i0",
+  "quoted": "Commit + reveal\n89,468 bytes\n22,541 vB\n22,541 test sats",
+  "raw_reveal_bytes": 89292,
+  "history": 44,
+  "verified": true,
+  "pending_seen": true,
+  "replayed_after_reload": true,
+  "errors": []
+}

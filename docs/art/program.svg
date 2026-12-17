@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="665" viewBox="0 0 1200 665" role="img" aria-labelledby="heading">
+<title id="heading">Byte layout of the 88,971-byte SAT0SHI v12 program</title>
+<style>
+text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.sans{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+@media (prefers-reduced-motion:no-preference){
+.twinkle{animation:pulse 3s ease-in-out infinite alternate}
+.packet{stroke-dasharray:16 124;animation:flow 3.4s linear infinite}
+.cursor{animation:pulse 1s steps(2,end) infinite alternate}
+@keyframes flow{to{stroke-dashoffset:-140}}
+@keyframes pulse{from{opacity:.3}to{opacity:1}}
+}
+</style>
+<rect width="1200" height="665" fill="#0c0c0d"/>
+<text x="52" y="69" fill="#fff1dc" font-size="40" text-anchor="start" class="sans" letter-spacing="0">Compiled program</text>
+<text x="1148" y="67" fill="#ff921d" font-size="25" text-anchor="end" class="" letter-spacing="2">88,971 BYTES</text>
+<rect x="52" y="111" width="66.17563026154589" height="63" fill="#d89b68"/>
+<rect x="52" y="224" width="17" height="17" fill="#d89b68"/>
+<text x="89" y="243" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">Display vocabulary</text>
+<rect x="455" y="227" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="227" width="75.12929312149177" height="12" fill="#d89b68"/>
+<text x="1022" y="243" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">5,372</text>
+<text x="1148" y="243" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">6.0%</text>
+<rect x="118.17563026154589" y="111" width="66.36040957165818" height="63" fill="#ad622e"/>
+<rect x="52" y="270" width="17" height="17" fill="#ad622e"/>
+<text x="89" y="289" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">ASCII parser</text>
+<rect x="455" y="273" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="273" width="75.33907335172677" height="12" fill="#ad622e"/>
+<text x="1022" y="289" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">5,387</text>
+<text x="1148" y="289" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">6.1%</text>
+<rect x="184.5360398332041" y="111" width="205.27749491407312" height="63" fill="#ecae4c"/>
+<rect x="52" y="316" width="17" height="17" fill="#ecae4c"/>
+<text x="89" y="335" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">Dictionary</text>
+<rect x="455" y="319" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="319" width="233.0518504423937" height="12" fill="#ecae4c"/>
+<text x="1022" y="335" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">16,664</text>
+<text x="1148" y="335" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">18.7%</text>
+<rect x="389.81353474727723" y="111" width="59.78226613166088" height="63" fill="#b97a36"/>
+<rect x="52" y="362" width="17" height="17" fill="#b97a36"/>
+<text x="89" y="381" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">Features</text>
+<rect x="455" y="365" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="365" width="67.87089715536105" height="12" fill="#b97a36"/>
+<text x="1022" y="381" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">4,853</text>
+<text x="1148" y="381" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">5.5%</text>
+<rect x="449.5958008789381" y="111" width="388.44306571804293" height="63" fill="#ff8a12"/>
+<rect x="52" y="408" width="17" height="17" fill="#ff8a12"/>
+<text x="89" y="427" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">Classifier</text>
+<rect x="455" y="411" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="411" width="441.0" height="12" fill="#ff8a12"/>
+<text x="1022" y="427" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">31,533</text>
+<text x="1148" y="427" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">35.4%</text>
+<rect x="838.038866596981" y="111" width="29.195130997740836" height="63" fill="#bc6e24"/>
+<rect x="52" y="454" width="17" height="17" fill="#bc6e24"/>
+<text x="89" y="473" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">Rules + context</text>
+<rect x="455" y="457" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="457" width="33.145276377128724" height="12" fill="#bc6e24"/>
+<text x="1022" y="473" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">2,370</text>
+<text x="1148" y="473" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">2.7%</text>
+<rect x="867.2339975947219" y="111" width="100.6924053905205" height="63" fill="#ffbf66"/>
+<rect x="52" y="500" width="17" height="17" fill="#ffbf66"/>
+<text x="89" y="519" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">First word table + walk</text>
+<rect x="455" y="503" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="503" width="114.31624012938826" height="12" fill="#ffbf66"/>
+<text x="1022" y="519" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">8,174</text>
+<text x="1148" y="519" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">9.2%</text>
+<rect x="967.9264029852425" y="111" width="176.83379977745557" height="63" fill="#ffe0a6"/>
+<rect x="52" y="546" width="17" height="17" fill="#ffe0a6"/>
+<text x="89" y="565" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">Second table + walk</text>
+<rect x="455" y="549" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="549" width="200.75968033488726" height="12" fill="#ffe0a6"/>
+<text x="1022" y="565" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">14,355</text>
+<text x="1148" y="565" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">16.1%</text>
+<rect x="1144.760202762698" y="111" width="3.2397972373020423" height="63" fill="#fff5c9"/>
+<rect x="52" y="592" width="17" height="17" fill="#fff5c9"/>
+<text x="89" y="611" fill="#fff1dc" font-size="24" text-anchor="start" class="" letter-spacing="0">Checksum</text>
+<rect x="455" y="595" width="441" height="12" fill="#29211d"/>
+<rect x="455" y="595" width="3.6781467034535247" height="12" fill="#fff5c9"/>
+<text x="1022" y="611" fill="#fff1dc" font-size="24" text-anchor="end" class="" letter-spacing="0">263</text>
+<text x="1148" y="611" fill="#e7bb8a" font-size="22" text-anchor="end" class="" letter-spacing="0">0.3%</text>
+
+</svg>

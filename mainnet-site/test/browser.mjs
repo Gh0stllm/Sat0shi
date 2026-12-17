@@ -39,6 +39,7 @@ const rejected=['pending','testnet','unverified'].map((reason,i)=>{
 const assets=new Set(['index.html','wallet.js','app.js','replay.js','wallet.css','style.css','horizon.svg','mark.svg']);
 const csp=readFileSync('site/_headers','utf8').match(/Content-Security-Policy: (.*)/)[1];
 let signed=0,prepared=0,funding=0,tracked=0,permit=false,confirmed=false,item;
+let found;
 const sent=[],errors=[];
 let attemptsToRelay=0,allowRecovery=false,ambiguous=false;
 const recoveryTest=process.env.SAT0SHI_RECOVERY==='1';
@@ -66,12 +67,21 @@ try{
         const file=path==='/'?'index.html':path.slice(1);
         if(assets.has(file))return route.fulfill({path:'site/'+file,headers:file==='index.html'?{'Content-Security-Policy':csp}:{}});
         if(path==='/favicon.ico')return route.fulfill({status:204});
-        if(path==='/api/questions')return json({network:'mainnet',items:confirmed?[item,...rejected]:rejected,more:false});
+        if(path==='/api/questions'){
+          const pending=tracked&&!confirmed?[{id:item.id,question,network:'mainnet',status:'pending',witnessVerified:true}]:[];
+          if(found)pending.push(found);
+          return json({network:'mainnet',items:confirmed?[item,...rejected]:rejected,pending:[...pending,...rejected],more:false});
+        }
         if(confirmed&&path==='/api/questions/'+item.id)return json(item);
         if(confirmed&&path==='/api/questions/'+item.id+'/raw')return route.fulfill({body:sent[1].raw,contentType:'text/plain'});
       }
       assert.equal(req.method(),'POST');
       const data=req.postDataJSON();
+      if(path==='/api/lookup'){
+        assert.equal(data.id,'ef'.repeat(32));
+        found={id:data.id,question:'What is <script> in Bitcoin?',network:'mainnet',status:'pending',witnessVerified:true};
+        return route.fulfill({status:202,json:{tracking:true,...found}});
+      }
       if(path==='/api/prepare'){
         assert.deepEqual(data,{question,key:'00'.repeat(32)});prepared++;
         return json({leafHex:buildLeaf(data.question,data.key)});
@@ -149,6 +159,17 @@ try{
     await page.waitForSelector('#connection.confirmed',{state:'attached'});
     assert.equal(await page.locator('#archive a').count(),0);
     assert.match(await page.locator('.empty strong').innerText(),/No confirmed/);
+    await page.click('#toggle');
+    await page.click('#find');
+    await page.fill('#identifier','ef'.repeat(32)+'i0');
+    await page.click('#lookupButton');
+    await page.locator('#mempool a').waitFor();
+    assert.equal(await page.locator('#mempool .summary').innerText(),found.question);
+    assert.equal(await page.locator('#mempool script').count(),0);
+    assert.equal(await page.locator('#archive a').count(),0);
+    found=null;
+    await page.evaluate(()=>window.refreshArchive());
+    assert.equal(await page.locator('#mempool a').count(),0);
     for(const [width,height] of [[1440,920],[375,812]]){
       await page.setViewportSize({width,height});
       assert(await page.locator('#prompt').isVisible());
@@ -279,11 +300,27 @@ try{
     await page.reload();
     await page.locator('#resumePanel').getByText(/Waiting for Bitcoin confirmation/).waitFor();
     assert.equal(await page.locator('#archive a').count(),0);
+    await page.setViewportSize({width:375,height:812});
+    await page.click('#toggle');
+    const link=page.locator('#mempool a');
+    await link.waitFor();
+    assert.equal(await link.count(),1);
+    assert.equal(await link.locator('.summary').innerText(),question);
+    assert.equal(await link.getAttribute('href'),'https://mempool.space/tx/'+item.id);
+    assert.equal(await page.locator('#pendingTotal').innerText(),'1');
+    await page.fill('#lookup','unrelated');
+    assert.equal(await link.count(),0);
+    await page.fill('#lookup','miner');
+    assert.equal(await link.count(),1);
+    await page.fill('#lookup','');
+    await page.click('#closeSide');
     confirmed=true;
     await page.locator('#resumePanel').getByRole('button',{name:'Check status'}).click();
     await page.locator('#resumePanel').waitFor({state:'hidden'});
     await page.setViewportSize({width:1440,height:920});
     await page.locator('#archive a').waitFor();
+    assert.equal(await link.count(),0);
+    assert.equal(await page.locator('#pendingTotal').innerText(),'0');
     const autoReader=page.url().endsWith('#'+item.id);
     assert(autoReader,'Manual confirmation must open the reader');
     await page.locator('#reader .verified').waitFor();

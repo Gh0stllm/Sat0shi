@@ -151,7 +151,7 @@ async function relayPair(tx,reveal,commit){
     pendingCommit=null;
     resume.replaceChildren(title('Sending the reveal…'),note('Funding accepted. Keep this tab open.'));
     await submit(reveal.raw,tx.reveal.id,'Reveal');
-    recovery('Submitted. The question will appear after confirmation.');
+    recovery('Submitted. The question appears in Mempool once both explorers see the reveal.');
   }catch(e){recovery(e.message)}
   window.setTimeout(checkSaved,3500);
 }
@@ -434,7 +434,10 @@ async function checkSaved(manual=false){
       localStorage.removeItem(key);resume.hidden=true;
       await window.refreshArchive?.();
       if(manual||(!field.value&&!busy&&panel.hidden))location.hash=r.id;
-    }else recovery('Reveal received. Waiting for Bitcoin confirmation.');
+    }else {
+      recovery('Reveal received. Waiting for Bitcoin confirmation.');
+      if(result?.tracking===true)window.refreshArchive?.();
+    }
   }catch{if(!resume.hidden&&(manual||!busy))recovery('Could not verify this submission. Keep your saved reveal and check status again.')}
   finally{
     checking=false;

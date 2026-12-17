@@ -33,7 +33,7 @@ const reads=new Map();
 async function record(id){
   let promise=reads.get(id);
   if(!promise){
-    promise=verify(id);
+    promise=verify(id,fetch,true);
     reads.set(id,promise);
     try {await promise;}finally{reads.delete(id)}
   }
@@ -68,11 +68,11 @@ export async function handle(req,db=getDB) {
       if(!valid(data.parent)||data.parent===data.id)return fail('Invalid funding ID.',400);
       return reply({id:data.id,parent:data.parent,state:await submissionState(data.parent,data.id)});
     }
-    const entry=await verify(data.id,fetch,path==='/track');
-    if(!entry)return missing();
-    if(entry.tracking && path==='/track'){
+    const entry=await record(data.id);
+    if(!entry)return fail('No matching SAT0SHI reveal found on Bitcoin mainnet.',404);
+    if(entry.tracking && entry.pending){
       await register(db(),data.id);
-      return reply({tracking:true},202);
+      return reply({tracking:true,...entry.pending},202);
     }
     if(!confirmed(entry))return missing();
     await register(db(),data.id);
@@ -85,17 +85,18 @@ export async function handle(req,db=getDB) {
     if(cursor&&(!valid(cursor)||!ids.includes(cursor)))return fail('Invalid archive cursor.',400);
     const start=cursor?ids.indexOf(cursor)+1:0;
     const page=ids.slice(start,start+8);
-    const items=[];
+    const items=[],pending=[];
     const results=await Promise.allSettled(page.map(id=>record(id)));
     let unavailable=0;
     for(const result of results){
       if(result.status!=='fulfilled'){unavailable++;continue}
+      if(result.value?.pending){pending.push(result.value.pending);continue}
       if(!confirmed(result.value))continue;
       const {tokens,...item}=result.value.row;
       items.push(item);
     }
-    if(unavailable && !items.length)throw Error('Evidence unavailable');
-    return reply({network:'mainnet',items,more:start+page.length<ids.length,before:page.at(-1)||null,unavailable});
+    if(unavailable && !items.length && !pending.length)throw Error('Evidence unavailable');
+    return reply({network:'mainnet',items,pending,more:start+page.length<ids.length,before:page.at(-1)||null,unavailable});
   }
   const match=/^\/questions\/([0-9a-f]{64})(\/raw)?$/.exec(path)||
     /^\/content\/([0-9a-f]{64})i0$/.exec(path)||/^\/r\/tx\/([0-9a-f]{64})$/.exec(path);

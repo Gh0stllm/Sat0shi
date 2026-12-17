@@ -7,11 +7,11 @@
   <meta name="description" content="Inscribe a question on Bitcoin mainnet with UniSat. Replay SAT0SHI answers from confirmed Bitcoin transactions.">
   <title>SAT0SHI · Bitcoin mainnet</title>
   <link rel="icon" href="/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/style.css?v=mainnet4">
-  <link rel="stylesheet" href="/wallet.css?v=mainnet4">
-  <script src="/replay.js?v=mainnet4" defer></script>
-  <script src="/wallet.js?v=mainnet4" defer></script>
-  <script src="/app.js?v=mainnet4" defer></script>
+  <link rel="stylesheet" href="/style.css?v=mainnet5">
+  <link rel="stylesheet" href="/wallet.css?v=mainnet5">
+  <script src="/replay.js?v=mainnet5" defer></script>
+  <script src="/wallet.js?v=mainnet5" defer></script>
+  <script src="/app.js?v=mainnet5" defer></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
@@ -31,17 +31,21 @@
   </svg>
   <a class="skip" href="#main">Skip to question</a>
   <div id="veil" hidden></div>
-  <aside id="sidebar" aria-label="Confirmed questions">
+  <aside id="sidebar" aria-label="Bitcoin questions">
     <header>
       <a href="#ask" class="brand"><img src="/mark.svg" width="31" height="31" alt="">SAT0SHI <small>v12</small></a>
       <button class="icon mobile" id="closeSide" aria-label="Close archive"><svg><use href="#close"/></svg></button>
     </header>
     <div class="side-controls">
       <button id="ask" class="new"><svg><use href="#plus"/></svg>New question <kbd>⌘ K</kbd></button>
-      <div class="label">Confirmed questions <span id="total"></span></div>
-      <label class="lookup"><svg><use href="#search"/></svg><input type="search" id="lookup" placeholder="Search confirmed questions" aria-label="Search confirmed questions and answers" autocomplete="off"></label>
+      <label class="lookup"><svg><use href="#search"/></svg><input type="search" id="lookup" placeholder="Search questions" aria-label="Search questions and answers" autocomplete="off"></label>
     </div>
-    <nav id="archive" aria-label="Questions"><p class="empty">Loading archive…</p></nav>
+    <div id="history">
+      <h2 class="label" id="mempoolLabel">Mempool <span id="pendingTotal" aria-live="polite"></span></h2>
+      <nav id="mempool" aria-labelledby="mempoolLabel"><p>Checking Bitcoin…</p></nav>
+      <h2 class="label" id="archiveLabel">Confirmed questions <span id="total"></span></h2>
+      <nav id="archive" aria-labelledby="archiveLabel"><p class="empty">Loading archive…</p></nav>
+    </div>
     <footer><span class="state" id="connection">Connecting</span><button id="reload" hidden>Retry</button><span id="height"></span></footer>
   </aside>
   <main id="main" tabindex="-1">
@@ -79,7 +83,7 @@
   <dialog id="finder" aria-labelledby="finderTitle">
     <button class="icon close-dialog" id="closeFind" aria-label="Close search"><svg><use href="#close"/></svg></button>
     <h2 id="finderTitle">Find inscription</h2>
-    <p>Enter a confirmed SAT0SHI reveal transaction ID or its inscription ID ending in i0. Matching questions join the public archive.</p>
+    <p>Enter a SAT0SHI reveal transaction ID or an inscription ID ending in i0. Pending questions appear in Mempool. Confirmed questions open in the reader.</p>
     <form id="lookupForm" autocomplete="off">
       <label for="identifier">Transaction or inscription ID</label>
       <input id="identifier" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="64 hexadecimal characters or inscription ID" required>
@@ -98,7 +102,7 @@
     <p>Choose Sign with UniSat once. Approve the reveal, then funding. We check the first signature before the second request. Broadcast both sends the signed transactions directly through mempool.space. UniSat does not open again.</p>
     <h3>03 &nbsp; Read the answer</h3>
     <p>The reveal carries your question, the Bitcoin Script program and an interactive HTML cover. Once it confirms, your browser replays the transaction to recover each word. The model has a limited vocabulary and can give incorrect answers.</p>
-    <p>The archive lists confirmed SAT0SHI questions submitted here or added by transaction ID. Both Bitcoin explorers must agree on the block and the full reveal. Use Find inscription to check a reveal by transaction ID.</p>
+    <p>The sidebar tracks questions submitted here or added with Find inscription. Mempool shows each question once mempool.space and Blockstream agree on the unconfirmed reveal. Select it to follow the transaction. The answer opens after both explorers agree on its Bitcoin block.</p>
     <p class="caution">Revealed questions and answers are public. Never enter keys, passwords, recovery phrases or personal information.</p>
   </dialog>
   <div role="status" id="toast" hidden></div>

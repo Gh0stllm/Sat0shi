@@ -105,8 +105,10 @@ export async function verify(id, fetchFn=fetch, allowTracking=false) {
   }
   const {block_height:height,block_hash:block,block_time:created}=a;
   let raws;
-  try { raws=await pair(path+'/hex',230000); }
+  try { raws=await pair(path+'/hex',230000,pending); }
   catch(e) { if(e===invalid) return null; throw e; }
+  if (raws.every(x=>x===null)) return null;
+  available(raws.every(Boolean));
   const [raw,other]=raws.map(x=>x.toLowerCase());
   available(raw===other && /^[a-f0-9]+$/.test(raw) && raw.length%2===0);
   if (raw.length<177942 || raw.length>=230000) return null;
@@ -116,7 +118,11 @@ export async function verify(id, fetchFn=fetch, allowTracking=false) {
     expect(parsed.inscription===id+'i0' && parsed.id===id);
     html=coverOf(raw,parsed.question);
   } catch { return null; }
-  if (pending) return {tracking:true};
+  // A matching public reveal can be listed before it has a canonical block.
+  // Keep answers, inscription content and proof fields behind confirmation.
+  if (pending) return {tracking:true,pending:{
+    id,question:parsed.question,network:'mainnet',status:'pending',witnessVerified:true
+  }};
   const hashes=await pair('/block-height/'+height,128);
   available(hashes.every(x=>x===block));
   const row={...parsed,network:'mainnet',verified:true,status:'confirmed',cover:html!==null,

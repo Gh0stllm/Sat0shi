@@ -14,7 +14,9 @@ If interrupted, use the same browser profile and site origin. Check both transac
 
 ## What the reader verifies
 
-The public index stores transaction IDs reported by the submission flow or found using Find inscription. It does not scan all of Bitcoin. The public list excludes all unconfirmed entries. mempool.space and Blockstream must agree on block height, block hash, time and complete witness bytes. A canonical block check, v12 program checksum, envelope check, prompt comparison and deterministic script replay precede display. The browser independently replays the reveal. Explorer agreement relies on their data. The site does not run an independent Bitcoin mainnet node.
+The public index stores transaction IDs reported by the submission flow or found using Find inscription. It does not scan all of Bitcoin. The sidebar separates pending reveals from confirmed inscriptions. For a pending question, mempool.space and Blockstream must both report an unconfirmed transaction and supply identical reveal bytes. The server checks the transaction ID, program, question and envelope before listing it. A missing or disputed reveal is hidden on refresh. The sidebar refreshes every minute while visible and every 20 seconds with pending questions. Drafts and funding transactions alone never appear.
+
+The questions API returns pending questions in `pending` and confirmed inscriptions in `items`. Pending rows link to mempool.space and omit answers. The answer, raw transaction and cover endpoints require confirmation. For confirmed entries, both explorers must agree on block height, block hash, time and complete witness bytes. A canonical block check, v12 program checksum, envelope check, prompt comparison and deterministic script replay precede display. The browser independently replays the reveal. Explorer agreement relies on their data. The site does not run an independent Bitcoin mainnet node.
 
 ## Build and test
 

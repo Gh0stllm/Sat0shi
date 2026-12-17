@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id);
 const all = css => Array.from(document.querySelectorAll(css));
 const fmt = n => Number(n).toLocaleString('en-US');
 const mobile = matchMedia('(max-width: 900px)');
-const validID = id => /^[a-f0-9]{64}$/.test(id);
+const validID = id => typeof id==='string' && /^[a-f0-9]{64}$/.test(id);
 const create = (tag, text, className) => {
   const item = document.createElement(tag);
   if (text !== undefined) item.textContent = text;
@@ -52,7 +52,7 @@ async function api(path, options = {}) {
     error.wait = wait * 1000;
     throw error;
   }
-  if (r.status===404)throw Object.assign(Error('No confirmed SAT0SHI inscription found on Bitcoin mainnet.'),{status:404});
+  if (r.status===404)throw Object.assign(Error(path==='lookup'?'No matching SAT0SHI reveal found on Bitcoin mainnet.':'No confirmed SAT0SHI inscription found on Bitcoin mainnet.'),{status:404});
   const data = await r.json().catch(() => { throw Error('The reader is unavailable.'); });
   if (!r.ok) throw Error(data.error || 'Unable to complete request.');
   return data;
@@ -94,14 +94,36 @@ document.addEventListener('keydown', e => {
 });
 if (!/mac|iphone|ipad/i.test(navigator.platform)) document.querySelector('kbd').textContent = 'Ctrl K';
 
-let archive=[], current='', timer, generation=0, detail=0, more=false, cursor='', loadingMore=false, ready=false;
+let archive=[], current='', timer, generation=0, detail=0, more=false, loadingMore=false, ready=false;
+let pending=[], partial=false, pages=1;
+const isPending=item=>item?.network==='mainnet' && item.status==='pending' && item.witnessVerified===true &&
+  validID(item.id) && typeof item.question==='string' && /^[ -~]{1,96}$/.test(item.question);
 const isConfirmed=item=>item?.network==='mainnet' && item.status==='confirmed' && item.verified===true &&
   isIdBlock(item) && item.inscription===item.id+'i0' && typeof item.question==='string' && !!item.question && typeof item.answer==='string' && !!item.answer;
 const isIdBlock=item=>validID(item.id)&&validID(item.block)&&Number.isSafeInteger(item.height)&&item.height>=709632;
 function renderArchive(){
-  const list=$('archive'), pos=list.scrollTop, text=$('lookup').value.trim().toLowerCase();
+  const list=$('archive'), pos=$('history').scrollTop, text=$('lookup').value.trim().toLowerCase();
+  const waiting=pending.filter(item=>item.question.toLowerCase().includes(text)||item.id.includes(text));
+  const count=n=>ready?fmt(n)+(more||partial?'+':''):'—';
+  $('pendingTotal').textContent=(text?fmt(waiting.length)+' / ':'')+count(pending.length);
+  const pool=document.createDocumentFragment();
+  for(const item of waiting){
+    const a=create('a');
+    a.href='https://mempool.space/tx/'+item.id;
+    a.target='_blank';
+    a.rel='noopener noreferrer';
+    a.title='View pending reveal on mempool.space · '+item.id;
+    const meta=create('div',undefined,'row-meta');
+    meta.append(create('span','Pending','state'),create('span',item.id.slice(0,6)+'…'+item.id.slice(-6)+' ↗'));
+    a.append(create('div',item.question,'summary'),meta);
+    pool.append(a);
+  }
+  if(!ready)pool.append(create('p',$('reload').hidden?'Checking Bitcoin…':'Mempool unavailable'));
+  else if(!waiting.length)pool.append(create('p',text?'No pending matches':more||partial?'No pending questions in these results':'No pending questions'));
+  if(partial)pool.append(create('p','Some reveals could not be checked. Retrying…'));
+  $('mempool').replaceChildren(pool);
   const shown=archive.filter(item=>!text||[item.question,item.answer,item.id,item.inscription,item.block,item.height].some(v=>String(v).toLowerCase().includes(text)));
-  $('total').textContent=(text?fmt(shown.length)+' / ':'')+fmt(archive.length)+(more?'+':'');
+  $('total').textContent=(text?fmt(shown.length)+' / ':'')+count(archive.length);
   const content=document.createDocumentFragment();
   for(const item of shown){
     const a=create('a');
@@ -117,7 +139,8 @@ function renderArchive(){
   if(!shown.length){
     const empty=create('div',undefined,'empty');
     empty.append(icon(text?'search':'block'));
-    if(text)empty.append(create('strong','No matches'),create('p','Try another search in the loaded questions.'));
+    if(text)empty.append(create('strong','No confirmed matches'));
+    else if(more||partial)empty.append(create('p','No confirmed questions in these results.'));
     else if(ready)empty.append(create('strong','No confirmed questions yet'),create('p','SAT0SHI inscriptions appear here after Bitcoin confirms their reveal transaction.'));
     else empty.append(create('p',$('reload').hidden?'Loading archive…':'The archive is unavailable.'));
     content.append(empty);
@@ -129,9 +152,9 @@ function renderArchive(){
     content.append(b);
   }
   list.replaceChildren(content);
-  list.scrollTop=pos;
+  $('history').scrollTop=pos;
 }
-$('lookup').oninput=()=>{$('archive').scrollTop=0;renderArchive()};
+$('lookup').oninput=()=>{$('history').scrollTop=0;renderArchive()};
 async function refresh(earlier=false){
   clearTimeout(timer);
   if(document.hidden)return;
@@ -140,15 +163,26 @@ async function refresh(earlier=false){
   if(earlier)renderArchive();
   let delay=60000;
   try{
-    const data=await api('questions?limit=100'+(earlier?'&before='+encodeURIComponent(cursor):''));
-    if(run!==generation)return;
-    if(data.network!=='mainnet'||!Array.isArray(data.items))throw Error('Cannot verify the mainnet archive.');
-    const page=data.items.filter(isConfirmed);
-    const next=validID(data.before)?data.before:data.items.at(-1)?.id;
-    const rows=earlier?[...archive,...page]:page;
-    archive=Array.from(new Map(rows.map(item=>[item.id,item])).values());
-    more=!!data.more&&validID(next)&&(!earlier||next!==cursor);
-    cursor=more?next:'';
+    // Refresh all loaded pages together so an older pending reveal can migrate.
+    const rows=new Map();
+    let next='', incomplete=false, loaded=0;
+    const wanted=pages+(earlier?1:0);
+    do{
+      const data=await api('questions'+(next?'?before='+next:''));
+      if(run!==generation)return;
+      if(data.network!=='mainnet'||!Array.isArray(data.items)||!Array.isArray(data.pending))throw Error('Cannot verify Bitcoin questions.');
+      for(const item of data.pending)if(isPending(item))rows.set(item.id,item);
+      for(const item of data.items)if(isConfirmed(item))rows.set(item.id,item);
+      incomplete ||= data.unavailable>0;
+      loaded++;
+      next=data.more&&validID(data.before)&&next!==data.before?data.before:'';
+    }while(next && loaded<wanted);
+    pages=loaded;
+    more=!!next;
+    partial=incomplete;
+    archive=[...rows.values()].filter(isConfirmed);
+    pending=[...rows.values()].filter(isPending);
+    if(pending.length||partial)delay=20000;
     ready=true;
     $('connection').textContent='Bitcoin mainnet';
     $('connection').className='state confirmed';
@@ -161,7 +195,7 @@ async function refresh(earlier=false){
     $('connection').className='state failed';
     $('height').textContent='';
     $('reload').hidden=false;
-    archive=[];ready=false;more=false;
+    archive=[];pending=[];partial=false;ready=false;more=false;
     if(earlier)toast(e.message);
   }finally{
     if(run===generation){
@@ -260,6 +294,18 @@ $('lookupForm').onsubmit=async e=>{
   try{
     if(!validID(id))throw Error('Use a 64-character transaction ID or the inscription ID ending in i0.');
     const item=await api('lookup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id})});
+    if(isPending(item)&&item.id===id){
+      if(finder.open){
+        finder.close();
+        document.body.classList.remove('folded');
+        drawer(true);
+        $('lookup').value='';
+        $('history').scrollTop=0;
+        toast('Reveal found in the Bitcoin mempool.');
+      }
+      await refresh();
+      return;
+    }
     if(!isConfirmed(item)||item.id!==id)throw Error('This inscription could not be verified on Bitcoin mainnet.');
     refresh();
     if(finder.open){

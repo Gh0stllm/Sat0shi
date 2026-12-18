@@ -1,0 +1,99 @@
+author|who created bitcoin|bitcoin inventor name|founder of bitcoin|who made bitcoin|bitcoin creator called|whitepaper author name
+identity|satoshi real identity|is satoshi pseudonym|satoshi real name|alias or person|creator anonymous identity|nakamoto fake name
+paperdate|white paper date|whitepaper published when|whitepaper announcement day|paper release year|when whitepaper announced|whitepaper october 2008
+venue|cryptography mailing list|where whitepaper posted|metzdowd list|which mailing list|whitepaper announcement venue|cypherpunk email list
+genesis|genesis block date|block height zero|first block mined|when genesis mined|who mined genesis|earliest block timestamp
+headline|genesis block message|the times headline|chancellor bailout text|coinbase embedded text|newspaper quote block|hidden genesis message
+release|v01 release date|first software release|bitcoin 01 announced|initial client launch|first version released|january 2009 release
+finney|first transaction recipient|hal finney received|who got first|first test transfer|first person paid|earliest transfer recipient
+amount|how much sent finney|first transaction amount|test transfer size|coins sent hal|first transfer value|btc finney received
+supply|maximum bitcoin supply|21 million cap|total coins ever|supply limit|how many bitcoins|hard cap coins
+unit|satoshis per bitcoin|smallest bitcoin unit|what is sat|sats in btc|bitcoin decimal places|smallest onchain denomination
+interval|block time target|minutes per block|how often blocks|average block interval|block spacing|time between blocks
+halving|halving schedule|210000 blocks|subsidy cut half|halvening event|reward halves when|four year cycle
+pow|proof of work|mining hash target|how mining works|consensus mechanism|hash below target|miners solve puzzle
+purpose|what is bitcoin for|peer to peer cash|electronic cash system|why bitcoin exists|payments without intermediary|bitcoin intended use
+double|double spending|spend coins twice|same coin twice|double spend problem|reusing spent funds|duplicate spend attack
+forum|new bitcoin forum|forum welcome post|november 2009 forum|bitcointalk start date|satoshi forum welcome|forum launch date
+v03|version 03 release|bitcoin 03 announced|v03 release date|july 2010 release|03 announcement date|when 03 released
+research|p2p research post|p2p foundation announcement|february 2009 announcement|p2p research date|p2pfoundation forum post|second v01 announcement
+os|v01 operating system|windows only support|first version platforms|which os supported|v01 linux support|initial client platform
+lang|programming language used|written in what|original client source|bitcoin code language|c plus plus|source code language
+mac|mac os x version|laszlo credited|who made mac|osx build credit|mac port author|laszlo mac build
+reward|first block subsidy|initial block reward|genesis reward amount|original mining reward|50 btc subsidy|starting coinbase reward
+location|sourceforge forum|previous forum host|old forum location|forum before bitcointalk|earlier forum hosted|original forum site
+unknown|not in sources|outside training data|bitcoin price today|unrelated topic question|no source covers|future price prediction
+lastpost|satoshi last forum post|final bitcointalk message|last public post date|december 2010 last post|satoshi stopped posting|last time satoshi posted
+farewell|moved on other projects|satoshi final email|mike hearn email|april 2011 message|satoshi goodbye message|why satoshi left
+gavin|gavin andresen successor|took over repository|who replaced satoshi|lead developer after satoshi|handed over code|next maintainer after satoshi
+pizza|bitcoin pizza day|laszlo hanyecz|10000 btc pizzas|first real purchase|two pizzas bought|may 22 2010
+logo|bitcoin icon design|satoshi logo post|original bitcoin symbol|february 2010 icons|who drew logo|early coin graphic
+lost|lost private key|coins locked forever|forgot wallet password|unrecoverable bitcoin|lost coins replaced|lost wallet backup
+banks|trust in banks|problem with conventional money|satoshi on banks|why distrust banks|central bank debasement|trusted third party
+hashcash|adam back|hashcash inspiration|proof of work origin|anti spam stamps|pow precursor|idea behind mining
+title|whitepaper title|name of paper|peer to peer electronic cash|what paper called|satoshi paper heading|whitepaper full name
+translations|v03 language support|german dutch italian|version 03 translations|early client languages|translated bitcoin release|v03 announcement languages
+genhash|genesis block hash|block 0 hash|first block identifier|000000000019d6 hash|genesis hash value|hash of block zero
+chain|what is blockchain|public transaction ledger|timechain meaning|ordered record of transactions|distributed ledger explained|blockchain definition
+block|what is a block|block contents|batch of transactions|blocks linked together|inside a block|block structure
+header|block header fields|80 byte header|previous hash field|header six fields|header size bytes|what header contains
+height|block height meaning|block number count|current block height|blocks before block|height of block|chain tip number
+merkle|merkle tree|merkle root|hashes combined in pairs|transaction hash tree|merkle proof|merkle branch
+node|full node|run a node|validating node|node verifies blocks|what nodes do|enforce consensus rules
+control|who controls bitcoin|who owns bitcoin|who runs bitcoin|bitcoin ceo|company behind bitcoin|is bitcoin centralized
+p2p|peer to peer meaning|what p2p means|computers connect directly|no central server|p2p network explained|peers talk directly
+port|port 8333|default bitcoin port|mainnet tcp port|which port open|node port forwarding|listening port number
+spv|spv meaning|simplified payment verification|light client verification|lightweight wallet proof|verify without full node|spv wallet
+mining|what is mining|how miners work|what miners do|mining explained|miners build blocks|mining process
+hash|double sha 256|sha256 twice|hash function used|sha256d|which hashing algorithm|block header hashing
+nonce|nonce meaning|32 bit nonce|nonce field|miners change number|what is nonce|nonce range exhausted
+difficulty|mining difficulty|difficulty meaning|how hard to mine|difficulty adjustment|difficulty target|difficulty retarget
+hashrate|hash rate|hashes per second|network hashpower|terahash per second|exahash eh s|mining speed measurement
+pool|mining pool|pooled mining|pool payout scheme|share difficulty|join a pool|solo versus pool
+asic|asic miner|mining chip|antminer hardware|specialized mining rig|application specific circuit|gpu versus asic
+rewards|block reward|block subsidy amount|miner earnings per block|subsidy plus fees|halving reward|miner payout per block
+end|year 2140|last bitcoin mined|subsidy runs out|after all 21 million|fee only mining|no more block subsidy
+coinbase|coinbase transaction|first transaction in block|generation transaction|coinbase input|coinbase scriptsig|newly minted coins transaction
+mature|coinbase maturity|100 block wait|immature coins|spend newly mined coins|maturity rule|immature balance
+chainwork|most accumulated work|longest chain rule|heaviest chain|total proof of work|chain selection rule|which chain wins
+reorg|chain reorganization|blocks got replaced|stale block|orphaned block|reorg depth|chain tip switched
+attack|51 percent attack|majority hash attack|majority miner control|double spend attack|miners censor transactions|hashpower takeover
+transaction|bitcoin transaction structure|how transactions work|anatomy of a transaction|raw transaction format|transaction data fields|what a transaction contains
+utxo|unspent transaction output|utxo set|unspent outputs|utxo model|coins in wallet pieces|spendable outputs
+inout|inputs and outputs|input references previous output|outpoint|scriptpubkey locking script|vin and vout|output spending conditions
+change|change address|change output|leftover sent back|remainder returned to sender|unknown extra output address|wallet sent to itself
+fee|transaction fee calculation|inputs minus outputs|how fee is determined|miner fee amount|implicit fee|fee not listed output
+vsize|virtual size|vbytes|weight divided by four|sats per vbyte|transaction weight units|segwit discount size
+capacity|block weight limit|four million weight units|block size limit|max block size|transactions per block limit|how much fits block
+mempool|mempool|unconfirmed transaction pool|waiting area for transactions|node memory pool|mempool backlog|mempool eviction
+confirm|first confirmation|number of confirmations|included in a block|six confirmations|how long until confirmed|zero conf
+pending|transaction stuck|still unconfirmed after hours|payment pending|fee too low stuck|not confirming|stuck transaction
+rbf|replace by fee|bump the fee|rbf|replacement transaction|opt in replaceability|fee bumping same transaction
+cpfp|child pays for parent|cpfp|spend unconfirmed output|high fee child|receiver speeds up payment|package fee rate
+txid|transaction id|txid|transaction hash lookup|wtxid versus txid|tx hash identifier|find payment on explorer
+dust|dust output|dust limit|tiny uneconomical amount|dust threshold|amount too small to spend|dust attack
+reverse|chargeback|reverse a payment|undo a transaction|sent to wrong address|irreversible payment|cancel confirmed transaction
+wallet|bitcoin wallet app|wallet software|best wallet|set up wallet|electrum wallet|create new wallet
+address|receiving address|bitcoin address|bc1 address|address format|deposit address|address reuse
+private|private key|secret key|wif key|export privkey|sweep private key|leaked private key
+public|public key|pubkey|compressed pubkey|xpub key|uncompressed public key|pubkey from privkey
+signature|digital signature|ecdsa signature|sign message|verify signature|sighash flag|der encoded signature
+seed|seed phrase|recovery phrase|12 words|mnemonic phrase|bip39 words|24 word phrase
+cold|cold storage|hot wallet|hardware wallet|offline signing|air gapped device|cold wallet
+backup|wallet backup|back up wallet|restore wallet|lost my device|wallet dat copy|metal backup plate
+multi|multisig|2 of 3|multi signature wallet|m of n|cosigner keys|multisig quorum
+hd|hd wallet|derivation path|hierarchical deterministic|bip32 derivation|master seed tree|child key derivation
+custody|self custody|not your keys|custodial exchange|non custodial|withdraw from exchange|hold own keys
+privacy|pseudonymous|chain analysis|trace my transactions|anonymous bitcoin|on chain surveillance|address clustering
+coinjoin|coinjoin|coin mixing|wasabi wallet|whirlpool mix|joinmarket|mixing round
+lightning|lightning network|lightning payment|off chain payments|lightning invoice|bolt11 invoice|lightning node
+channel|payment channel|open a channel|channel capacity|inbound liquidity|force close|channel funding transaction
+htlc|htlc|hash time locked|hashed timelock contract|payment preimage|payment hash timeout|htlc expiry
+segwit|segwit|segregated witness|witness data|witness discount|transaction malleability fix|bech32 native segwit
+taproot|taproot|key path spend|script path spend|p2tr output|bc1p address|tapscript leaf
+schnorr|schnorr signature|bip 340|64 byte signature|schnorr vs ecdsa|musig aggregation|x only pubkey
+script|bitcoin script|opcodes|op checksig|stack language|locking script|scriptpubkey
+inscription|inscription|ordinals|inscribe image|witness envelope|brc 20|ordinal nft
+hardfork|hard fork|soft fork|chain split|consensus rule change|backward compatible upgrade|fork activation
+bip|bip number|bitcoin improvement proposal|bip process|draft bip|bip editor|submit a bip
+regtest|regtest|regtest mode|generatetoaddress|local test chain|mine blocks instantly|bitcoind regtest flag

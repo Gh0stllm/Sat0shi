@@ -1,0 +1,127 @@
+{
+  "blocks": [
+    [
+      101,
+      "78a37d061c2438db092a3e7cd42ae5336ee71510111fed900ee73352965de95e",
+      581
+    ],
+    [
+      102,
+      "136ccd6acd15d28bc99e18120a93d9181f1d9be58fa88e02ead2c05be0483a1e",
+      472
+    ],
+    [
+      103,
+      "12f73ee4469c83ca09259390ac435df5f66129eeec0734a8561bbbf38914b8fd",
+      475
+    ]
+  ],
+  "core": "/Satoshi:29.0.0/",
+  "model": "74bb36e81cd4324644f5085241ecbd3cf2d86578efc81b9165d3cbe073bc17a5",
+  "network": "regtest",
+  "pub": "0cd75440c21cc3df57b1d00fc7518cc9b70aa6335fb8d115a5028b5e79b39cba",
+  "rejected": {
+    "15 words": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "16 letters": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "97 bytes": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "control": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "empty": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "extra scratch": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "injected answer": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "literal substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "model substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "same route case change": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "word guard": "mandatory-script-verify-flag-failed (Script failed an OP_EQUALVERIFY operation)",
+    "wrong route": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)"
+  },
+  "responders": 0,
+  "seconds": 62.97,
+  "verified_nodes": 2,
+  "all_pairs": {
+    "n": 1528,
+    "bytes": [
+      2676,
+      6541.0,
+      9990
+    ],
+    "vbytes": [
+      811,
+      1777.5,
+      2640
+    ],
+    "under_10kb": 1528
+  },
+  "original_392": {
+    "n": 392,
+    "bytes": [
+      2676,
+      5306.0,
+      8901
+    ],
+    "vbytes": [
+      811,
+      1469.0,
+      2367
+    ],
+    "under_10kb": 392
+  },
+  "questions_and_controls": {
+    "n": 504,
+    "bytes": [
+      2676,
+      5286.5,
+      9593
+    ],
+    "vbytes": [
+      811,
+      1464.0,
+      2540
+    ],
+    "under_10kb": 504
+  },
+  "byte_pressure": {
+    "n": 1024,
+    "bytes": [
+      5357,
+      6836.0,
+      9990
+    ],
+    "vbytes": [
+      1481,
+      1851.0,
+      2640
+    ],
+    "under_10kb": 1024
+  },
+  "dense_matches": 1528,
+  "decoder_counts": [
+    1,
+    5.0,
+    33
+  ],
+  "narrow_pages": 954,
+  "quality": {
+    "previous": {
+      "n": 343,
+      "topic15": 299,
+      "topic16": 330,
+      "without_signs": 329
+    },
+    "new": {
+      "n": 99,
+      "topic15": 80,
+      "topic16": 90,
+      "without_signs": 90
+    },
+    "filtered": {
+      "n": 78,
+      "topic15": 62,
+      "topic16": 70,
+      "without_signs": 70
+    }
+  },
+  "same_program": [
+    "5efc91a22e83862658ae6287a8bdd18317eab432e97d8f295fcdcf0c0b9e7818",
+    "5efc91a22e83862658ae6287a8bdd18317eab432e97d8f295fcdcf0c0b9e7818"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "network": "regtest",
+  "txid": "e61d3d43af353bb4229a5ee7c14c02d1748369a1d962fe03b6eaa9534ddc516c",
+  "block": "001ac8ea6f707734fdd193e0ca2276b548573716e61e11fe098d172868284a8e",
+  "zip_bytes": 102297,
+  "sha256": "5eb697cdd5fba4a06d918041660e035ced4341a1832e026f552046a25e9dc1c8",
+  "funding_vbytes": 129,
+  "reveal_vbytes": 25858,
+  "fee_sats_at_one": 25987,
+  "model": "74bb36e81cd4324644f5085241ecbd3cf2d86578efc81b9165d3cbe073bc17a5"
+}

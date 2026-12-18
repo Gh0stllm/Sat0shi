@@ -1,0 +1,57 @@
+# Expert vocabulary. Each row adds high-precision combinations to the shared model.
+author|creator name|bitcoin inventor|who created bitcoin|who wrote whitepaper
+identity|legal name|real name|alias|pseudonym|anonymous founder
+paperdate|date paper|when paper|paper year
+venue|mailing list|paper where|mailing group
+headline|headline|newspaper|genesis message|genesis quote|coinbase message
+reward|genesis reward|first block subsidy|first block pay
+genhash|genesis hash|block zero hash|height zero hash|first block hash
+hashcash|inspired proof|adam back|earlier proof|hashcash
+amount|amount finney|much finney|many finney|amount first payment
+gavin|repository|maintainer|took charge|handed control|succeeded satoshi|gavin
+pizza|pizza|laszlo|food bitcoin
+banks|currency trust|banks trust|money trust
+reorg|heavier branch|replaces blocks|reorganization|orphaned blocks
+pow|earn right|proof work|proof of work
+hash|hash function|hashing method|hash algorithm|sha256
+header|header size|block header|header contain|top section
+block|bundle transaction|bundle payment|batch transaction
+merkle|single root|merkle|payment summarized|hashes combined|transaction root
+node|verify transaction node|full node
+double|spend twice|spend same|duplicate payment|identical coins|double spending
+capacity|block weight|block capacity|heavy block|block fit|size limit
+mining|mining work|work miner|miner building|miner create
+transaction|ordinary transaction|transaction purpose|transaction represent
+nonce|nonce|field change|field tweak|change number|number changing|vary header
+supply|21 million|supply cap|maximum bitcoins
+halving|halving|cut half|subsidy drop|cut issuance|issuance cut
+end|subsidy stop|last bitcoin|last coin|2140|subsidy zero
+pool|team up|band together|share rewards|mining pool
+asic|specialized hardware|special chips|asic
+mempool|waiting room|unconfirmed wait|transactions wait|mempool|pending pool
+inout|two sides|inputs outputs|transaction structure
+utxo|unspent|utxo|yet spent|spendable output
+change|change output|extra money|leftover|remaining value
+rbf|bump fee|resend higher|swap higher|swapping stuck|replace fee|rbf
+cpfp|parent child|child pays|speed original|spend unconfirmed|cpfp|fee child
+dust|dust|tiny output|uneconomical
+txid|id payment|transaction identifier|txid|transaction fingerprint
+lost|vanishes|lost access|lose keys|forget password|lost key
+private|private key|secret key
+public|public key|verify signed|verify signature
+signature|authorize payment|prove ownership|approved payment|digital signature
+wallet|wallet software|keys software|handles keys|app keys|manage keys
+address|string pay|where send|receive address|receiving address
+seed|seed words|recovery phrase|twelve words|twenty four words
+cold|offline keys|offline storage|hot cold|internet keys
+multi|two three|2 3|multiple signatures|multisig
+custody|own keys|self custody|custodian
+coinjoin|joint transaction|combine inputs|mix inputs|coinjoin
+lightning|instantly|instant payment|without waiting|fast payment|lightning network
+channel|lock funds|track balances|payment channel
+htlc|secret timeout|secret deadline|hash time|htlc
+segwit|move signature|witness discount|segregated|segwit
+taproot|p2tr|spend paths|key path|unused conditions|hide branches
+schnorr|64 byte|bip 340|schnorr
+inscription|images|image bitcoin|embed content|ordinal|inscription
+hardfork|tightening|loosening|hard fork|soft fork|tighten rules

@@ -1,0 +1,8 @@
+{
+  "model": "74bb36e81cd4324644f5085241ecbd3cf2d86578efc81b9165d3cbe073bc17a5",
+  "scripts": 1528,
+  "columns": 99,
+  "matched": 151272,
+  "score_sha256": "e6160958793f8ee86a541233d6c689fcddcbf4dcedf2e28e3dd4303af6c8db69",
+  "packed_weights_sha256": "15bb377e884539827c4af1ebafbd902496d45e00bd55ff4f6de7eff574125184"
+}

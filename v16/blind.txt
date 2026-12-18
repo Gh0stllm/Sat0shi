@@ -1,0 +1,99 @@
+author|Who is credited with inventing Bitcoin?
+identity|Did Bitcoin's founder publish under a real name or an alias?
+paperdate|On which date was the Bitcoin white paper announced?
+venue|Where did Satoshi first announce Bitcoin to the public?
+genesis|When was the genesis block mined, and at which height?
+headline|Which newspaper headline is embedded in block zero?
+release|When did Satoshi announce the v0.1 software?
+finney|Who received the first test transfer from Satoshi?
+amount|How many coins did Satoshi send Hal Finney as a test?
+supply|How many bitcoins can ever exist?
+unit|How many satoshis make up one bitcoin?
+interval|How often is a new block expected on average?
+halving|After how many blocks does the block subsidy get cut?
+pow|Which consensus mechanism does Bitcoin use, and what do miners seek?
+purpose|In simple terms, what was Bitcoin designed to do?
+double|Explain the meaning of double spending?
+forum|When did Satoshi welcome users to the new Bitcoin forum?
+v03|Bitcoin v0.3 was announced on which date?
+research|When was v0.1 announced to the P2P Research list?
+os|Which operating system did Bitcoin v0.1 initially run on?
+lang|In which programming language was the original Bitcoin client written?
+mac|Whom did Satoshi credit for the Mac OS X version?
+reward|How large was the subsidy in the very first block?
+location|Which site hosted the Bitcoin forum before the new one?
+unknown|Which team won the 1998 FIFA World Cup?
+lastpost|When did Satoshi last post on BitcoinTalk?
+farewell|What did Satoshi tell Mike Hearn in April 2011?
+gavin|Who took over the code repository when Satoshi stepped away?
+pizza|Tell me about the famous Bitcoin pizza purchase?
+logo|When did Satoshi post new Bitcoin icon designs?
+lost|If every copy of my key is lost, what happens?
+banks|According to Satoshi, whom must conventional money users trust?
+hashcash|Whose earlier invention inspired Bitcoin's proof-of-work approach?
+title|Which exact title did Satoshi give the Bitcoin whitepaper?
+translations|Which language translations were mentioned in the v0.3 release announcement?
+genhash|Can you give me the hash of Bitcoin's genesis block?
+chain|How would you describe the Bitcoin blockchain in one sentence?
+block|In Bitcoin terms, what does a block actually consist of?
+header|How large is a block header, and how many fields?
+height|What does the height of a block count?
+merkle|How does a Merkle tree reduce many transactions to one root?
+node|What job does a full node perform on the network?
+control|Who is in charge of Bitcoin?
+p2p|Explain the meaning of peer-to-peer in networking?
+port|Which TCP port do mainnet nodes listen on by default?
+spv|What does the abbreviation SPV stand for?
+mining|What do miners actually do when building a block?
+hash|Which hash function secures proof of work, and how is it applied?
+nonce|Which header field do miners tweak to get different hashes?
+difficulty|What does the difficulty figure in mining measure?
+hashrate|What is meant by hash rate?
+pool|Why do miners join pools, and how do those work?
+asic|What's an ASIC, and why is it used for mining?
+rewards|What makes up the reward a miner earns for a block?
+end|When does the subsidy run out, and what pays miners afterward?
+coinbase|Where in a block does the coinbase transaction sit?
+mature|How long must a miner wait before spending coinbase outputs?
+chainwork|When competing valid chains exist, which one do nodes follow?
+reorg|What happens during a chain reorganization?
+attack|What could miners do with a majority of the hash rate?
+transaction|What does an ordinary Bitcoin transaction do with outputs?
+utxo|Could you define UTXO for me?
+inout|How do transaction inputs differ from outputs?
+change|Where does the leftover value go when inputs exceed the payment?
+fee|How is a transaction's fee calculated?
+vsize|How do you compute virtual size from transaction weight?
+capacity|How many weight units can a single block hold at most?
+mempool|Where do unconfirmed transactions sit on a node before being mined?
+confirm|At which moment does my payment earn its first confirmation?
+pending|Why might my transfer still be stuck unconfirmed after hours?
+rbf|Which mechanism swaps a stuck transaction for one paying more fees?
+cpfp|Can spending an unconfirmed output with a big fee speed up the original?
+txid|How is a transaction's identifier derived?
+dust|Why are some tiny outputs considered uneconomical to spend?
+reverse|Could I get a chargeback after my Bitcoin payment has confirmed?
+wallet|Describe the job a wallet actually performs for a Bitcoin user?
+address|Someone wants to pay me; which string do I give them?
+private|Which secret piece of data authorizes spending my coins?
+public|How do others verify a signature without knowing my secret key?
+signature|In a transaction, which element proves the spender authorized it?
+seed|Those 12 or 24 words my wallet showed me, what do they do?
+cold|How does cold storage differ from a hot wallet?
+backup|My phone broke; under which condition can I recover my wallet?
+multi|Explain a 2-of-3 setup for spending bitcoin?
+hd|How can one master seed produce so many keys?
+custody|Meaning of the phrase "holding your own keys" in Bitcoin?
+privacy|Is Bitcoin truly anonymous, or can anyone see my transactions?
+coinjoin|Which technique merges several users' inputs into one transaction?
+lightning|How does Bitcoin send payments without recording each one on-chain?
+channel|Describe how a Lightning channel handles funds and balances?
+htlc|Which contract type relies on both a secret and a deadline?
+segwit|Which upgrade moved signatures outside the data hashed for the TXID?
+taproot|Name the spending paths available to a Taproot output?
+schnorr|How long are BIP 340 signatures, and on which curve?
+script|Which kind of language does Bitcoin use to check spending conditions?
+inscription|Where exactly does an inscription's content live within a transaction?
+hardfork|Soft fork versus hard fork: how do their rule changes differ?
+bip|Expand the acronym BIP for me?
+regtest|Which test network lets developers generate blocks instantly and privately?

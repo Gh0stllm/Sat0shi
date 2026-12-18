@@ -1,0 +1,266 @@
+{
+  "loaded": {
+    "event": "loaded",
+    "time": 1797572636.1757236,
+    "gpu": "NVIDIA B300 SXM6 PC",
+    "torch": "2.8.0+cu129",
+    "ranks": 2,
+    "parameters": 1891262272,
+    "trainable": 9437184
+  },
+  "source_records": 5506642,
+  "eligible": 566289,
+  "validation": [
+    {
+      "event": "validation",
+      "time": 1797572683.9303918,
+      "step": 0,
+      "active_seconds": 0.0,
+      "loss": {
+        "coding": 0.349845,
+        "general": 1.27599,
+        "facts": 1.710785,
+        "btc": 2.637544,
+        "script": 2.741971
+      },
+      "best": false,
+      "final": false
+    },
+    {
+      "event": "validation",
+      "time": 1797573284.351931,
+      "step": 2376,
+      "active_seconds": 600.1529937490122,
+      "loss": {
+        "coding": 0.085188,
+        "general": 0.898315,
+        "facts": 0.355858,
+        "btc": 2.239618,
+        "script": 2.180892
+      },
+      "best": true,
+      "final": false
+    },
+    {
+      "event": "validation",
+      "time": 1797573884.5032783,
+      "step": 5088,
+      "active_seconds": 1200.0379507159814,
+      "loss": {
+        "coding": 0.080016,
+        "general": 0.876177,
+        "facts": 0.384122,
+        "btc": 2.217957,
+        "script": 2.168295
+      },
+      "best": true,
+      "final": false
+    },
+    {
+      "event": "validation",
+      "time": 1797574484.91096,
+      "step": 7800,
+      "active_seconds": 1800.1960143139586,
+      "loss": {
+        "coding": 0.075515,
+        "general": 0.864274,
+        "facts": 0.409493,
+        "btc": 2.253558,
+        "script": 2.270753
+      },
+      "best": false,
+      "final": false
+    },
+    {
+      "event": "validation",
+      "time": 1797575084.97898,
+      "step": 10506,
+      "active_seconds": 2400.0151259029517,
+      "loss": {
+        "coding": 0.070702,
+        "general": 0.852822,
+        "facts": 0.3692,
+        "btc": 2.230382,
+        "script": 2.396889
+      },
+      "best": false,
+      "final": false
+    },
+    {
+      "event": "validation",
+      "time": 1797575685.3567097,
+      "step": 13220,
+      "active_seconds": 3000.1442060119007,
+      "loss": {
+        "coding": 0.071295,
+        "general": 0.851243,
+        "facts": 0.38802,
+        "btc": 2.259143,
+        "script": 2.646331
+      },
+      "best": false,
+      "final": false
+    },
+    {
+      "event": "validation",
+      "time": 1797576285.5826478,
+      "step": 15929,
+      "active_seconds": 3600.105345701915,
+      "loss": {
+        "coding": 0.068909,
+        "general": 0.84887,
+        "facts": 0.406211,
+        "btc": 2.241012,
+        "script": 2.937927
+      },
+      "best": false,
+      "final": true
+    }
+  ],
+  "best_step": 5088,
+  "final_step": {
+    "event": "step",
+    "time": 1797576285.3196194,
+    "step": 15929,
+    "active_seconds": 3600.105,
+    "loss": 0.47218,
+    "unique": 312198,
+    "counts": {
+      "coding": [
+        173163,
+        74065282,
+        36761946
+      ],
+      "general": [
+        183580,
+        79398941,
+        65281733
+      ],
+      "facts": [
+        106955,
+        21985558,
+        641638
+      ],
+      "btc": [
+        43512,
+        12902917,
+        7699196
+      ],
+      "script": [
+        2518,
+        650552,
+        577185
+      ]
+    },
+    "shards": 59,
+    "lr": 1.8013012829935084e-05
+  },
+  "counts_order": [
+    "examples",
+    "input_and_output_tokens",
+    "supervised_tokens"
+  ],
+  "total": [
+    509728,
+    189003250,
+    110961698
+  ],
+  "checkpoints": {
+    "best": "531ce98f380d0196b210fc676aca991589a4f18bab5683bbcb1cae262564451a",
+    "final": "d772e7d5a4a25ca80bf8b9c6207892c20b5c27b267b9cc0868c26adf12161bc8"
+  },
+  "independent_token_losses": {
+    "base": {
+      "coding": {
+        "rows": 384,
+        "tokens": 82574,
+        "nll": 0.40143851697153293,
+        "sample_sha256": "39ecedad63c2f7b2f220813bf128f5a7d8592c382bd3e754cda742b087858379"
+      },
+      "general": {
+        "rows": 384,
+        "tokens": 135376,
+        "nll": 1.2192009324140758,
+        "sample_sha256": "fc111c3d5e3d4f94ab5ebab5df32c8754a4b993d23943537e923e65032213d5c"
+      },
+      "facts": {
+        "rows": 116,
+        "tokens": 716,
+        "nll": 1.166201088764814,
+        "sample_sha256": "b36a405ae14415b46ec1d6149b27e1847385e81e95c7f3a1cc4506b04f8ed649"
+      },
+      "btc": {
+        "rows": 116,
+        "tokens": 22294,
+        "nll": 2.9600473508028915,
+        "sample_sha256": "47425629ed4c9cf8c0ad6a89bd13ff77cc307133f69e73f9ffda5a0ed94ddd80"
+      }
+    },
+    "best": {
+      "coding": {
+        "rows": 384,
+        "tokens": 82574,
+        "nll": 0.17849366130733604,
+        "sample_sha256": "39ecedad63c2f7b2f220813bf128f5a7d8592c382bd3e754cda742b087858379"
+      },
+      "general": {
+        "rows": 384,
+        "tokens": 135376,
+        "nll": 0.8486416934432537,
+        "sample_sha256": "fc111c3d5e3d4f94ab5ebab5df32c8754a4b993d23943537e923e65032213d5c"
+      },
+      "facts": {
+        "rows": 116,
+        "tokens": 716,
+        "nll": 0.21825274023846541,
+        "sample_sha256": "b36a405ae14415b46ec1d6149b27e1847385e81e95c7f3a1cc4506b04f8ed649"
+      },
+      "btc": {
+        "rows": 116,
+        "tokens": 22294,
+        "nll": 2.583193142584988,
+        "sample_sha256": "47425629ed4c9cf8c0ad6a89bd13ff77cc307133f69e73f9ffda5a0ed94ddd80"
+      }
+    },
+    "final": {
+      "coding": {
+        "rows": 384,
+        "tokens": 82574,
+        "nll": 0.17010234688385506,
+        "sample_sha256": "39ecedad63c2f7b2f220813bf128f5a7d8592c382bd3e754cda742b087858379"
+      },
+      "general": {
+        "rows": 384,
+        "tokens": 135376,
+        "nll": 0.821192829792747,
+        "sample_sha256": "fc111c3d5e3d4f94ab5ebab5df32c8754a4b993d23943537e923e65032213d5c"
+      },
+      "facts": {
+        "rows": 116,
+        "tokens": 716,
+        "nll": 0.21360868792044385,
+        "sample_sha256": "b36a405ae14415b46ec1d6149b27e1847385e81e95c7f3a1cc4506b04f8ed649"
+      },
+      "btc": {
+        "rows": 116,
+        "tokens": 22294,
+        "nll": 2.6642246431669996,
+        "sample_sha256": "47425629ed4c9cf8c0ad6a89bd13ff77cc307133f69e73f9ffda5a0ed94ddd80"
+      }
+    }
+  },
+  "student": {
+    "checkpoint": "531ce98f380d0196b210fc676aca991589a4f18bab5683bbcb1cae262564451a",
+    "generated": 518,
+    "accepted": 515,
+    "generated_tokens": 8578,
+    "decoder": "2c59831a6f2484122ddb3e05696c2614b974e9ac5a911303f6d21f3586c5f99e",
+    "corpus": "a4f2c734bbf9e2d3594123215e97c2982a52ad6a1fa458e093d58aeb0597bde4",
+    "devices": [
+      "NVIDIA B300 SXM6 PC",
+      "NVIDIA B300 SXM6 PC"
+    ],
+    "edited_rows": 71,
+    "exact_teacher_rows": 444
+  }
+}

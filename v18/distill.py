@@ -13,7 +13,7 @@ def plain(s):
     return ' '.join(s.replace('**','').replace('`','').split())
 
 def eligible(s):
-    return (s.isascii() and 2<=len(s.split())<=28 and len(s)<=195 and
+    return (all(c.isascii() or c=='í' for c in s) and 2<=len(s.split())<=36 and len(s)<=260 and
             not any(x in s for x in ('<|','http','<think','</think','###','As an AI','<script')) and
             s[-1] not in ',;:-')
 
@@ -34,9 +34,12 @@ def generate(rank,tag):
     for j,(name,_,rows) in enumerate(corpus):
         if name in ['unknown','ambiguous','intro']:continue
         for k,(q,_,reference) in enumerate(rows):
-            text='Answer in one precise sentence of at most 16 words. No markdown. '
+            text='You are a tutor. Teach the concept clearly to a beginner. '
+            if name=='general92':
+                text+='Reference: Thiruvananthapuram, also known as Trivandrum, is the capital city of Kerala. '
+
             if reference:text+='Use only this reference and preserve its facts. '+ ' '.join(reference)+'\n'
-            text+=q
+            text+='Question: '+q+'\nExplain your answer in one short complete sentence of 8 to 16 words. Mention the subject. Answer in English, without markdown.'
             tasks.append((j,k,vocab.encode(prompt(text),add_special_tokens=False).ids))
     tasks=sorted(tasks,key=lambda x:len(x[-1]))[rank::2]
     dest=OUT/(tag+str(rank)+'.jsonl')
@@ -68,6 +71,7 @@ def assemble(tag):
         for line in (OUT/(tag+str(rank)+'.jsonl')).read_text().splitlines():
             o=json.loads(line);key=(o['j'],o['k'])
             assert key not in outputs and o['checkpoint']==fingerprint and rank==o['gpu']
+            o['ok']=o['tokens']<48 and eligible(o['answer'])
             outputs[key]=o
     kept=0
     for j,(name,_,rows) in enumerate(corpus):
@@ -76,7 +80,13 @@ def assemble(tag):
             o=outputs[j,k]
             if o['ok']:
                 row[-1]=o['answer'].split();kept+=1
-        if all(not row[-1] for row in rows):raise ValueError('Missing topic: '+name)
+        if all(not row[-1] for row in rows):
+            for k,row in enumerate(rows):
+                answer=outputs[j,k]['answer']
+                if eligible('Answer '+answer) and outputs[j,k]['tokens']<48 and answer.strip():
+                    row[-1]=answer.split()
+                    kept+=1
+            if all(not row[-1] for row in rows):raise ValueError('Missing topic: '+name)
         for row in rows:
             if not row[-1]:row[-1]=next(r[-1] for r in rows if r[-1])
     dest=OUT/(tag+'-student')

@@ -70,6 +70,8 @@ SAT0SHI has a bounded vocabulary. It can reproduce training text and misundersta
 
 ## Explore the repository
 
+**[SAT0SHI v18 research build](v18/README.md)** · A full hour of dual B300 tuning and a compact Script student. [All 2,365 local Bitcoin regtest pairs](v18/evidence/regtest.json) measured under 10 KB.
+
 **[SAT0SHI v17 research build](v17/README.md)** · A B300-trained next-word model executed in Bitcoin Script. Both regtest nodes validated all 2,029 question pairs under 10 KB each. [Read the test results and limitations](v17/README.md#training-and-quality).
 
 **[SAT0SHI v16 research build](v16/README.md)** · All 1,528 Bitcoin regtest pairs came in under 10 KB. [See the model, comparisons and limitations](v16/README.md#what-improved).

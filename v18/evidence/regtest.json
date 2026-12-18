@@ -1,0 +1,79 @@
+{
+  "blocks": [
+    [
+      101,
+      "0de63d270ea4797093ccd2c0d0c30cc69889bb6744c06781040ca6bf104a633d",
+      696
+    ],
+    [
+      102,
+      "34e7a760676ff299d08c3de645a24bdf5cf3e829c0e1edfb0ca7c1e3df27fd3e",
+      437
+    ],
+    [
+      103,
+      "10967af257e5d637a7622e30820e8612a9033a843be7296fffcb209987d20267",
+      489
+    ],
+    [
+      104,
+      "30ad273ae14102244f99f74db8c3ea2b019eed48f86c7a87320527b6de7be57c",
+      743
+    ]
+  ],
+  "core": "/Satoshi:29.0.0/",
+  "model": "39cfde2513c81ab2ba86364062c882f5c3eab297f1987dfc8589b876dbcb8c65",
+  "network": "regtest",
+  "pub": "312ae27b2e24b0d94f3df6eeed1743346433de74b558557ab4a4cc8b2fa240af",
+  "rejected": {
+    "15 words": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "16 letters": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "97 bytes": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "control": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "empty": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "extra scratch": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "injected answer": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "literal substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "model substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "same route case change": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "word guard": "mandatory-script-verify-flag-failed (Script failed an OP_EQUALVERIFY operation)",
+    "wrong route": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)"
+  },
+  "responders": 0,
+  "seconds": 89.2,
+  "verified_nodes": 2,
+  "all": {
+    "n": 2365,
+    "min": 1153,
+    "median": 4021,
+    "max": 9995,
+    "under10k": 2365
+  },
+  "prior": {
+    "n": 2029,
+    "min": 1153,
+    "median": 4514,
+    "max": 9995,
+    "under10k": 2029
+  },
+  "new": {
+    "n": 336,
+    "min": 1404,
+    "median": 1950.0,
+    "max": 4013,
+    "under10k": 336
+  },
+  "matches": 2365,
+  "bitcoin": {
+    "tested": 99,
+    "topic_matches": 90
+  },
+  "coding": {
+    "tested": 56,
+    "topic_matches": 51
+  },
+  "general": {
+    "tested": 56,
+    "topic_matches": 54
+  }
+}

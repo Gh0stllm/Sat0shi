@@ -1,0 +1,18 @@
+{
+  "network": "regtest",
+  "txid": "c1549a2a383f702b415b9530ff210e664cd9a9d8ba0d8469f3dba4f9aa521b73",
+  "block": "17144771183957bbdca05b848d1c8090bd58e504525feb5def028fb09673a37e",
+  "zip_bytes": 88895,
+  "sha256": "0d2f55f21da7d38c6897b162c77d1371d51961344b62f8faf732d801d360e978",
+  "funding_vbytes": 129,
+  "reveal_vbytes": 22488,
+  "fee_sats_at_one": 22617,
+  "cpu_reconstructed": [
+    "reps.json",
+    "router.json",
+    "rows.bin",
+    "weights.bin"
+  ],
+  "router_representatives": 524288,
+  "vocabulary_replays": 392
+}

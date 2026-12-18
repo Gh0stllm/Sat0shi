@@ -1,7 +1,7 @@
 """Static dictionary for Tapscript. No spelling, ID or page comes from the caller."""
 from collections import defaultdict
 
-def arrange(mapping, packed):
+def arrange(mapping, packed, extended=False):
     """Use table position as the canonical ID for the first 450 targets."""
     rows=[]
     freq=defaultdict(int)
@@ -14,6 +14,7 @@ def arrange(mapping, packed):
     # and triples. All comparisons recheck the other chunks exactly.
     rows.sort(key=lambda r:(bool(r[0]),-freq[r[1]+r[2]],not r[1],r[1]+r[2]))
     first={};second={};third={};used=set()
+    pages=[second]
     for a,b,c,t in rows:
         k=b+c
         if not a and len(first)<450 and k not in first and t not in used:
@@ -21,6 +22,11 @@ def arrange(mapping, packed):
             used.add(t)
         elif not a and len(second)<300 and k not in second:
             second[k]=(c if b else 0,t)
+        elif extended and not a:
+            # Extra full two-chunk pages for the larger v15 lexicon.
+            if len(pages)==1 or k in pages[-1] or len(pages[-1])>=300:
+                pages.append({})
+            pages[-1][k]=(c if b else 0,t)
         else:
             assert a or not b
             k=-(a+b+c) if a else c
@@ -29,11 +35,12 @@ def arrange(mapping, packed):
     ids={first[k][1]:i+1 for i,k in enumerate(sorted(first))}
     for w in sorted(set(mapping.values())-ids.keys()):
         ids[w]=len(ids)+1
-    t1,t2,t3=map(sorted,(first,second,third))
-    assert sum(map(len,(t1,t2,t3)))==len(mapping)
+    t1,t3=map(sorted,(first,third))
+    assert sum(map(len,(t1,*pages,t3)))==len(mapping)
     return ids,[
         [t1,[first[k][0] for k in t1]],
-        [t2,[second[k][0] for k in t2],[ids[second[k][1]] for k in t2]],
+        *[[keys,[page[k][0] for k in keys],[ids[page[k][1]] for k in keys]]
+          for page in pages for keys in [sorted(page)]],
         [t3,[ids[third[k][2]] for k in t3],[third[k][0] for k in t3 if k<0],
          [third[k][1] for k in t3 if k<0]]]
 
@@ -68,7 +75,7 @@ def emit_lookup(tables,N,op,num,pick,drop):
         _table(cols,op,num,pick)
         for i in range(N):
             base=size+N+3*i
-            if serial==2:
+            if serial==len(tables)-1:
                 pick(base+2);op(0x73,0x92,0x63)
                 pick(base+2);op(0x93);pick(base+1);op(0x93,0x8f,0x67)
                 pick(base);op(0x68)
@@ -86,7 +93,7 @@ def emit_lookup(tables,N,op,num,pick,drop):
                 left-=step
             # [query,pointer] -> [pointer,exact primary match].
             op(0x7d,0x8c,0x79,0x87)
-            if serial<2:
+            if serial<len(tables)-1:
                 pick(base+4);op(0x91,0x9a)
                 pick(base+3);op(0x92,0x63);pick(base+2);op(0x67,0,0x68)
                 pick(2);shift(n);op(0x79,0x87,0x9a)
@@ -99,7 +106,7 @@ def emit_lookup(tables,N,op,num,pick,drop):
                 op(0x67);pick(base+2);op(0x91,0x68,0x67,0,0x68)
             op(0x63)
             if serial==0:shift(-2)
-            else:shift((2*n if serial==1 else n)-3);op(0x79)
+            else:shift((2*n if serial<len(tables)-1 else n)-3);op(0x79)
             op(0x67,0x75);pick(size+i);op(0x68,0x6b)
         drop(size+N)
         if serial==len(tables)-1:drop(3*N)

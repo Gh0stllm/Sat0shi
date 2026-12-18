@@ -1,0 +1,99 @@
+author|who made bitcoin|bitcoin inventor name|person behind bitcoin|who started bitcoin|bitcoin founder guy|creator of bitcoin
+identity|creator real name|fake name founder|inventor alias|is satoshi real|founder hidden identity|made up name
+paperdate|when paper published|original document date|bitcoin idea announced when|first writeup day|whitepaper came out|halloween 2008 paper
+venue|where first announced|email list posting|crypto email group|where paper shared|first posted where|announcement mailing place
+genesis|very first block|block number zero|chain start date|first block mined when|earliest block ever|january 2009 first block
+headline|newspaper text first block|hidden message block zero|times bank bailout quote|chancellor bailout message|news quote in chain|first block secret note
+release|first software out when|program launch date|first version released|initial download announced|earliest bitcoin app date|software debut 2009
+finney|first person receiving coins|who got first payment|first transfer recipient|satoshi sent coins who|earliest receiver|hal first transaction
+amount|how much first transfer|first payment size|coins sent to hal|test send how many|first transaction number coins|ten coins test
+supply|max coins ever|total bitcoin limit|how many will exist|coin cap number|can more be made|finite amount coins
+unit|smallest piece bitcoin|tiny bitcoin fraction|sats per coin|how divisible bitcoin|bitcoin cents equivalent|smallest amount sendable
+interval|time between blocks|how often new block|block wait minutes|block speed average|how frequent blocks|minutes per block
+halving|reward cut half|miner payout drops|every four years cut|new coins get fewer|reward shrink schedule|payout halves when
+pow|how mining works|miners guessing numbers|computers solving puzzle|why mining uses energy|finding valid block|mining difficulty goal
+purpose|bitcoin meant for|why bitcoin made|pay without bank|direct online money|person to person cash|no middleman payments
+double|spend same coin twice|copy digital money|pay two people same|reuse spent coins|cheat spending twice|duplicate payment fraud
+forum|new message board opened|forum welcome post|discussion site launch date|satoshi greets forum users|community board start|november 2009 forum
+v03|version 0.3 date|july 2010 release|third version announced|0.3 update when|2010 summer update|later release announcement
+research|second announcement list|p2p group post|february 2009 announcement|told researchers about software|peer research list|other mailing list post
+os|which computers ran first|first version windows|worked on which system|early pc support|mac linux support early|first platform supported
+lang|programming language used|code written in what|original source language|how was it coded|c plus plus code|first client code type
+mac|who made apple version|mac version credit|laszlo apple build|macbook version helper|osx port thanks|who ported to mac
+reward|first block payout|coins per block originally|initial miner reward|early mining earnings|starting block prize|fifty coins block
+location|old forum host|earlier forum where|previous message board site|forum before new one|original discussion hosted|sourceforge board
+unknown|not in sources|no info available|cant answer that|unrelated question|outside training data|no record found
+lastpost|satoshi final forum message|last time satoshi posted|satoshi stopped posting date|december 2010 last message|creator final public words|when satoshi went quiet
+farewell|satoshi moved on|satoshi goodbye email|left for other projects|last email mike hearn|creator quit april 2011|why satoshi left
+gavin|who took over code|satoshi successor developer|gavin andresen in charge|handed over the project|new lead after satoshi|who ran code next
+pizza|10000 btc pizza|first real purchase|laszlo two pizzas|bought food with bitcoin|pizza day may 2010|most expensive pizza ever
+logo|bitcoin icon design|who made the symbol|satoshi new coin picture|orange b logo origin|february 2010 icon|bitcoin emblem artwork
+lost|lost my key|coins gone forever|forgot wallet password backup|can lost coins return|no key no access|locked out permanently
+banks|why not trust banks|problem with normal money|satoshi against banks|middleman trust issue|money without bank trust|regular currency needs trust
+hashcash|adam back invention|idea before bitcoin mining|proof of work inspiration|anti spam stamp system|where mining idea came|earlier work puzzle scheme
+title|whitepaper name|bitcoin paper heading|peer to peer electronic cash|what satoshi called paper|original document title|full name of paper
+translations|early language versions|german dutch italian|version 0.3 languages|bitcoin in other languages|first translated release|non english software support
+genhash|first block id|genesis block hash|000000000019d6 code|very first block fingerprint|block zero long number|starting block identifier
+chain|public record of payments|shared ledger everyone sees|list of all transactions|ordered history of transfers|bitcoin giant logbook|where payments get recorded
+block|bundle of transactions|batch of payments|page in the ledger|group linked to previous|what a block holds|transactions packed together
+header|top part of block|80 byte summary|six fields block info|block label data|previous hash stored where|small block summary section
+height|block number|how many blocks before|position in the chain|count of blocks so far|block distance from start|which number block
+merkle|tree of transaction hashes|hashes combined in pairs|single root fingerprint|summarize all transactions|pairing hashes to one|transaction hash pyramid
+node|computer checking rules|run own bitcoin software|verifies blocks itself|full copy validator|independent rule checker|my own bitcoin server
+control|who owns bitcoin|who runs bitcoin|is there a boss|company behind bitcoin|nobody in charge|can someone shut it
+p2p|computers talk directly|no central server|direct user to user|network without middleman|machines connect each other|person to person network
+port|8333 number|which port to open|bitcoin firewall setting|network connection number|router forwarding for node|default tcp port
+spv|light wallet checking|verify without full chain|phone wallet proof|simplified payment check|lightweight client verification|confirm payment headers only
+mining|how new blocks made|computers solving puzzles|who confirms transactions|earning coins with hardware|miners building blocks|guessing work for reward
+hash|double sha256|scrambling block twice|block digital fingerprint|math function miners use|sha 256 two times|turn header into code
+nonce|number miners change|guess counter in block|32 bit try number|random value for mining|changing number each attempt|miners tweak this field
+difficulty|how hard mining is|puzzle hardness level|harder to find block|mining gets tougher|target adjustment setting|why mining takes longer
+hashrate|mining speed number|guesses per second|how fast miners guess|network computing power|total mining power|miner tries each second
+pool|miners teaming up|join group mining|share mining payouts|mine together split|combined miner effort|group mining earnings
+asic|special mining chip|mining only machine|purpose built miner|dedicated bitcoin hardware|chip made for mining|why not gpu
+rewards|miner earnings per block|new coins plus fees|what miners get paid|block payout total|miner income sources|prize for finding block
+end|last new bitcoin|after all coins mined|year 2140 mining|no more new coins|miners paid only fees|when issuance stops
+coinbase|first transaction in block|miner pays itself|new coins creation transaction|block reward transaction|payment with no sender|where new coins appear
+mature|wait 100 blocks|newly mined coins locked|spend mined coins when|miner reward waiting period|fresh coins not spendable|mined coins unlock delay
+chainwork|which chain wins|most work chain|nodes pick which version|heaviest chain rule|longest chain real one|choosing between two chains
+reorg|blocks got replaced|chain switched branches|recent blocks undone|confirmed block disappeared|history rewritten recent|orphaned block swap
+attack|majority miner takeover|control most mining power|51 percent danger|miners blocking payments|someone owns half network|double spend by miners
+transaction|how payment is built|sending coins structure|moving bitcoin between addresses|what a payment contains|old coins into new|parts of a transfer
+utxo|unspent coins chunks|coins waiting to spend|pieces of my balance|leftover spendable outputs|received coins not used|balance made of pieces
+inout|where coins come from|source and destination parts|payment points to earlier|who can spend next|sending side receiving side|lock on new coins
+change|leftover money comes back|extra sent back to me|why new address appeared|remainder returned to sender|spent more than amount|rest of my coin
+fee|how cost is calculated|difference goes to miner|missing amount after sending|inputs minus outputs|what miner keeps|sending cost worked out
+vsize|transaction size for fees|virtual bytes meaning|vbytes vs bytes|weight divided by four|size used for pricing|sat per vbyte size
+capacity|how much fits block|block size limit|max block weight|four million weight units|room in a block|block full limit
+mempool|waiting room for payments|unconfirmed transactions list|where pending payments sit|queue before block|node holding area|backlog of payments
+confirm|payment included in block|first confirmation meaning|when payment counts|zero to one confirmation|transaction got mined|how payment becomes final
+pending|payment stuck unconfirmed|why taking so long|fee too low stuck|network busy delay|transaction not going through|waiting hours no confirmation
+rbf|bump fee stuck payment|replace with higher fee|resend paying more|speed up my transaction|swap pending for new|increase fee after sending
+cpfp|new payment pulls old|receiver speeds up payment|spend unconfirmed to boost|second transaction pays extra|help stuck parent confirm|high fee follow up
+txid|transaction id number|payment tracking code|long string to lookup|hash of my payment|receipt number for transfer|find payment on explorer
+dust|tiny amount not worth|too small to spend|fee bigger than coins|worthless small leftovers|minuscule balance stuck|pennies cost more send
+reverse|cancel sent payment|get money back|undo bitcoin transfer|no refund option|sent to wrong address|chargeback like credit card
+wallet|app to hold bitcoin|where coins are kept|program to send btc|store my bitcoin|bitcoin account app|tool that signs payments
+address|where to send bitcoin|receive code string|payment destination letters|my btc receiving number|share to get paid|long code for deposits
+private|secret spending code|password that moves coins|never share this key|hidden number unlocks funds|secret proves ownership|code thieves want
+public|shareable key half|others verify my signing|non secret key|key safe to show|checks my signature|paired open key
+signature|proof i approved payment|math stamp on transaction|authorize spend proof|proves owner agreed|signing a transaction|approval nobody can fake
+seed|12 word phrase|24 recovery words|words to restore wallet|written word list|master words lost phone|secret word sequence
+cold|offline coin storage|keys off internet|hardware device safe|online wallet risk|air gapped savings|internet connected wallet danger
+backup|lost phone recover coins|copy of wallet|restore after device breaks|save keys elsewhere|spare copy funds|recover wallet new device
+multi|two of three keys|several people must approve|shared wallet approvals|multiple signers needed|joint account bitcoin|more than one key
+hd|one seed many addresses|new address every time|keys from single master|tree of keys|derivation path meaning|all addresses one backup
+custody|not your keys|holding own coins|exchange holds my bitcoin|control my own funds|be your own bank|withdraw from exchange safety
+privacy|is bitcoin anonymous|can people see balance|transactions traceable|who sees my payments|public ledger tracking|hide my identity
+coinjoin|mixing coins with others|group transaction hide trail|blend payments together|break tracking link|shared transaction for anonymity|pool inputs with strangers
+lightning|instant cheap bitcoin payments|fast small payments|pay without waiting blocks|second layer payments|off chain sending|tiny fees coffee payment
+channel|lock funds to pay fast|open link with peer|two party balance tab|closing payment link|inbound capacity problem|deposit for instant payments
+htlc|payment with secret and deadline|refund if time expires|conditional routed payment|reveal code to claim|time limited locked payment|hash lock timeout
+segwit|signatures moved out|bc1 address cheaper fees|transaction id changing fix|separate signature data|witness discount|malleability upgrade
+taproot|bc1p address upgrade|hide spending conditions|only reveal used branch|complex spend looks normal|2021 bitcoin upgrade|key or script path
+schnorr|new signature type|64 byte signatures|smaller simpler signing math|combine signatures into one|replacement for ecdsa|taproot signing scheme
+script|bitcoin programming language|rules for spending coins|locking conditions code|stack based commands|opcodes in transaction|simple smart contract bitcoin
+inscription|pictures on bitcoin|nft on bitcoin|ordinals image data|store files in transaction|art embedded on chain|data stuffed in witness
+hardfork|rule change splits chain|upgrade old nodes reject|backward compatible upgrade|chain split new coin|stricter versus looser rules|must everyone update
+bip|bitcoin upgrade proposal|how changes get suggested|numbered design document|proposal standard number|who proposes bitcoin changes|improvement document process
+regtest|private test blockchain|make blocks instantly|local developer chain|fake coins for testing|test without real money|generate blocks on command

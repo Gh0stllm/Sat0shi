@@ -70,6 +70,8 @@ SAT0SHI has a bounded vocabulary. It can reproduce training text and misundersta
 
 ## Explore the repository
 
+**[SAT0SHI v15 research build](v15/README.md)** · Prompt-bound Bitcoin Script, 392 regtest question pairs under 100 KB each and a reproducible training archive. [Compare the answers and limitations](v15/README.md#scaling-and-accuracy).
+
 **[SAT0SHI v14 research build](v14/README.md)** · 32,768 routed classifiers share a Bitcoin-specific word decoder. [Read the regtest results](v14/evidence/summary.json) for the one-bit weight counts, size measurements and quality comparison.
 
 **[SAT0SHI v13 research build](v13/README.md)** · 1,024 trained experts, 1,215 Bitcoin Core regtest spends and a [comparison with v12](v13/evidence/comparison.jsonl). The mainnet reader still uses v12.

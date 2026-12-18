@@ -1,0 +1,194 @@
+{
+  "blocks": [
+    [
+      101,
+      "21f2cfc552e196fe9fc3dbd9512d34d6300c187058e8803c98cd64e6aa8f9c51",
+      38
+    ],
+    [
+      102,
+      "641564d981194afb94f1cf50215acefb9ce9d83416277fc18ffbd75750fcb972",
+      38
+    ],
+    [
+      103,
+      "3590fdaf3c45f930209c95b472a1dedf69f477298971f882ca8728bbd63e91b1",
+      38
+    ],
+    [
+      104,
+      "7c42b7b0a9a050b313d97d159433d297f61b53d73dda4a2b76dd67d78abdf3d8",
+      38
+    ],
+    [
+      105,
+      "4394aa913aa894a0e72eec8b626da81594bf43a09ae4b42ecad35596c1d3ccc7",
+      38
+    ],
+    [
+      106,
+      "77a4679f891a5d7f27f9d1550cafc074af8a9a85727a8a72d1bf9960c1e0b18f",
+      38
+    ],
+    [
+      107,
+      "4e897e0874e5e9458d8cef95e4b1fcb81de462b9b707463eb4c1a74fd43e763b",
+      38
+    ],
+    [
+      108,
+      "2b5ac6361851a6bda7f81073891be9a784f28790dd73850257e587870db6f528",
+      38
+    ],
+    [
+      109,
+      "5288851c17693224b4fcdf630be2fc4bdc5e5107ed5c7928eddfc0c9cc8a5240",
+      38
+    ],
+    [
+      110,
+      "069165cd5597659fb1631f75b75c5777df5a01ffc3d0680d051be908d5252797",
+      38
+    ],
+    [
+      111,
+      "1f76e0c1ca1418c7fb20931ee68cf2301879190e95665390b141a044d17a6dc3",
+      12
+    ]
+  ],
+  "core": "/Satoshi:29.0.0/",
+  "model": "f44519143dfc8f7f532beb4d9e042d9ed2d25e83a59456e5907b7af8fcd26311",
+  "network": "regtest",
+  "pub": "8a42fafeaf550c5b4a7abf21304be242e6b5d632457d4e7aac897460b8f98e29",
+  "rejected": {
+    "15 words": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)",
+    "16 letters": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)",
+    "97 bytes": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)",
+    "control": "mandatory-script-verify-flag-failed (unknown error)",
+    "empty": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)",
+    "extra scratch": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "injected answer": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "literal substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "model substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "same route case change": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "wrong route": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)"
+  },
+  "responders": 0,
+  "seconds": 16.28,
+  "verified_nodes": 2,
+  "training": {
+    "heads": 524288,
+    "distinct": 524288,
+    "binary_weights": 2076180480,
+    "training_vectors": 1534058,
+    "gpu_cpu_equal": true,
+    "hashes": {
+      "router.json": "421787c974be8584d390c597872d0bd7ca940ddf5578f5b4c4388d3fbf3ab316",
+      "weights.bin": "15bb377e884539827c4af1ebafbd902496d45e00bd55ff4f6de7eff574125184",
+      "rows.bin": "a87062444f243d9d32d9d777666dc73fc01d0be666bfd6832ac1e1e3804d47d7",
+      "reps.json": "eb729cb525f9e20c90e785aba13653a5400db9ae6c194d4f0c9746119aef2aef"
+    }
+  },
+  "quality": {
+    "development": {
+      "all": {
+        "n": 46,
+        "changed_by_bank": 1,
+        "topic14": 36,
+        "topic15": 44,
+        "without_bank": 43
+      },
+      "unseen": {
+        "n": 44,
+        "changed_by_bank": 1,
+        "topic14": 34,
+        "topic15": 42,
+        "without_bank": 41
+      }
+    },
+    "legacy": {
+      "all": {
+        "n": 99,
+        "changed_by_bank": 3,
+        "topic14": 67,
+        "topic15": 89,
+        "without_bank": 87
+      },
+      "unseen": {
+        "n": 98,
+        "changed_by_bank": 3,
+        "topic14": 67,
+        "topic15": 88,
+        "without_bank": 86
+      }
+    },
+    "alternate": {
+      "all": {
+        "n": 99,
+        "changed_by_bank": 6,
+        "topic14": 60,
+        "topic15": 83,
+        "without_bank": 85
+      },
+      "unseen": {
+        "n": 98,
+        "changed_by_bank": 6,
+        "topic14": 59,
+        "topic15": 82,
+        "without_bank": 84
+      }
+    },
+    "fresh": {
+      "all": {
+        "n": 99,
+        "changed_by_bank": 5,
+        "topic14": 69,
+        "topic15": 83,
+        "without_bank": 84
+      },
+      "unseen": {
+        "n": 89,
+        "changed_by_bank": 5,
+        "topic14": 60,
+        "topic15": 73,
+        "without_bank": 74
+      }
+    }
+  },
+  "repeat_questions": [
+    "How many coins did Satoshi send Hal Finney as a test?",
+    "What could someone holding most of the hash power do?",
+    "What do the letters SPV stand for in Bitcoin?"
+  ],
+  "signed_pairs": 392,
+  "active_signs": 3960,
+  "upper_bound": 98155,
+  "bound": {
+    "shared": 82229,
+    "projection": 2830,
+    "guard": 1013,
+    "dot_products": 11385,
+    "auth_scratch": 40,
+    "literals": 192,
+    "pin_drop": 34,
+    "wire": 432
+  },
+  "min_median_max": {
+    "bytes": [
+      91852,
+      93400.0,
+      95156
+    ],
+    "vbytes": [
+      23105,
+      23492.0,
+      23931
+    ],
+    "script": [
+      91420,
+      92968.0,
+      94724
+    ]
+  },
+  "direct_checks": 392
+}

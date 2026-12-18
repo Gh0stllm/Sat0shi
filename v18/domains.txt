@@ -1,0 +1,112 @@
+coding|python list|How does a Python list store items?
+coding|python tuple|Can I change a Python tuple after creation?
+coding|python dictionary,python dict|How does a Python dictionary map keys to values?
+coding|python append|How do I append an item to a Python list?
+coding|python set|What makes a Python set useful for removing duplicates?
+coding|python len|What does len return for a Python list?
+coding|python range|What sequence does Python range produce?
+coding|python enumerate|What does enumerate yield in a Python loop?
+coding|python zip|How does zip combine Python lists?
+coding|python lambda|What does lambda mean in Python?
+coding|python yield|What does yield do in a Python generator?
+coding|python None|What does None mean in Python?
+coding|python exception|How do I handle an exception in Python?
+coding|python import|Why use import in Python?
+coding|python slice,python slicing|What does slicing a Python list do?
+coding|python function|How do you define a Python function?
+coding|python reverse|How can I reverse a Python list in place?
+coding|python sort|How can I sort a Python list in place?
+coding|python print|How can I print hello in Python?
+coding|python comment|How do I write a comment in Python?
+coding|recursion,recursive function|How does recursion work in programming?
+coding|binary search|How does binary search work?
+coding|linked list|How does a linked list store data?
+coding|hash table|What is a hash table in programming?
+coding|stack structure,lifo|How does a stack data structure work?
+coding|queue structure,fifo|How does a queue data structure work?
+coding|big o|What does Big O notation measure?
+coding|unit test|What does a unit test check?
+coding|compiler|What does a compiler do?
+coding|debugging|What is debugging in programming?
+coding|sql select|What does SELECT do in SQL?
+coding|sql join|What is a SQL join used for?
+coding|sql primary|What does a primary key do in SQL?
+coding|sql where|How does WHERE filter rows in SQL?
+coding|sql count|What does COUNT star return in SQL?
+coding|sql index|Why use an index in SQL?
+coding|database transaction|What is a database transaction?
+coding|git commit|What does Git commit do?
+coding|git branch|What is a Git branch?
+coding|git merge|What does Git merge do?
+coding|git clone|What does Git clone do?
+coding|git status|What does Git status show?
+coding|javascript const|What does const mean in JavaScript?
+coding|javascript promise|What is a JavaScript promise?
+coding|javascript typeof|What does typeof return in JavaScript?
+coding|javascript map|What does the JavaScript array map method do?
+coding|html|What is HTML used for?
+coding|css|What does CSS do on websites?
+coding|json|What is JSON used for?
+coding|api|What does an API allow programs to do?
+coding|http get|What does an HTTP GET request do?
+coding|http post|What does an HTTP POST request do?
+coding|http 404|What does HTTP status 404 mean?
+coding|dns|What is the purpose of DNS?
+coding|unicode|What is Unicode used for?
+coding|garbage collection|What does garbage collection do in programming?
+general|photosynthesis|How do plants use photosynthesis?
+general|gravity|What does gravity do?
+general|evaporation|What happens during evaporation?
+general|condensation|What happens during condensation?
+general|rainbow|How does a rainbow form?
+general|earth seasons|Why does Earth have seasons?
+general|sky blue|Why does the sky look blue?
+general|sun energy|How does the Sun produce energy?
+general|sun closest,sun nearest|Which planet is closest to the Sun?
+general|largest planet,biggest planet|Which is the largest planet in our solar system?
+general|red planet|Which planet is called the red planet?
+general|moon phases,moon shape|What causes the phases of the Moon?
+general|solar eclipse|What happens during a solar eclipse?
+general|lunar eclipse|What happens during a lunar eclipse?
+general|speed light|What is the speed of light in a vacuum?
+general|light year|What does a light year measure?
+general|sound vacuum|Can sound travel through a vacuum?
+general|atom|What is an atom made of?
+general|electron charge|What electric charge does an electron carry?
+general|water formula|What is the chemical formula of water?
+general|water boil,water boiling|At what Celsius temperature does water boil at sea level?
+general|water freezes,water freeze,water freezing|At what Celsius temperature does pure water freeze?
+general|oxygen symbol|What is the chemical symbol for oxygen?
+general|gold symbol|What is the chemical symbol for gold?
+general|largest ocean,biggest ocean|What is the largest ocean on Earth?
+general|tallest mountain,highest mountain|What is the highest mountain above sea level?
+general|largest continent,continent greatest area|Which continent has the largest area?
+general|largest desert|What is the largest desert on Earth including polar deserts?
+general|india capital|What is the capital of India?
+general|japan capital|What is the capital of Japan?
+general|france capital|What is the capital of France?
+general|australia capital|What is the capital of Australia?
+general|canada capital|What is the capital of Canada?
+general|brazil capital|What is the capital of Brazil?
+general|egypt capital|What is the capital of Egypt?
+general|italy capital|What is the capital of Italy?
+general|kerala capital|What is the capital of Kerala?
+general|mona lisa|Who painted the Mona Lisa?
+general|hamlet|Who wrote Hamlet?
+general|relativity|Who developed the theory of relativity?
+general|first moon|Who was the first person to walk on the Moon?
+general|prime number|What makes a number prime?
+general|pi circle|What does pi represent in a circle?
+general|area circle|What is the formula for the area of a circle?
+general|area triangle|How do you calculate the area of a triangle?
+general|pythagorean|What does the Pythagorean theorem say?
+general|median math,median number|How do you find the median of a list of numbers?
+general|average numbers,arithmetic mean|How do you find the arithmetic mean of numbers?
+general|kilometer meters,kilometre metres|How many meters are in a kilometer?
+general|hours day|How many hours are in a standard day?
+general|leap year|How many days are in a leap year?
+general|century years|How many years make a century?
+general|octagon|How many sides does an octagon have?
+general|hexagon|How many sides does a hexagon have?
+general|tides|What causes ocean tides?
+general|volcano|What is a volcano?

@@ -1,0 +1,112 @@
+0|In what way does a Python list hold its items?|How are items kept inside a Python list?
+1|Is it possible to modify a Python tuple once created?|Can a Python tuple be altered after I make it?
+2|How are keys linked to values in a Python dictionary?|How does a Python dictionary connect keys with their values?
+3|What is the way to append an item to a Python list?|How can I add an item to the end of a Python list?
+4|Why is a Python set handy for removing duplicates?|Why is a Python set good at getting rid of duplicates?
+5|What value does len give back for a Python list?|What do I get when calling len on a Python list?
+6|Which sequence does Python range generate?|What sequence of numbers comes out of Python range?
+7|What does enumerate produce inside a Python loop?|What do I get from enumerate in a Python loop?
+8|In what way does zip join Python lists together?|How do Python lists get paired up by zip?
+9|What is the meaning of lambda in Python?|What is lambda in Python all about?
+10|What is the role of yield in a Python generator?|What happens when a Python generator uses yield?
+11|What is the meaning of None in Python?|What does None stand for in Python?
+12|What is the way to handle an exception in Python?|How can I deal with an exception in Python?
+13|What is the reason to use import in Python?|What is the point of import in Python?
+14|What happens when you slice a Python list?|What do I get from slicing a Python list?
+15|What is the way to define a Python function?|How do I create my own Python function?
+16|What is the way to reverse a Python list in place?|How do I flip a Python list in place?
+17|What is the way to sort a Python list in place?|How do I put a Python list in order in place?
+18|What is the way to print hello in Python?|How do I show hello on screen in Python?
+19|What is the way to write a comment in Python?|How can I add a comment to Python code?
+20|In what way does recursion operate in programming?|What is going on when recursion runs in programming?
+21|In what way does binary search operate?|What steps does binary search follow to find something?
+22|In what way does a linked list hold data?|How is data kept inside a linked list?
+23|What does hash table mean in programming?|Can you explain what a hash table is in programming?
+24|In what way does a stack data structure operate?|What is going on inside a stack data structure?
+25|In what way does a queue data structure operate?|What is going on inside a queue data structure?
+26|What is measured by Big O notation?|What is Big O notation used to describe?
+27|What is checked by a unit test?|What is a unit test meant to verify?
+28|What is the job of a compiler?|What happens to your code when a compiler runs?
+29|What does debugging mean in programming?|In programming, what are you doing when you debug?
+30|What is the SELECT statement for in SQL?|In SQL, what do you get by using SELECT?
+31|What is the purpose of a SQL join?|Why would you put a join in a SQL query?
+32|What is the role of a primary key in SQL?|In SQL, what is a primary key there for?
+33|How does the WHERE clause filter rows in SQL?|In SQL, how does WHERE pick which rows to keep?
+34|What value does COUNT star return in SQL?|In SQL, what number do you get from COUNT star?
+35|What is the reason to use an index in SQL?|In SQL, how come people add an index?
+36|What does database transaction mean?|How would you explain a transaction in a database?
+37|What is the effect of a Git commit?|What happens when you run commit in Git?
+38|What does branch mean in Git?|In Git, how would you explain a branch?
+39|What is the effect of Git merge?|What happens when you run merge in Git?
+40|What is the effect of Git clone?|What happens when you run clone in Git?
+41|What information does Git status show?|What do you see when you run status in Git?
+42|What is the meaning of const in JavaScript?|In JavaScript, what are you saying by writing const?
+43|What does promise mean in JavaScript?|In JavaScript, how would you explain a promise?
+44|What value does typeof return in JavaScript?|In JavaScript, what do you get back from typeof?
+45|What is the JavaScript array map method for?|In JavaScript, what happens when you call map on an array?
+46|What is the purpose of HTML?|What do people use HTML for?
+47|What is the role of CSS on websites?|How does CSS change a website?
+48|What is the purpose of JSON?|What do people use JSON for?
+49|What does an API let programs do?|What can programs do thanks to an API?
+50|What is the function of an HTTP GET request?|What happens when you send a GET request over HTTP?
+51|What is the function of an HTTP POST request?|What happens when you send a POST request over HTTP?
+52|What is the meaning of HTTP status 404?|What is HTTP telling you with a 404 status?
+53|What is DNS for?|Why does the internet need DNS?
+54|What is the purpose of Unicode?|What do computers use Unicode for?
+55|What is the role of garbage collection in programming?|In programming, what is garbage collection actually doing?
+56|In what way do plants make use of photosynthesis?|What do plants do with photosynthesis?
+57|What effect does gravity have on objects?|What is gravity's job?
+58|What takes place in the process of evaporation?|What goes on when something evaporates?
+59|What takes place in the process of condensation?|What goes on when something condenses?
+60|What process causes a rainbow to appear?|How is a rainbow made?
+61|What causes seasons to occur on Earth?|How come Earth gets seasons?
+62|What makes the sky appear blue?|How come the sky is blue?
+63|By what process does the Sun generate energy?|How does the Sun make its energy?
+64|What planet orbits nearest to the Sun?|Which planet sits closest to the Sun?
+65|What planet is the biggest in our solar system?|What's the biggest planet in our solar system?
+66|What planet is known as the red planet?|Which planet do people call the red planet?
+67|Why does the Moon go through phases?|What makes the Moon's phases happen?
+68|What occurs in the course of a solar eclipse?|What goes on in a solar eclipse?
+69|What occurs in the course of a lunar eclipse?|What goes on in a lunar eclipse?
+70|How fast does light travel in a vacuum?|How fast is light in a vacuum?
+71|What quantity is measured by a light year?|What is a light year a measure of?
+72|Is sound able to move through a vacuum?|Does sound get through a vacuum?
+73|What are the components of an atom?|What's inside an atom?
+74|What kind of electric charge does an electron have?|What electric charge is on an electron?
+75|What chemical formula represents water?|What's the chemical formula for water?
+76|What is water's boiling point in Celsius at sea level?|How hot in Celsius does water boil at sea level?
+77|What is the freezing point of pure water in Celsius?|How cold in Celsius does pure water freeze?
+78|What chemical symbol represents oxygen?|What's the chemical symbol for oxygen?
+79|What chemical symbol represents gold?|What's the chemical symbol for gold?
+80|Which ocean is the biggest on Earth?|What's the biggest ocean on Earth?
+81|Which mountain rises highest above sea level?|What's the tallest mountain above sea level?
+82|What continent covers the greatest area?|Which continent is biggest by area?
+83|Which desert is Earth's biggest when polar deserts are included?|What's the biggest desert on Earth, counting polar deserts?
+84|Which city serves as the capital of India?|What city is India's capital?
+85|Which city serves as the capital of Japan?|What city is Japan's capital?
+86|Which city serves as the capital of France?|What city is France's capital?
+87|Which city serves as the capital of Australia?|What city is Australia's capital?
+88|Which city serves as the capital of Canada?|What city is Canada's capital?
+89|Which city serves as the capital of Brazil?|What city is Brazil's capital?
+90|Which city serves as the capital of Egypt?|What city is Egypt's capital?
+91|Which city serves as the capital of Italy?|What city is Italy's capital?
+92|Which city serves as the capital of Kerala?|What city is Kerala's capital?
+93|Which artist created the Mona Lisa painting?|Who was the painter behind the Mona Lisa?
+94|Which author wrote the play Hamlet?|Who is the writer behind Hamlet?
+95|Which scientist came up with the theory of relativity?|Who gave us the theory of relativity?
+96|Which person first walked on the Moon?|Who was the first to set foot on the Moon?
+97|What property makes a number a prime number?|How can you tell a number is prime?
+98|What does pi stand for in relation to a circle?|What does pi tell you about a circle?
+99|Which formula gives the area of a circle?|How do you work out the area of a circle?
+100|What is the method for computing the area of a triangle?|How do you work out a triangle's area?
+101|What does the Pythagorean theorem state?|What is the Pythagorean theorem telling us?
+102|How is the median of a list of numbers found?|How do you get the median from a list of numbers?
+103|How is the arithmetic mean of numbers calculated?|How do you work out the arithmetic mean of some numbers?
+104|How many meters make up one kilometer?|A kilometer is how many meters?
+105|How many hours does a standard day contain?|A standard day has how many hours?
+106|How many days does a leap year contain?|A leap year has how many days?
+107|How many years are in a century?|A century lasts how many years?
+108|How many sides are there on an octagon?|An octagon has how many sides?
+109|How many sides are there on a hexagon?|A hexagon has how many sides?
+110|What is the cause of ocean tides?|Why do ocean tides happen?
+111|What is the definition of a volcano?|What exactly is a volcano?

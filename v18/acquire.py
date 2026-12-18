@@ -14,6 +14,7 @@ def verify(path,item):
     return h.hexdigest()==item['sha256']
 
 def fetch(item):
+    ROOT.mkdir(parents=True,exist_ok=True)
     path=ROOT/(item['name']+'.parquet')
     if not verify(path,item):
         url='https://huggingface.co/datasets/{dataset}/resolve/{revision}/{path}'.format(**item)

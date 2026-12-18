@@ -70,6 +70,8 @@ SAT0SHI has a bounded vocabulary. It can reproduce training text and misundersta
 
 ## Explore the repository
 
+**[SAT0SHI v13 research build](v13/README.md)** · 1,024 trained experts, 1,215 Bitcoin Core regtest spends and a [comparison with v12](v13/evidence/comparison.jsonl). The mainnet reader still uses v12.
+
 | Path | Start here |
 | --- | --- |
 | [bitcoin/](bitcoin/) | Confirmed witness, receipt, [inclusion proof](bitcoin/inclusion.json) and offline checks |

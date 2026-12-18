@@ -23,7 +23,7 @@ def lexicon(program):
         part,pos=take(program,pos);data.extend(part)
     return json.loads(zlib.decompress(data))
 
-def build(assert_tokens=None,force=None,stats=None,probe=False):
+def build(assert_tokens=None,force=None,stats=None,probe=False,slots=None):
     m=read()
     check(H((ROOT/'model.json').read_bytes()).hex()=='5ae5906dfb5d4aa028762415e8a113ff4af8ae81574f0d5d67f3970ea3afe7ad','changed encoder')
     decoder=fit()
@@ -40,7 +40,12 @@ def build(assert_tokens=None,force=None,stats=None,probe=False):
     count,depths=emit_features(m,read('english.json'),ids,N,op,num,pick,drop)
     mark('features')
     raw={w:count-len(ids)+ids[w]-1 for w in ids}
-    pos=emit_scores(m,count,depths,op,num,pick,lambda _:None,raw)
+    # Optional byte offsets for v13. Recording them leaves v12 byte-identical.
+    def record(j, above, offsets):
+        slots.append((len(code), j, above, tuple(offsets)))
+    if slots is not None:
+        record(-1, 0, depths)
+    pos=emit_scores(m,count,depths,op,num,pick,lambda _:None,raw,record if slots is not None else None)
     raw.update(zip(m['vocab'],pos))
     op(0x6c,0x6c,0x75,0x6c,0x64,0x75);num(names.index('unknown'));op(0x68)
     op(0x6c,0x63,0x75);num(names.index('intro'));op(0x68)

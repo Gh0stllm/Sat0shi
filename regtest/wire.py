@@ -29,14 +29,16 @@ P=2**256-2**32-977
 G=(0x79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798,
    0x483ada7726a3c4655da4fbfc0e1108a8fd17b448a68554199c47d08ffb10d4b8)
 def commit(code):
+    return commit_root(tag('TapLeaf',b'\xc0'+field(code)))
+def commit_root(root):
+    if len(root)!=32:raise ValueError('Taproot Merkle root')
     # BIP341 suggested internal NUMS point. No secret key.
     xbytes=bytes.fromhex('50929b74c1a04954b78b4b6035e97a5e078a5a0f28ec96d547bfee9ace803ac0')
     x=int.from_bytes(xbytes,'big')
     y=pow((x**3+7)%P,(P+1)//4,P)
     assert y*y%P==(x**3+7)%P
     out=(x,P-y if y&1 else y)
-    leaf=tag('TapLeaf',b'\xc0'+field(code))
-    tweak=int.from_bytes(tag('TapTweak',xbytes+leaf),'big')
+    tweak=int.from_bytes(tag('TapTweak',xbytes+root),'big')
     assert tweak<0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
     base=G
     while tweak:

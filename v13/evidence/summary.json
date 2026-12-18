@@ -1,0 +1,280 @@
+{
+  "training": {
+    "discarded_ambiguous": 2534,
+    "distinct_residuals": 1024,
+    "experts": 1024,
+    "max_rows": 96,
+    "median_rows": 89.0,
+    "min_rows": 83,
+    "min_updates": 4,
+    "model_sha256": "1cb317a04d031595d9fb97f8e4609b577bd30c242e7f98c7a08bd46c68fb4148",
+    "residual_nonzero": 892166,
+    "router_feature_references": 9375,
+    "router_tests": 1023,
+    "seed_phrases": 489,
+    "seed_sha256": "5d05c495dfaa495acd9d1a3dfed949adc61bad8b2a5d80c61e8442eb99611784",
+    "shared_bias_positions": 100,
+    "shared_classifier_nonzero": 5111,
+    "trained": 1024,
+    "unique_training_vectors": 91602
+  },
+  "regtest": {
+    "answer_inputs": 0,
+    "blocks": [
+      [
+        101,
+        "56ef6262d0699c630a22be4d34c4346978716dc2d70fa56fcdffac5e52a5322a",
+        38
+      ],
+      [
+        102,
+        "0e95ddfadd4528a6aa5745412f80ff7c2f5b45a01ac02ffee516169e7e2929ac",
+        38
+      ],
+      [
+        103,
+        "5bf6934ad4eb212008a869faa384d8fe8facf23529a2bdaa726968a9c3389008",
+        37
+      ],
+      [
+        104,
+        "12f398ac12877a9aaf65ddaa6a8434e73e1272eb2e999706faea174e00dc86f3",
+        37
+      ],
+      [
+        105,
+        "4a5f5f3dff721f36d95569e7787fed261b4045aa55cc23a2f7005464f2df5338",
+        37
+      ],
+      [
+        106,
+        "1aaa9d5734e399ee655393148b165fa741dcc9a56ecc4c5bcaef500218159506",
+        36
+      ],
+      [
+        107,
+        "5f9a83e698276b71fd93b7c236d4c33baff30d2b94533063a1f622cd9752bbb9",
+        37
+      ],
+      [
+        108,
+        "796ae63d4af0ff6f36aa78d010892d06ab3f0ab2c25908bcbee99e2e2c120c1b",
+        38
+      ],
+      [
+        109,
+        "172dd1555dd58ef1ad2a009168878521b7b1f71d4df95ff204521c2f9e348549",
+        37
+      ],
+      [
+        110,
+        "56044f517f4fe8b1c2c57ab14d96685a38b354dc225d4904c816cdedd5006c12",
+        37
+      ],
+      [
+        111,
+        "3ac904016f6f0b813472e1e986c8f3a4094001b81866e8b360aff2aca0afa5f0",
+        37
+      ],
+      [
+        112,
+        "0160539267c290300680654ebbaab91cfb1f9ee232954b3182cfcab223fb78b4",
+        36
+      ],
+      [
+        113,
+        "46eae455f0aae22c4f5dfaa9fd4ec635ee28c26f2652c4eb1fee4217fe86e6b4",
+        36
+      ],
+      [
+        114,
+        "3a64ec9529696987b251b5e12159f777e89e225f97fa41a48ad777c4e16effe6",
+        37
+      ],
+      [
+        115,
+        "52a738ffcc394cf74eeb152dd3754df465a74c4cf197038bbb9cb7f735b23e3e",
+        37
+      ],
+      [
+        116,
+        "278c9f8ade443b78fcd8a91c0be7d6b6e7313472d7daa73b4b04ce73a5c54458",
+        37
+      ],
+      [
+        117,
+        "58a66cfaeeba5c3af2774bd0a19210363ae5f8e8b58e8b3cd8dceee5ca7b7c8f",
+        36
+      ],
+      [
+        118,
+        "2ec8a81f578fc64ff8d3097a5992b9f87f9754364add748df24bdd1659fd9433",
+        37
+      ],
+      [
+        119,
+        "72ea831ae09f5be93adb490e84197fa3a9ac3e5d13d69140ac075ff416c2ec5c",
+        37
+      ],
+      [
+        120,
+        "4283a3056d49e87d76d7fa738c3776b0f10c30bf3687ee55bef237030500081c",
+        37
+      ],
+      [
+        121,
+        "4ac3ebd925f538754e1ffa5c437151888ee24138f5f4ab610feedfb1707b6be3",
+        36
+      ],
+      [
+        122,
+        "0b7b00fc768c6d1940a32d661c9d88b2699e0d9eea9684b3116228817add53ec",
+        37
+      ],
+      [
+        123,
+        "41d61f6da34e21fb7a4f210a2ada57bb9c08649636b067a0cc6dbc2c81173f45",
+        37
+      ],
+      [
+        124,
+        "3a47ea3075de127e82a75343638c2d89aca68ef53fdcbda1d97293d2fefffe8e",
+        35
+      ],
+      [
+        125,
+        "56b30e6a63186caafb9ec99e9d0006b7f57f7552b164c36f46a0a7706adf441e",
+        36
+      ],
+      [
+        126,
+        "6091857b5ee41fee361154145186d98a3e4e12ad881aef090c220ac38e37cc9b",
+        37
+      ],
+      [
+        127,
+        "7eb4052e82b1092c7046452c6c070716b10b326efa932db56321e3abe89a7647",
+        37
+      ],
+      [
+        128,
+        "33150abb94f85858cac7775ebc6531a2087b30a05333ac523abe959b155c8ab0",
+        36
+      ],
+      [
+        129,
+        "2b35daa053c2688130305980a13bfd606ef39b8fd51272301109c8c756c0fa75",
+        38
+      ],
+      [
+        130,
+        "3e14f95bef700a34f1db2cc72c39ce5fad301c27feb7c57032026ed26c7aaa8e",
+        38
+      ],
+      [
+        131,
+        "2227982a36a492967f3efe7a755d01caf6f42bd3a850a6b68581906eab740874",
+        37
+      ],
+      [
+        132,
+        "12fb87c36756b961e3eaf9456aeca04ff8fff373b558b0dd0bc590bf271ffea9",
+        38
+      ],
+      [
+        133,
+        "7aac1b97e32f9bc272705b85919358ddb0f80443213f3c164dedfd599555ec8d",
+        34
+      ]
+    ],
+    "control_bytes": 353,
+    "core": "/Satoshi:29.0.0/",
+    "max_leaf_bytes": 109457,
+    "model_files_bytes": 100592243,
+    "network": "regtest",
+    "nodes_verified": 2,
+    "output_script": "5120e0c5b4d4a64e249309f54f1411d82979a35fd063cfcba0ec2bb4eacc31b98c3a",
+    "public_key": "53e1d27bff2221bc9d1f1dfc9afb9cd425b490ccaa1922d74ed45e286f3e1c85",
+    "rejected": {
+      "bad proof": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+      "empty prompt": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)",
+      "extra answer": "mandatory-script-verify-flag-failed (unknown error)",
+      "incorrect path bit 0": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 1": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 2": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 3": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 4": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 5": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 6": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 7": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 8": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "incorrect path bit 9": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "long word": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)",
+      "scratch injection": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "second scratch": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+      "too many bytes": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)",
+      "too many words": "mandatory-script-verify-flag-failed (Script failed an OP_VERIFY operation)"
+    },
+    "responder_transactions": 0,
+    "root": "af3adc82ae5236f5ced68d252474c3d3e83772a890b1e753cbd002570fc8b9c9",
+    "seconds": 28.96,
+    "trained_bank_size": 1024,
+    "wrong_experts_rejected": 1024
+  },
+  "mined": 1215,
+  "raw_bytes": [
+    90748,
+    98234,
+    110117
+  ],
+  "max_weight": 110528,
+  "calibration_set_46": {
+    "topic12": 36,
+    "unclamped": 34,
+    "calibration_only": 37,
+    "topic13": 36
+  },
+  "final_99": {
+    "topic12": 63,
+    "unclamped": 65,
+    "calibration_only": 64,
+    "topic13": 68
+  },
+  "final_97_unseen_vectors": {
+    "topic12": 61,
+    "unclamped": 63,
+    "calibration_only": 62,
+    "topic13": 66
+  },
+  "different_answers": 9,
+  "automated_grades": {
+    "v12": [
+      62,
+      60
+    ],
+    "v13": [
+      68,
+      66
+    ]
+  },
+  "capacity": {
+    "experts_at_this_density": 37694,
+    "policy_probe": [
+      {
+        "allowed": true,
+        "rejection": null,
+        "terms": 26530,
+        "weight": 399990
+      },
+      {
+        "allowed": false,
+        "rejection": "tx-size",
+        "terms": 26531,
+        "weight": 400002
+      }
+    ],
+    "pooled_nonzero": 94736,
+    "projection_same_mix": 27166720,
+    "terms_needed_per_expert": 976563
+  }
+}

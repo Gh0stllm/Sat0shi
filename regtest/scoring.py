@@ -65,7 +65,7 @@ def _promotions(depths, rows):
     return best
 
 
-def emit_scores(m, count, depths, op, num, pick, drop, extra=None):
+def emit_scores(m, count, depths, op, num, pick, drop, extra=None, slot=None):
     """Consume binary flags and put detail and selected topic on altstack."""
     k = len(m['topics'])
     assert len(m['bias']) == k+1
@@ -91,6 +91,8 @@ def emit_scores(m, count, depths, op, num, pick, drop, extra=None):
 
     def dot(j, above):
         num(m['bias'][j])
+        if slot is not None:
+            slot(j, above + 1, pos)
         groups=col[j]
         # Let g[a] be the sum of positive flags minus negative flags of
         # magnitude a. For a descending run a > b > c we use
@@ -145,6 +147,8 @@ def emit_scores(m, count, depths, op, num, pick, drop, extra=None):
         op(0x6e,0x9f,0x63,0x72,0x6d);num(j)
         op(0x7b,0x7b,0x67,0x7b,0xa4,0x7c,0x68)
     op(0x7c,0x78,0x7c,SUB)
+    if slot is not None:
+        slot(-2, 0, ())
     num(m['margin'])
     op(0x9f, 0x7c)
     num(m['floor'])

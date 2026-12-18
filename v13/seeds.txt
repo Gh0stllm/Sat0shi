@@ -1,0 +1,99 @@
+author|who create bitcoin|bitcoin creator name|who authored paper|creator surname|who behind bitcoin
+identity|satoshi identity|satoshi true identity|satoshi person group|satoshi anonymous who|satoshi fake name
+paperdate|paper publish date|when paper announce|paper date|when satoshi publish paper|paper release year
+venue|where paper announce|cryptography mailing list|paper mailing list|where satoshi publish paper|paper emailed where
+genesis|genesis block date|when genesis block|first block mining date|who mining genesis|block 0 date
+headline|genesis newspaper headline|bank bailout quote|genesis block message|newspaper quote block 0|hidden message genesis
+release|v01 release date|when v01 announce|first version release date|first client release 2009|when bitcoin v01
+finney|who receive first transaction|hal finney|first transfer payee|first test transfer who|finney receive
+amount|amount send hal|how much finney receive|first transaction amount|how many coin hal|test transfer value finney
+supply|maximum supply|21 million|total bitcoin supply|how many bitcoin ever|supply fixed
+unit|sats per bitcoin|how many sats 1 bitcoin|tiny unit bitcoin|satoshi unit mean|bitcoin denomination fraction
+interval|block interval|time per block|how often new block|average block time|block time target
+halving|halving|when next halving|subsidy cut half|how often halving|reward half every
+pow|pow mean|proof work explain|what pow|how proof work|consensus algorithm pow
+purpose|bitcoin purpose|why bitcoin exist|what bitcoin meant|p2p cash system purpose|why create bitcoin
+double|doublespend|double spend problem|spend same coin twice|prevent doublespend|spend twice
+forum|bitcoinforum greeting|new bitcoinforum announce|satoshi hello bitcoinforum|bitcoinforum start date 2009|when new bitcoinforum open
+v03|v03 release date|when v03 announce|v03 announce|satoshi v03 date|version v03 when
+research|p2p research announce|v01 p2p research|p2p research post date|satoshi research list|research announce v01
+os|v01 os support|v01 operating system|first version os|what os v01|first client operating system
+lang|programming language client|cpp code|bitcoin coded language|what language satoshi write|client code language
+mac|mac os x version|who make mac build|laszlo mac credit|apple version bitcoin|mac port v0.3
+reward|first block subsidy|initial block reward|50 btc reward|early mining payout|genesis coin amount
+location|previous forum host|old forum site|sourceforge forum|early forum location|where forum before
+unknown|weather tomorrow|chocolate cake recipe|football score|capital of france|best movie
+lastpost|satoshi last post|final bitcointalk message|last forum post date|december 2010 post|satoshi final forum activity
+farewell|moved on other projects|satoshi email mike hearn|april 2011 message|satoshi goodbye|why satoshi leave
+gavin|gavin andresen role|who take over code|repository successor|lead developer after satoshi|code handover
+pizza|two pizza purchase|10000 btc pizza|laszlo pizza|first real purchase|22 may 2010
+logo|bitcoin icon design|new logo post|february 2010 icon|satoshi logo|symbol graphic origin
+lost|lost private key|coin gone forever|lose wallet key|unrecoverable coin|lost coin replace
+banks|trust in bank|conventional money problem|satoshi bank criticism|bank trust issue|why not bank
+hashcash|adam back|proof-of-work inspiration|hashcash origin|pow idea source|hashcash influence
+title|paper title|whitepaper name|peer-to-peer electronic cash|paper heading|full document name
+translations|v0.3 language|german dutch italian|translated version|language support list|localization release
+genhash|genesis block hash|first block hash|hash 000000000019d6|block zero hash|genesis identifier
+chain|what is blockchain|public transaction record|ordered ledger|blockchain definition|accepted transaction history
+block|what is block|block group transaction|block definition|block link prior|block content
+header|block header field|80 byte header|header size|six header field|previous hash field
+height|block height meaning|block number count|height definition|block before count|chain position number
+merkle|merkle tree|merkle root|transaction hash pair|hash tree|combine transaction hash
+node|what is full node|node check block|run own node|node verify rule|full node role
+control|who control bitcoin|bitcoin owner company|who run bitcoin|anyone in charge|central authority bitcoin
+p2p|peer to peer meaning|what is p2p|computer talk directly|direct peer network|p2p network explain
+port|default port number|bitcoin tcp port|port 8333|which port node use|mainnet port
+spv|what is spv|simplified payment verification|spv meaning|light client verify|spv wallet explain
+mining|what is mining|how miner work|miner build block|mining process explain|what do miner do
+hash|sha-256 block header|double sha256|which hash function|bitcoin hash algorithm|block header hash
+nonce|what is nonce|nonce field size|32-bit miner number|miner change nonce|nonce meaning block
+difficulty|mining difficulty meaning|how hard find block|what is difficulty|difficulty measure|block hash target hard
+hashrate|what is hash rate|hash per second|hashrate meaning|measure mining power|hash attempt speed
+pool|what is mining pool|miner join pool|pool share payout|pooled mining explain|combine miner work
+asic|what is asic|asic meaning|mining chip special|asic miner hardware|special purpose chip
+rewards|block reward part|what miner earn|subsidy plus fee|miner payment per block|block reward make up
+end|last bitcoin mined|year 2140 subsidy|when subsidy end|after all coin mined|miner pay no subsidy
+coinbase|what is coinbase transaction|first transaction in block|coinbase meaning|coinbase tx explain|block first tx
+mature|coinbase maturity|100 block wait|spend mined coin when|coinbase output mature|new coin lock period
+chainwork|most work chain|which chain node follow|accumulated proof of work|best chain choice|chainwork meaning
+reorg|what is reorg|chain reorganization|block get replaced|reorg meaning|recent block swap branch
+attack|51 percent attack|majority hash rate attack|miner censor payment|control half hashrate|51% attack risk
+transaction|what is transaction|how transaction work|spend previous output|transaction input output|bitcoin tx structure
+utxo|unspent transaction output|what is utxo|unspent coin meaning|utxo set|spendable output
+inout|transaction input output|input reference previous output|output spending rule|what is input|input versus output
+change|change output|leftover value return|change address|why wallet send change|remainder back to sender
+fee|transaction fee calculation|input minus output|how fee work|miner fee amount|fee cost per payment
+vsize|virtual size|weight divide by four|vbyte meaning|transaction vsize|virtual byte size
+capacity|block weight limit|max block size|four million weight unit|block capacity|how big block
+mempool|what is mempool|unconfirmed transaction pool|node waiting transaction|memory pool|mempool backlog
+confirm|first confirmation|payment include in block|how transaction confirm|confirmation count|when payment confirm
+pending|payment stuck|transaction not confirm|low fee delay|why still pending|unconfirmed long time
+rbf|replace by fee|bump fee replace|rbf transaction|replace pending transaction|higher fee replacement
+cpfp|child pay parent|cpfp transaction|high fee child|spend unconfirmed parent|child speed up parent
+txid|transaction id|what is txid|transaction hash lookup|find transaction identifier|txid meaning
+dust|dust output|tiny amount unspendable|dust limit|too small to spend|dust coin
+reverse|reverse payment|chargeback bitcoin|cancel confirmed transaction|refund sent coin|undo payment
+wallet|what is wallet|wallet manage key|wallet software|wallet sign transaction|choose bitcoin wallet
+address|bitcoin address|receive address|where send payment|address format|share address to receive
+private|private key|secret key spend|keep key secret|private key sign|lose private key
+public|public key|verify signature key|public key pair|public key meaning|share public key
+signature|digital signature|sign transaction proof|signature authorize spend|how signature work|valid signature check
+seed|recovery phrase|seed phrase|restore wallet word|backup twelve word|mnemonic backup
+cold|cold storage wallet|offline key storage|hot wallet difference|keep key offline|hot versus cold
+backup|wallet backup|restore lost wallet|recover after device loss|backup all key|lost phone wallet
+multi|multisig wallet|multiple signature require|two of three key|several key sign|m of n signature
+hd|hd wallet|master seed derive|hierarchical deterministic wallet|key tree seed|derive child key
+custody|self custody meaning|hold own key|who control key|not your key|own bitcoin key
+privacy|bitcoin anonymous|pseudonymous transaction|public amount visible|trace bitcoin address|transaction public ledger
+coinjoin|coinjoin transaction|combine user input|mix coin together|joint transaction privacy|coin mix method
+lightning|lightning network|off-chain payment route|fast cheap payment|layer two bitcoin|lightning payment work
+channel|payment channel open|lock fund channel|channel balance update|close lightning channel|channel fund transaction
+htlc|hash time lock|htlc contract|secret and deadline|preimage timeout payment|hash lock refund
+segwit|segregated witness|witness data separate|segwit upgrade|signature outside txid|transaction malleability fix
+taproot|taproot upgrade|key path spend|reveal script branch|taproot address|script tree spend
+schnorr|schnorr signature|bip 340|64 byte signature|schnorr secp256k1|schnorr versus ecdsa
+script|bitcoin script language|stack base language|spend condition check|opcode stack|lock script unlock
+inscription|ordinal inscription|embed content witness|image on bitcoin|inscribe data taproot|store file on-chain
+hardfork|hard fork meaning|soft fork difference|rule change fork|chain split upgrade|backward compatible fork
+bip|bitcoin improvement proposal|bip meaning|propose protocol change|bip number document|submit improvement proposal
+regtest|regtest mode|private test chain|generate block on demand|local test network|regression test bitcoin

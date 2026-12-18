@@ -1,0 +1,46 @@
+paperdate	When did Satoshi announce the Bitcoin white paper?
+venue	Which mailing list first heard about Bitcoin from Satoshi?
+headline	What newspaper headline is quoted inside block zero?
+supply	What is the maximum number of bitcoins that can ever exist?
+unit	How many sats make up one whole bitcoin?
+interval	How often is a new Bitcoin block expected on average?
+halving	After how many blocks is the block subsidy cut in half?
+double	What does it mean to double spend coins?
+os	Which operating system did Bitcoin v0.1 first run on?
+lang	What programming language was the original Bitcoin client written in?
+mac	Who did Satoshi thank for the Mac OS X build?
+location	Where was the earlier Bitcoin forum hosted?
+lastpost	When was Satoshi's final known post on BitcoinTalk?
+farewell	What did Satoshi tell Mike Hearn in April 2011?
+gavin	Who took over the code repository when Satoshi stepped back?
+pizza	How much BTC did Laszlo report paying for two pizzas?
+logo	When did Satoshi share new icon designs for Bitcoin?
+hashcash	Whose earlier system inspired Bitcoin's proof-of-work approach?
+title	What is the full title of the Bitcoin white paper?
+translations	Which language translations came with the v0.3 announcement?
+genhash	What is the hash of Bitcoin's genesis block?
+header	How many bytes and fields does a block header have?
+merkle	How are transaction hashes paired up into one single root?
+port	Which TCP port do mainnet peers use by default?
+spv	What does the abbreviation SPV stand for?
+nonce	Which 32-bit header field do miners keep changing?
+hashrate	What does hash rate actually measure?
+pool	Why do miners team up and split the payouts?
+asic	What is an ASIC in Bitcoin mining?
+end	Around what year should the final block subsidy be issued?
+mature	How many blocks until freshly mined coins become spendable?
+reorg	What is it called when a heavier branch replaces recent blocks?
+attack	What could someone holding most of the hash power do?
+change	Why did my wallet send leftover coins back to me?
+vsize	How do you work out a transaction's virtual size?
+capacity	What is the maximum weight allowed for a block?
+mempool	Where does a node keep transactions still awaiting a block?
+rbf	What does replace-by-fee let me do?
+cpfp	How can a child transaction help its stuck parent?
+dust	What do you call an output too tiny to spend sensibly?
+multi	What is a setup needing two of three keys to sign?
+coinjoin	Which technique merges inputs from several users into one transaction?
+htlc	Which Lightning contract relies on a secret plus a deadline?
+schnorr	Which BIP specifies 64-byte Schnorr signatures?
+regtest	Which private test chain lets me make blocks on demand?
+bip	What does BIP stand for?

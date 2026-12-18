@@ -1,0 +1,99 @@
+author	Which name is credited with creating the Bitcoin system?
+identity	Did Bitcoin's inventor publish under a real name or alias?
+paperdate	On what date was Bitcoin's founding paper first announced?
+venue	Where did Satoshi first post the announcement introducing Bitcoin?
+genesis	Who mined block height 0, and what date does it carry?
+headline	Which newspaper story is quoted inside Bitcoin's very first block?
+release	When was the first Bitcoin software version announced as available?
+finney	Who was the recipient of Satoshi's first test payment?
+amount	How many coins did Satoshi's first test payment to Hal carry?
+supply	What is the maximum number of bitcoins that will ever exist?
+unit	How many of the smallest on-chain units make up one bitcoin?
+interval	How often, on average, is a new Bitcoin block expected?
+halving	How frequently does Bitcoin cut the new-coin issuance per block?
+pow	Which mechanism secures Bitcoin, and what must miners find?
+purpose	What was Bitcoin designed to be, in basic terms?
+double	What is the double-spend problem in digital cash?
+forum	When did Satoshi greet members on the newly opened Bitcoin forum?
+v03	On what date was version 0.3 of Bitcoin announced?
+research	When did Satoshi introduce v0.1 to the P2P Research group?
+os	Which operating system could run the very first Bitcoin release?
+lang	What programming language was the original Bitcoin client written in?
+mac	Whom did Satoshi thank for the Apple build in version 0.3?
+reward	How many new coins did the very first block award?
+location	Which site hosted Bitcoin's discussion board before the new forum?
+unknown	What was Satoshi's favorite meal while writing the white paper?
+lastpost	When did Satoshi last post publicly on the BitcoinTalk forum?
+farewell	What did Satoshi tell Mike Hearn in his spring 2011 email?
+gavin	Who inherited the code repository once Satoshi withdrew?
+pizza	Who famously paid 10,000 BTC for food, and when?
+logo	When did Satoshi share updated icon artwork for Bitcoin?
+lost	What happens to coins if every copy of a key vanishes?
+banks	What did Satoshi say ordinary currency depends on trusting?
+hashcash	Which earlier system by Adam Back influenced Bitcoin's mining design?
+title	What is the full name of Satoshi's original paper?
+translations	Which languages were listed as translations in the 0.3 announcement?
+genhash	What is the hash of Bitcoin's block at height zero?
+chain	What is the blockchain, in terms of what it records?
+block	What does a single Bitcoin block consist of and link to?
+header	How large is a block header and how many fields?
+height	What does the height number of a block actually count?
+merkle	How are a block's transaction hashes reduced to one root?
+node	What does a fully validating Bitcoin node do with incoming data?
+control	Is there any person or company in charge of Bitcoin?
+p2p	How do computers talk in a network lacking central servers?
+port	Which TCP port number do mainnet nodes listen on by default?
+spv	What does the abbreviation SPV stand for in Bitcoin?
+mining	What work do miners actually perform when building a block?
+hash	Which hash function, applied how often, secures a block header?
+nonce	Which 32-bit header field do miners change between hashing attempts?
+difficulty	What does the difficulty figure in Bitcoin mining express?
+hashrate	What term measures how fast mining hardware makes guesses?
+pool	Why do miners band together, and how are earnings divided?
+asic	What kind of specialized chip dominates Bitcoin mining today?
+rewards	What two components make up what a miner earns per block?
+end	When will new coin issuance stop, and what pays miners afterward?
+coinbase	What is the name of a block's very first transaction?
+mature	How long must newly mined coins wait before being spendable?
+chainwork	Which competing valid chain do nodes choose to follow?
+reorg	What happens when recent blocks get displaced by a stronger branch?
+attack	What could miners holding majority hash power do to payments?
+transaction	What does an ordinary Bitcoin transaction consume and produce?
+utxo	What does the acronym UTXO refer to in Bitcoin?
+inout	How do a transaction's inputs differ from its outputs?
+change	What is the output returning excess funds to the sender called?
+fee	How is a transaction's miner fee calculated from its amounts?
+vsize	How is a transaction's virtual size computed from its weight?
+capacity	What is the maximum weight allowed for one Bitcoin block?
+mempool	Where does a node keep transactions awaiting inclusion in blocks?
+confirm	When does a payment receive its first confirmation?
+pending	Why might my payment stay unconfirmed for a long time?
+rbf	How can I swap a stuck transaction for a higher-paying one?
+cpfp	How can a recipient's new spend speed up a stuck parent?
+txid	What hash-based identifier labels a specific Bitcoin transaction?
+dust	What do you call outputs too tiny to spend economically?
+reverse	Can I get a confirmed Bitcoin payment charged back?
+wallet	What software manages my keys and signs transactions?
+address	What string tells a sender where to direct coins?
+private	Which secret value authorizes spending by signing transactions?
+public	Which key lets others verify my transaction signatures?
+signature	What cryptographic proof shows a transaction was authorized?
+seed	What are the twelve or twenty-four recovery words for?
+cold	How does offline key storage differ from online wallets?
+backup	How can I recover my coins if my phone dies?
+multi	How does a two-of-three key spending setup work?
+hd	How do wallets derive many keys from one seed?
+custody	What does holding your own Bitcoin keys mean?
+privacy	Is Bitcoin anonymous, or can anyone see my payments?
+coinjoin	What technique merges several users' inputs into one transaction?
+lightning	Which off-chain network routes fast Bitcoin payments?
+channel	How do two Lightning users lock funds and track balances?
+htlc	What contract combines a secret hash with a timeout?
+segwit	Which upgrade moved signatures into separate witness data?
+taproot	Which upgrade allows key spends or revealing one script branch?
+schnorr	What 64-byte signature scheme does BIP 340 specify?
+script	What stack-based language checks Bitcoin spending conditions?
+inscription	How is content embedded in Taproot witness data?
+hardfork	How do rule-tightening forks differ from rule-loosening forks?
+bip	What is a formal proposal to improve Bitcoin called?
+regtest	Which private test mode lets developers create blocks instantly?

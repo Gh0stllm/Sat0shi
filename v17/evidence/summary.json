@@ -1,0 +1,123 @@
+{
+  "blocks": [
+    [
+      101,
+      "4210c804638e7f78d8218df949cea9b72b96a6dac10008d30b9e0dbd58c0b6b8",
+      694
+    ],
+    [
+      102,
+      "070e3655dcc854008db8d4d4653e300a2299147127c554f6533076551b07065a",
+      436
+    ],
+    [
+      103,
+      "3146dfcb21adf4b75a1abad040c7e0dbef0eca19cb26ee79d959b12539496c03",
+      485
+    ],
+    [
+      104,
+      "35451ba884443c624289f34715072bbbbae84e4a04de24786fbfbbd57970f04f",
+      414
+    ]
+  ],
+  "core": "/Satoshi:29.0.0/",
+  "model": "119f6743bea7bc573591241dadaf7b606d620de00c349ed4d6510d43c3712cb5",
+  "network": "regtest",
+  "pub": "9c698ada7918b5c589baa6dc020d74d491e2270392e6910293d1afb2c9312f96",
+  "rejected": {
+    "15 words": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "16 letters": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "97 bytes": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "control": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "empty": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "extra scratch": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "injected answer": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)",
+    "literal substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "model substitution": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "same route case change": "mandatory-script-verify-flag-failed (Witness program hash mismatch)",
+    "word guard": "mandatory-script-verify-flag-failed (Script failed an OP_EQUALVERIFY operation)",
+    "wrong route": "mandatory-script-verify-flag-failed (Script failed an OP_NUMEQUALVERIFY operation)"
+  },
+  "responders": 0,
+  "seconds": 78.57,
+  "verified_nodes": 2,
+  "decoder": "5836f19a5d7b0064c0a3314b0e839da57e76f4493f9a8d9d533f43c503848819",
+  "all_pairs": {
+    "n": 2029,
+    "bytes": [
+      1153,
+      4578,
+      9994
+    ],
+    "vbytes": [
+      430,
+      1287,
+      2641
+    ],
+    "under10000": 2029
+  },
+  "prior_1528": {
+    "n": 1528,
+    "bytes": [
+      1153,
+      6705.0,
+      9994
+    ],
+    "vbytes": [
+      430,
+      1818.5,
+      2641
+    ],
+    "under10000": 1528
+  },
+  "stress": {
+    "n": 1024,
+    "bytes": [
+      3776,
+      8328.5,
+      9994
+    ],
+    "vbytes": [
+      1086,
+      2224.5,
+      2641
+    ],
+    "under10000": 1024
+  },
+  "blind": {
+    "n": 99,
+    "bytes": [
+      1432,
+      2882,
+      4851
+    ],
+    "vbytes": [
+      500,
+      863,
+      1355
+    ],
+    "under10000": 99
+  },
+  "topic_score": {
+    "n": 99,
+    "v16": 89,
+    "v17": 90,
+    "novel_text": 11
+  },
+  "unseen_exact": {
+    "n": 85,
+    "v16": 75,
+    "v17": 76,
+    "novel_text": 7
+  },
+  "dense_matches": 2029,
+  "scored_range": [
+    0,
+    48
+  ],
+  "dynamic_logits": [
+    0,
+    92
+  ]
+}

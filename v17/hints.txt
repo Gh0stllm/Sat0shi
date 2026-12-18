@@ -1,0 +1,101 @@
+author|creator name|who invented|founder called|inventor|who made
+identity|pseudonym|alias|real name|pen name|anonymous persona
+paperdate|white paper date|31 October 2008|paper published when|whitepaper year|Halloween 2008
+venue|mailing list|Cryptography list|where announced|metzdowd|paper posted where
+genesis|genesis block|height 0|3 January 2009|block zero mined|earliest block date
+headline|The Times|Chancellor|bank bailout|newspaper quote|embedded message
+release|v0.1 release|8 January 2009|first version date|initial software launch|original release when
+finney|Hal Finney|first recipient|who received|first transfer to|test recipient
+amount|10 BTC|how much sent|test transfer size|first transaction amount|coins sent Hal
+supply|21 million|maximum coins|supply cap|total limit|hard cap
+unit|satoshis per bitcoin|smallest unit|100,000,000|sat denomination|divisibility
+interval|10 minutes|block time|block spacing|how often blocks|average interval
+halving|210,000 blocks|subsidy halves|four years|halving schedule|reward cut
+pow|proof of work|hash target|consensus mechanism|mining puzzle|below target
+purpose|electronic cash|peer-to-peer payments|what is it for|direct payments|without intermediary
+double|double spending|spend twice|same coins twice|duplicate spend|respend problem
+forum|new forum|22 November 2009|welcomed users|forum welcome|forum opened
+v03|v0.3|6 July 2010|version 0.3 date|0.3 announcement|July 2010 release
+research|P2P Research|13 February 2009|P2P Foundation|February 2009 post|research announcement
+os|Windows only|operating system|platform support|which OS|v0.1 compatibility
+lang|C++|programming language|source code language|written in|client codebase
+mac|Laszlo|Mac OS X|Mac port|Apple version|macOS credit
+reward|50 BTC|initial subsidy|first block reward|original mining reward|starting subsidy
+location|SourceForge|previous forum|old forum host|earlier forum|former forum site
+unknown|Ethereum|weather forecast|pasta recipe|football score|Dogecoin
+lastpost|final forum message|December 2010 post|last BitcoinTalk|stopped posting|final public appearance
+farewell|moved on|Mike Hearn email|other projects|April 2011|goodbye message
+gavin|Andresen|took over repository|successor maintainer|lead developer handoff|inherited codebase
+pizza|Laszlo Hanyecz|10,000 BTC|two pizzas|first purchase|May 22
+logo|icon designs|symbol artwork|February 2010 graphic|B emblem|orange coin image
+lost|misplaced key|unrecoverable coins|locked forever|forgotten backup|permanently inaccessible
+banks|trust in banks|conventional money|fiat criticism|central bank debasement|trusted intermediaries
+hashcash|Adam Back|proof-of-work inspiration|anti-spam stamps|PoW precursor|email postage
+title|whitepaper name|Electronic Cash System|paper heading|document called|whitepaper titled
+translations|German Dutch Italian|v0.3 languages|localized versions|0.3 announcement|language support
+genhash|genesis hash|000000000019d6|block zero identifier|first block hash|a8ce26f
+chain|public ledger|ordered record|blockchain definition|accepted transaction history|timechain
+block|groups transactions|batch of transactions|links prior block|block definition|transaction bundle
+header|80 bytes|six fields|previous hash field|header structure|header contents
+height|block count|blocks before|position number|height meaning|numbered from genesis
+merkle|hash tree|pairs of hashes|single root|transaction root|paired hashing
+node|full node|validates independently|own rules|checks blocks|rule enforcement
+control|who owns|no company|in charge|central authority|who runs
+p2p|peer-to-peer meaning|communicate directly|no central server|computers connect directly|direct networking
+port|8333|TCP port|default mainnet port|listening port|firewall forwarding
+spv|Simplified Payment Verification|SPV acronym|light client|stands for|headers-only wallet
+mining|what miners do|assemble transactions|search valid proof|miner role|block production
+hash|double SHA-256|hashed twice|SHA256d|hashing algorithm|which hash function
+nonce|32-bit field|miners vary|counter value|changed each attempt|nonce meaning
+difficulty|how hard|difficulty measure|target threshold|difficulty meaning|harder to find
+hashrate|hashes per second|terahash|EH/s|hashing speed|attempts per second
+pool|pooled mining|share payouts|combine miners|solo versus group|payout split
+asic|specialized chip|application-specific|mining hardware|purpose-built rig|GPU versus
+rewards|subsidy plus fees|miner earnings|block payout|what miners earn|winning block income
+end|year 2140|last subsidy|final halving|after 21 million|subsidy runs out
+coinbase|first transaction|generation transaction|block's opening tx|no-input transaction|newly minted coins
+mature|100 blocks|maturity period|spend mined coins|newly mined lockup|waiting before spending
+chainwork|most accumulated work|heaviest chain|longest chain rule|competing chains|which chain wins
+reorg|reorganization|orphaned blocks|stale block|blocks replaced|chain rollback
+attack|51 percent|majority hashpower|censor payments|double spend attack|hostile majority
+transaction|transaction structure|how transfers work|spends previous outputs|anatomy of payment|what a tx does
+utxo|unspent output|coin set|spendable outputs|unspent coins|no account balances
+inout|inputs and outputs|references previous output|spending rules|locking script|input versus output
+change|leftover returned|change address|remainder back|overpaid input|back to sender
+fee|inputs minus outputs|fee calculation|implicit fee|how fee computed|value difference
+vsize|virtual bytes|vbytes|weight divided four|virtual size|vB
+capacity|4,000,000 weight units|block size limit|max block weight|block space cap|how much fits
+mempool|unconfirmed collection|waiting room|node's local queue|memory pool|backlog of unconfirmed
+confirm|first confirmation|included in block|number of confirmations|six confirmations|gets confirmed
+pending|stuck payment|taking so long|still unconfirmed|crowded blocks|low feerate delay
+rbf|replace-by-fee|bump the fee|replace pending|fee bumping replacement|resend higher fee
+cpfp|child pays parent|high-fee child|recipient speeds up|spend unconfirmed output|package feerate
+txid|transaction identifier|transaction hash|tx lookup id|non-witness data|explorer search hash
+dust|tiny output|uneconomical output|too small to spend|dust limit|worthless satoshis
+reverse|chargeback|undo payment|refund sent coins|cancel confirmed|sent wrong address
+unknown|weather forecast|pasta recipe|football score|ethereum staking|movie recommendation
+wallet|signing app|key manager software|Electrum|spending app|creates transactions
+address|receive string|bc1 prefix|payment destination|bech32|where to send
+private|secret key|WIF|authorize spending|secret number|key leaked
+public|pubkey|verify key|paired key|compressed pubkey|check signatures
+signature|ECDSA|proves authorization|signed data|sighash|DER encoding
+seed|recovery phrase|mnemonic|12 words|BIP39|24 words
+cold|offline keys|hot wallet|air-gapped|hardware device|offline signing
+backup|device loss|restore wallet|lost phone|wallet.dat copy|recover funds
+multi|multisig|2-of-3|m-of-n|multiple signers|cosigner
+hd|derivation path|master seed|key tree|xpub|BIP32
+custody|self-custody|not your keys|exchange holds|hold own keys|third-party custodian
+privacy|pseudonymous|anonymous|traceable|chain analysis|public amounts
+coinjoin|CoinJoin|combine inputs|mixing|Wasabi|collaborative transaction
+lightning|off-chain payments|routing|layer two|instant payments|invoice
+channel|open channel|locks funds|channel balance|funding transaction|close channel
+htlc|hash time locked|preimage|secret and deadline|HTLC|timelock hash
+segwit|witness data|segregated witness|TXID malleability|witness discount|BIP141
+taproot|key spend|script branch|P2TR|MAST|BIP341
+schnorr|BIP 340|64-byte signature|Schnorr|key aggregation|MuSig
+script|stack language|opcode|spending conditions|OP_CHECKSIG|scriptPubKey
+inscription|ordinals|embed content|witness image|BRC-20|envelope data
+hardfork|soft fork|hard fork|tighten rules|chain split|backward compatible
+bip|improvement proposal|BIP process|proposal number|BIP author|standards document
+regtest|private test chain|blocks on demand|regtest|local testing|generate blocks
+unknown|weather forecast|pasta recipe|football score|movie review|flight booking

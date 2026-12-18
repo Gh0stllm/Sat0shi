@@ -1,0 +1,26 @@
+[
+  {
+    "steps": 112,
+    "teacher_exact": 233,
+    "teacher_total": 303,
+    "changed_vs_112": 0,
+    "dev_total": 99,
+    "decoder_sha256": "5836f19a5d7b0064c0a3314b0e839da57e76f4493f9a8d9d533f43c503848819"
+  },
+  {
+    "steps": 448,
+    "teacher_exact": 233,
+    "teacher_total": 303,
+    "changed_vs_112": 0,
+    "dev_total": 99,
+    "decoder_sha256": "ceb5d9b47141ed0ab5652070f3f07ea709c22a97d399e1bbe493b8d77018626e"
+  },
+  {
+    "steps": 1792,
+    "teacher_exact": 233,
+    "teacher_total": 303,
+    "changed_vs_112": 0,
+    "dev_total": 99,
+    "decoder_sha256": "dec5e612e20fef7ff7fc281ef2ccb247a67e0dd37f553e63efdb843a699fc10c"
+  }
+]

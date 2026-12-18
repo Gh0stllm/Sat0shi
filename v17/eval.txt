@@ -1,0 +1,99 @@
+author|Who is credited with creating Bitcoin?
+identity|Was the Bitcoin founder's name real or an alias?
+paperdate|When was the Bitcoin white paper first announced?
+venue|On which mailing list was Bitcoin first announced?
+genesis|When was the very first Bitcoin block mined?
+headline|What newspaper headline is embedded in block zero?
+release|When was the first Bitcoin software version announced?
+finney|Who got the first test payment from Satoshi?
+amount|How many coins did Satoshi send Hal Finney?
+supply|What is the maximum number of bitcoins ever?
+unit|How many satoshis make up one bitcoin?
+interval|How often is a new Bitcoin block expected?
+halving|How often does the mining subsidy get cut?
+pow|What consensus mechanism do Bitcoin miners use?
+purpose|What was Bitcoin designed to be used for?
+double|What does spending the same coins twice mean?
+forum|When did Satoshi welcome people to the new forum?
+v03|When was Bitcoin version 0.3 announced?
+research|When did Satoshi tell P2P Research about v0.1?
+os|Which operating system ran the first Bitcoin release?
+lang|What programming language was the original client written in?
+mac|Who did Satoshi thank for the Mac port?
+reward|How many coins did the first block pay?
+location|Where was the old Bitcoin forum hosted?
+unknown|What is the capital city of Australia?
+lastpost|When did Satoshi last post on BitcoinTalk?
+farewell|What did Satoshi tell Mike Hearn in April 2011?
+gavin|Who took over the code after Satoshi left?
+pizza|Who paid 10,000 BTC for two pizzas?
+logo|When did Satoshi share new Bitcoin icon designs?
+lost|What happens to coins if you lose your key?
+banks|What did Satoshi say ordinary money depends on?
+hashcash|Which earlier system inspired Bitcoin's mining method?
+title|What is the Bitcoin whitepaper called?
+translations|Which languages did the v0.3 release notes offer?
+genhash|What is the hash of Bitcoin's very first block?
+chain|What is Bitcoin's ordered public ledger of payments called?
+block|What bundles transactions and points to its predecessor?
+header|How many bytes long is a block's header?
+height|What term counts the blocks preceding a given block?
+merkle|What structure pairs transaction hashes into one root?
+node|What software independently verifies blocks against all rules?
+control|Who is in charge of Bitcoin?
+p2p|What term describes computers talking directly to each other?
+port|Which TCP port do mainnet nodes use by default?
+spv|What does the abbreviation for lightweight payment checking mean?
+mining|What is the process of searching for valid blocks called?
+hash|Which hash function is applied twice to block headers?
+nonce|Which header field do miners change to retry hashing?
+difficulty|What measures how hard finding a valid block is?
+hashrate|What term measures mining guesses made each second?
+pool|What do miners join to share work and payouts?
+asic|What specialized chip is built just for mining?
+rewards|What two parts make up a miner's block earnings?
+end|Around what year will new coin issuance stop?
+coinbase|What is a block's first transaction called?
+mature|How many blocks before newly mined coins are spendable?
+chainwork|How do nodes choose between competing valid chains?
+reorg|What is it called when a stronger branch replaces blocks?
+attack|What share of mining power enables censoring payments?
+transaction|What spends earlier outputs and makes fresh ones?
+utxo|What is the acronym for coins not yet spent?
+inout|Which transaction part points back to an earlier output?
+change|What is the leftover value sent back to the payer called?
+fee|How is the miner fee of a transaction calculated?
+vsize|What do you get dividing transaction weight by four?
+capacity|What is the maximum weight of one block?
+mempool|Where does a node keep transactions awaiting a block?
+confirm|When does a payment receive its first confirmation?
+pending|Why might my payment stay stuck waiting for hours?
+rbf|How can I swap a stuck payment for a higher-fee one?
+cpfp|How can a new spend help its stuck parent confirm?
+txid|What hash-based label identifies one specific transaction?
+dust|What do you call an output too tiny to spend?
+reverse|Can I get a chargeback on a confirmed payment?
+wallet|What software manages my keys and signs transactions?
+address|What string do I give someone so they can pay me?
+private|What secret is used to sign and authorize spending?
+public|Which key lets others verify my signatures?
+signature|What proves the key owner authorized a transaction?
+seed|What list of words can restore all my wallet keys?
+cold|What is it called to keep signing keys offline?
+backup|How can I restore my wallet after losing my phone?
+multi|What setup needs several keys to approve a spend?
+hd|What wallet type derives a key tree from one seed?
+custody|What is it called when you hold your own keys?
+privacy|Can other people see my transactions and amounts?
+coinjoin|What technique merges inputs from many users in one transaction?
+lightning|Which network routes payments through off-chain channels?
+channel|What locks funds on-chain but updates balances off-chain?
+htlc|Which contract combines a secret with a deadline?
+segwit|Which upgrade moved signatures out of the TXID data?
+taproot|Which upgrade allows a key spend or revealed script branch?
+schnorr|What 64-byte signature type does BIP 340 define?
+script|What stack language checks spending conditions?
+inscription|What is content embedded in a Taproot witness called?
+hardfork|What kind of rule change permits previously invalid blocks?
+bip|What is a formal proposal to improve the protocol called?
+regtest|Which private test chain makes blocks on demand?

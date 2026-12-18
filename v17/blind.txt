@@ -1,0 +1,99 @@
+author|Who is credited with inventing Bitcoin?
+identity|Did the Bitcoin founder go by a fake name?
+paperdate|When did the Bitcoin white paper first get shared?
+venue|Where was Bitcoin first revealed to the public?
+genesis|When was the very first Bitcoin block mined?
+headline|What newspaper headline is hidden in block zero?
+release|What day did the first Bitcoin software come out?
+finney|Who got the first test payment from Satoshi?
+amount|How much BTC did Satoshi send Hal Finney?
+supply|What is the max number of bitcoins ever?
+unit|How many sats make up one bitcoin?
+interval|How often does a new block show up?
+halving|How often does the mining payout get cut?
+pow|How do miners actually secure Bitcoin blocks?
+purpose|What was Bitcoin actually designed to do?
+double|What does double spending mean in Bitcoin?
+forum|When did Satoshi greet people on the new forum?
+v03|When was Bitcoin version 0.3 announced?
+research|When did Satoshi tell P2P Research about v0.1?
+os|Which operating system ran the earliest Bitcoin release?
+lang|What coding language was the original client written in?
+mac|Who did Satoshi thank for the Mac build?
+reward|How many coins did the first block pay out?
+location|Where did the old Bitcoin forum live online?
+unknown|Who won the last soccer World Cup?
+lastpost|When did Satoshi last post on BitcoinTalk?
+farewell|What did Satoshi tell Mike Hearn in 2011?
+gavin|Who ran the code repo after Satoshi left?
+pizza|How much BTC did those two famous pizzas cost?
+logo|When did Satoshi share new icon designs?
+lost|What happens to coins if I lose my key?
+banks|What did Satoshi say was wrong with normal money?
+hashcash|What earlier idea inspired Bitcoin's mining method?
+title|What is the Bitcoin whitepaper actually called?
+translations|Which languages did the v0.3 release get translated into?
+genhash|What's the hash of the very first Bitcoin block?
+chain|What exactly is the blockchain in Bitcoin?
+block|What is a block and what's inside it?
+header|How big is a block header and what's in it?
+height|What does the height of a block mean?
+merkle|How does a Merkle tree boil down transaction hashes?
+node|What does a full node actually do?
+control|Who is in charge of Bitcoin?
+p2p|What does peer-to-peer mean?
+port|Which port do mainnet nodes use by default?
+spv|What does SPV stand for?
+mining|What do miners actually do?
+hash|Which hash function does proof of work use?
+nonce|What is a nonce in mining?
+difficulty|What does mining difficulty tell me?
+hashrate|What does hash rate mean?
+pool|How does a mining pool work?
+asic|What is an ASIC?
+rewards|What makes up the reward a miner gets?
+end|When do new coins stop, and do miners still earn?
+coinbase|What is the coinbase in a block?
+mature|How long before a miner's new coins are spendable?
+chainwork|How do nodes pick between competing chains?
+reorg|What is a reorg?
+attack|What could miners with most of the hash rate do?
+transaction|What does a normal transaction actually do?
+utxo|What is a UTXO?
+inout|What's the difference between inputs and outputs?
+change|What is change in a Bitcoin payment?
+fee|How is the fee on a transaction worked out?
+vsize|How is virtual size calculated?
+capacity|How heavy can one block get, max?
+mempool|Where do my unconfirmed payments sit on a node?
+confirm|When does my payment count as confirmed once?
+pending|Why is my payment still stuck waiting?
+rbf|Can I bump a stuck payment by paying more?
+cpfp|Can spending a stuck payment's change speed it up?
+txid|How is the ID for a transaction made?
+dust|What do people mean by coins too tiny to spend?
+reverse|Can I get my money back after it confirms?
+wallet|What does a wallet app actually do?
+address|What is that string I give people to get paid?
+private|What secret thing lets me spend my coins?
+public|How can anyone verify that I signed something?
+signature|What does signing a transaction actually prove?
+seed|What do those backup words actually bring back?
+cold|How do offline and online wallets differ?
+backup|If my phone dies, can I get my wallet back?
+multi|How does a wallet needing several signers work?
+hd|How does one seed give me so many keys?
+custody|What does holding my own coins really mean?
+privacy|Is Bitcoin anonymous, or can people see my payments?
+coinjoin|What happens when users mix coins together?
+lightning|How does Lightning move payments without using blocks?
+channel|Where does money in a Lightning channel actually live?
+htlc|What two things does an HTLC rely on?
+segwit|What did SegWit change about where signatures go?
+taproot|What ways can I spend a Taproot output?
+schnorr|How big are Schnorr signatures, and which BIP covers them?
+script|What kind of language sets rules for spending coins?
+inscription|Where does an inscription's content get stored?
+hardfork|How is a soft fork different from a hard one?
+bip|What does BIP stand for?
+regtest|Is there a private chain where I make blocks at will?

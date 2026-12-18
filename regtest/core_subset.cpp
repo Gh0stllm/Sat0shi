@@ -1203,7 +1203,18 @@ bool EvalScript(std::vector<std::vector<unsigned char> >& stack, const CScript& 
                     case OP_1ADD:       bn += bnOne; break;
                     case OP_1SUB:       bn -= bnOne; break;
                     case OP_NEGATE:     bn = -bn; break;
-                    case OP_ABS:        if (bn < bnZero) bn = -bn; break;
+                    case OP_ABS:
+#ifdef SAT0SHI_V14_SCORES
+                        // Read the centered signed score before the v14
+                        // staircase. This observer never changes the stack.
+                        if (pend-pc >= 4 && pc[0]==OP_0 && pc[1]==OP_OVER &&
+                            pc[2]==OP_8 && pc[3]==OP_GREATERTHANOREQUAL) {
+                            const int32_t v14_score=bn.getint();
+                            std::cout.write(reinterpret_cast<const char*>(&v14_score),sizeof(v14_score));
+                        }
+#endif
+                        if (bn < bnZero) bn = -bn;
+                        break;
                     case OP_NOT:        bn = (bn == bnZero); break;
                     case OP_0NOTEQUAL:  bn = (bn != bnZero); break;
                     default:            assert(!"invalid opcode"); break;
@@ -1352,6 +1363,7 @@ static bool ExecuteWitnessScript(const std::span<const valtype>& stack_span, con
     return true;
 }
 
+#ifndef SAT0SHI_V14_SCORES
 // Read a script file and rows of space-separated witness items in hex ("-" means empty).
 int main(int argc,char** argv){
     if(argc!=3) return 2;
@@ -1383,3 +1395,4 @@ int main(int argc,char** argv){
         std::cout<<count<<" "<<int(err)<<" "<<std::chrono::duration<double,std::micro>(end-start).count()/repeats<<"\n";
     }
 }
+#endif

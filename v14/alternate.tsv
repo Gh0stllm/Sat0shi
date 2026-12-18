@@ -1,0 +1,99 @@
+author	Who came up with Bitcoin in the first place?
+identity	What alias did the person behind Bitcoin go by?
+paperdate	On what date was the Bitcoin white paper announced?
+venue	Where did Satoshi first share the Bitcoin idea online?
+genesis	Who mined the very first Bitcoin block and when?
+headline	What newspaper text is embedded in the very first block?
+release	When was the first version of the Bitcoin software announced?
+finney	Who got the very first test payment from Satoshi?
+amount	How many coins did Satoshi send Hal Finney as a test?
+supply	What is the maximum number of bitcoins that can exist?
+unit	How many sats make up one whole bitcoin?
+interval	How often is a new block supposed to be found?
+halving	How often does the miner reward get cut in half?
+pow	How do miners earn the right to add a block?
+purpose	What was Bitcoin designed to be used for?
+double	What is it called when someone spends the same coins twice?
+forum	When did Satoshi greet people on the new Bitcoin forum?
+v03	What date was version 0.3 of Bitcoin announced?
+research	When did Satoshi tell the P2P Research group about v0.1?
+os	Which operating system could run the first Bitcoin release?
+lang	What programming language was the original Bitcoin client written in?
+mac	Who did Satoshi thank for the Mac build of Bitcoin?
+reward	How many new coins did the first block pay out?
+location	Where was the Bitcoin forum hosted before the new one?
+unknown	What is the real legal name of Bitcoin's creator?
+lastpost	When did Satoshi last post on the BitcoinTalk forum?
+farewell	What did Satoshi tell Mike Hearn about leaving in 2011?
+gavin	Who took charge of the Bitcoin code after Satoshi left?
+pizza	Who paid 10,000 BTC for two pizzas, and when?
+logo	When did Satoshi share new icon artwork for Bitcoin?
+lost	What happens to coins if I lose my private key?
+banks	What trust problem did Satoshi see in ordinary money?
+hashcash	Which earlier system inspired Bitcoin's mining puzzle design?
+title	What is the name of Satoshi's original Bitcoin paper?
+translations	Which languages did the v0.3 release announcement say it supported?
+genhash	What is the hash of the very first Bitcoin block?
+chain	What is the public ledger that records all Bitcoin payments?
+block	What is a bundle of Bitcoin payments linked to the previous one?
+header	How big is the top section of a block and what's inside?
+height	What does the number assigned to each block count?
+merkle	How are all payments in a block summarized into one hash?
+node	What does a computer running the full Bitcoin software verify?
+control	Who is in charge of running Bitcoin?
+p2p	How do Bitcoin computers talk to each other without a server?
+port	Which network port number does Bitcoin software normally listen on?
+spv	What do the letters SPV stand for in Bitcoin?
+mining	What work do miners actually do to create new blocks?
+hash	Which hashing algorithm does Bitcoin mining use, and how many times?
+nonce	What number do miners keep changing to get a new hash?
+difficulty	What tells you how hard it is to find a block?
+hashrate	How is the total computing power of miners measured?
+pool	Why do miners team up and split what they earn?
+asic	What kind of specialized hardware is built for mining Bitcoin?
+rewards	What makes up the total payment a miner gets per block?
+end	When do new coins stop being issued, and what pays miners then?
+coinbase	What is the first transaction in every block called?
+mature	How long must miners wait before spending newly mined coins?
+chainwork	How do nodes choose between two competing versions of history?
+reorg	What happens when recent blocks get swapped for a stronger branch?
+attack	What could someone do with over half the mining power?
+transaction	What does a normal Bitcoin payment actually do with coins?
+utxo	What do you call a chunk of bitcoin not yet spent?
+inout	What are the two sides of a Bitcoin payment's structure?
+change	Where does leftover money go when I spend a larger coin?
+fee	How is the miner tip on a payment worked out?
+vsize	How do you calculate vbytes from a transaction's weight units?
+capacity	How much data can fit in one Bitcoin block?
+mempool	Where do unconfirmed transactions wait before being mined?
+confirm	When does my payment count as confirmed once?
+pending	Why is my Bitcoin payment still stuck unconfirmed?
+rbf	Can I resend a stuck payment with higher fee?
+cpfp	Can spending unconfirmed coins speed up the earlier payment?
+txid	What is the long ID string for my payment?
+dust	Why are tiny coin amounts not worth spending?
+reverse	Can I get a refund after sending Bitcoin?
+wallet	What does a Bitcoin app actually do with keys?
+address	What is the string I give people to pay me?
+private	What secret lets me spend my own coins?
+public	What do others use to verify my signed transactions?
+signature	How does the network know I approved a payment?
+seed	What are the 12 words my wallet gave me?
+cold	Is keeping my keys offline safer than online?
+backup	How do I recover coins if my phone breaks?
+multi	Can a wallet need two of three people to approve?
+hd	How does one seed create so many addresses?
+custody	What does holding your own keys really mean?
+privacy	Can other people see my Bitcoin transactions and amounts?
+coinjoin	How do users mix coins together in one transaction?
+lightning	How can I send Bitcoin instantly without waiting for blocks?
+channel	How do two people lock funds to pay off-chain?
+htlc	How do routed payments use a secret and timeout?
+segwit	Which upgrade moved signatures out of the transaction ID?
+taproot	Which upgrade lets coins hide unused spending conditions?
+schnorr	What 64-byte signature type did Bitcoin add recently?
+script	What simple language checks if coins can be spent?
+inscription	How do people put images on the Bitcoin chain?
+hardfork	What is the difference between tightening and loosening rules?
+bip	How are changes to Bitcoin formally proposed?
+regtest	How can I test locally and mine blocks instantly?

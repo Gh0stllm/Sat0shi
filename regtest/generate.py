@@ -23,7 +23,7 @@ def lexicon(program):
         part,pos=take(program,pos);data.extend(part)
     return json.loads(zlib.decompress(data))
 
-def build(assert_tokens=None,force=None,stats=None,probe=False,slots=None):
+def build(assert_tokens=None,force=None,stats=None,probe=False,slots=None,cache=None):
     m=read()
     check(H((ROOT/'model.json').read_bytes()).hex()=='5ae5906dfb5d4aa028762415e8a113ff4af8ae81574f0d5d67f3970ea3afe7ad','changed encoder')
     decoder=fit()
@@ -45,7 +45,17 @@ def build(assert_tokens=None,force=None,stats=None,probe=False,slots=None):
         slots.append((len(code), j, above, tuple(offsets)))
     if slots is not None:
         record(-1, 0, depths)
+    # A v14 compiler inserts the cached features before promotions. Reserve
+    # their stack positions and follow every ROLL through the slot layout.
+    if cache is not None:
+        check(slots is not None and count+len(cache)<980,'invalid cache')
+        count+=len(cache)
+        depths=[d+len(cache) for d in depths]
+        raw={w:d+len(cache) for w,d in raw.items()}
+        raw.update({i:i for i in range(len(cache))})
     pos=emit_scores(m,count,depths,op,num,pick,lambda _:None,raw,record if slots is not None else None)
+    if cache is not None:
+        for i in range(len(cache)):cache[i]=raw.pop(i)
     raw.update(zip(m['vocab'],pos))
     op(0x6c,0x6c,0x75,0x6c,0x64,0x75);num(names.index('unknown'));op(0x68)
     op(0x6c,0x63,0x75);num(names.index('intro'));op(0x68)
